@@ -1,0 +1,33 @@
+{
+  "id": "2026-11-29",
+  "timeZone": "America/New_York",
+  "createdAt": "2026-11-29T17:10:54.533Z",
+  "status": "reserved-not-generated",
+  "topicIds": [
+    "st-augustine",
+    "lecce"
+  ],
+  "requestedCount": 2,
+  "publishedCount": 0,
+  "errors": [],
+  "execution": {
+    "executionId": "c3285a53-dd7d-4a82-8b15-7a8ec64963ba",
+    "publicationDay": "2026-11-29",
+    "baseCommit": "c82e3bc0c444b47d5afc44cb4c95281a669d6dd9",
+    "originals": 2,
+    "timeZone": "America/New_York",
+    "topicIds": [
+      "st-augustine",
+      "lecce"
+    ],
+    "startedAt": "2026-11-29T17:07:25.571822+00:00",
+    "status": "reserved-active",
+    "leaseUntil": "2026-11-29T23:11:33.022208+00:00",
+    "heartbeatAt": "2026-11-29T17:11:33.022218+00:00"
+  },
+  "dailyCensus": {
+    "newYorkDate": "2026-11-29",
+    "priorVerifiedOriginals": 0,
+    "censusSha256": "5d45511bf1ce861fe878936773b0ea95a8297bc8ea041913f68614e22ad1465f"
+  }
+}

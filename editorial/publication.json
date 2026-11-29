@@ -1,11 +1,11 @@
 {
-  "verifiedAt": "2026-11-28T18:12:02.845Z",
+  "verifiedAt": "2026-11-29T18:29:06.723Z",
   "origin": "https://maletafeliz.com",
   "status": "live-verified",
-  "originals": 259,
-  "localizations": 518,
-  "photos": 1112,
-  "httpChecks": 1132,
+  "originals": 261,
+  "localizations": 522,
+  "photos": 1122,
+  "httpChecks": 1140,
   "wwwRedirect": {
     "status": 301,
     "target": "https://maletafeliz.com",
@@ -22,8 +22,8 @@
       "sourceRepository": "maletafeliz-",
       "productionDeploymentsEnabled": true,
       "productionBranch": "main",
-      "deploymentId": "6ed0d1c6-e738-4f08-b777-99904cdaff0f",
-      "commit": "951dc12f1bc15bc40cc10f69509a6ad454df213c",
+      "deploymentId": "0b3719fe-b011-496f-aa33-f943c583c553",
+      "commit": "2bf243c87cbff61b806f5ffd431d68e5afd9fed3",
       "trigger": "ad_hoc",
       "buildStatus": "success"
     },
@@ -36,8 +36,8 @@
       "sourceRepository": "maletafeliz-",
       "productionDeploymentsEnabled": true,
       "productionBranch": "main",
-      "deploymentId": "99a93a91-71aa-42f5-966f-9ae79402913a",
-      "commit": "951dc12f1bc15bc40cc10f69509a6ad454df213c",
+      "deploymentId": "80a7e769-4eba-4134-b0e0-76ca137b63a9",
+      "commit": "2bf243c87cbff61b806f5ffd431d68e5afd9fed3",
       "trigger": "ad_hoc",
       "buildStatus": "success"
     }
@@ -45,35 +45,28 @@
   "automaticContentGeneration": false,
   "automaticCommitDeploymentVerified": false,
   "deploymentMode": "github-build-triggered-through-cloudflare-api",
-  "citedSourceDocuments": 1397,
-  "latestBatch": "2026-11-28",
-  "verificationFile": "editorial/verification/2026-11-28-publication.json",
+  "citedSourceDocuments": 1411,
+  "latestBatch": "2026-11-29",
+  "verificationFile": "editorial/verification/2026-11-29-publication.json",
   "httpCheckBreakdown": {
-    "verifiedAt": "2026-11-28T18:00:25.757Z",
-    "verificationClosedAt": "2026-11-28T18:12:02.845Z",
-    "verificationFile": "editorial/verification/2026-11-28-publication.json",
-    "sourceCommit": "951dc12f1bc15bc40cc10f69509a6ad454df213c",
-    "siteAndRedirects": 1132,
-    "allSitemapHtmlPages": 1122,
-    "allLocalizedGuideHtmlPages": 518,
+    "verifiedAt": "2026-11-29T18:14:11.536Z",
+    "sourceCommit": "2bf243c87cbff61b806f5ffd431d68e5afd9fed3",
+    "verificationFile": "editorial/verification/2026-11-29-publication.json",
+    "siteAndRedirects": 1140,
+    "allSitemapHtmlPages": 1130,
+    "allLocalizedGuideHtmlPages": 522,
     "localProductionBrowserTests": 8,
-    "localProductionScope": {
-      "focusedCurrentBuildGuideCases": 8,
-      "wholeLocalSuiteClaimed": false
-    },
-    "fullSourceProductionTestsInGitHub": 1096,
-    "batchHttpsRequests": 86,
+    "fullSourceProductionTestsInGitHub": 1104,
     "batchLocalizedVersionsVerified": 4,
-    "batchOriginalTopicsVerified": 2,
     "selectedPhotoFilesVerified": 50,
     "publicBrowserFlows": 8,
     "note": "Independent phase counts are not summed."
   },
-  "latestDeploymentVerification": "editorial/verification/2026-11-28-publication.json",
-  "latestDeploymentVerifiedAt": "2026-11-28T18:12:02.845Z",
+  "latestDeploymentVerification": "editorial/verification/2026-11-29-publication.json",
+  "latestDeploymentVerifiedAt": "2026-11-29T18:29:06.723Z",
   "photoCoverage": {
-    "originalRecommendations": 1126,
-    "localizedRecommendations": 2252,
+    "originalRecommendations": 1136,
+    "localizedRecommendations": 2272,
     "allPlacesHavePhotographs": true
   },
   "adsense": {
@@ -146,35 +139,29 @@
       "mx",
       "us"
     ],
-    "priorityOriginals": 118,
+    "priorityOriginals": 120,
     "initialTargetOriginals": 100,
     "remainingOriginals": 0,
-    "verification": "editorial/verification/2026-11-28-publication.json",
+    "verification": "editorial/verification/2026-11-29-publication.json",
     "targetCoveredOriginals": 100,
     "aboveTargetOriginals": 18,
     "targetCappedOriginals": 100,
-    "excessOriginals": 18
+    "excessOriginals": 20
   },
   "technicalIndexability": {
-    "verifiedAt": "2026-11-28T18:00:25.757Z",
-    "verificationClosedAt": "2026-11-28T18:12:02.845Z",
-    "sourceCommit": "951dc12f1bc15bc40cc10f69509a6ad454df213c",
-    "verificationFile": "editorial/verification/2026-11-28-publication.json",
-    "sitemapUrls": 1122,
-    "httpUrlsChecked": 1122,
-    "localizedGuidesCheckedInHtml": 518,
+    "verifiedAt": "2026-11-29T18:14:11.536Z",
+    "verificationClosedAt": "2026-11-29T18:29:06.723Z",
+    "sourceCommit": "2bf243c87cbff61b806f5ffd431d68e5afd9fed3",
+    "verificationFile": "editorial/verification/2026-11-29-publication.json",
+    "sitemapUrls": 1130,
+    "httpUrlsChecked": 1130,
+    "localizedGuidesCheckedInHtml": 522,
     "allSitemapPagesReachableThroughHtml": true,
     "unreachableSitemapPages": 0,
     "maximumGuideClickDepth": 2,
-    "duplicateTitlesWithinLocale": 0,
     "newArticles": 2,
     "newLocalizations": 4,
-    "googleIndexationVerified": false,
-    "evidence": {
-      "wholeSiteFile": "editorial/verification/2026-11-28-publication.json",
-      "wholeSiteResultSha256": "772a4cf7c3c20808d02868d055d626e5f75213a971f1624a8b50594d6c53b401",
-      "wholeSiteRunSha256": "4ab8faa2c2fe3620de23405c6879cae1c6f6ff203ea538706ff19d1bfe15b720"
-    }
+    "googleIndexationVerified": false
   },
   "mobilePerformance": {
     "verifiedAt": "2026-11-10T00:27:13.086746+00:00",
@@ -567,50 +554,56 @@
         "wholeSiteResultSha256": "6ee77e40a970721201887b2b17644fc4adfc8ec968b36b11143fd9d2ade0722d",
         "wholeSiteRunSha256": "862bb9084c485ac0ac9080c283913bd42bb3a8a743ca1ec794532f2457b6a5cd"
       }
+    },
+    {
+      "verifiedAt": "2026-11-28T18:00:25.757Z",
+      "verificationClosedAt": "2026-11-28T18:12:02.845Z",
+      "sourceCommit": "951dc12f1bc15bc40cc10f69509a6ad454df213c",
+      "verificationFile": "editorial/verification/2026-11-28-publication.json",
+      "sitemapUrls": 1122,
+      "httpUrlsChecked": 1122,
+      "localizedGuidesCheckedInHtml": 518,
+      "allSitemapPagesReachableThroughHtml": true,
+      "unreachableSitemapPages": 0,
+      "maximumGuideClickDepth": 2,
+      "duplicateTitlesWithinLocale": 0,
+      "newArticles": 2,
+      "newLocalizations": 4,
+      "googleIndexationVerified": false,
+      "evidence": {
+        "wholeSiteFile": "editorial/verification/2026-11-28-publication.json",
+        "wholeSiteResultSha256": "772a4cf7c3c20808d02868d055d626e5f75213a971f1624a8b50594d6c53b401",
+        "wholeSiteRunSha256": "4ab8faa2c2fe3620de23405c6879cae1c6f6ff203ea538706ff19d1bfe15b720"
+      }
     }
   ],
   "latestFullSitePublicationVerification": {
-    "verifiedAt": "2026-11-28T18:00:25.757Z",
-    "verificationClosedAt": "2026-11-28T18:12:02.845Z",
-    "sourceCommit": "951dc12f1bc15bc40cc10f69509a6ad454df213c",
-    "verificationFile": "editorial/verification/2026-11-28-publication.json",
-    "sitemapUrls": 1122,
-    "httpUrlsChecked": 1122,
-    "localizedGuidesCheckedInHtml": 518,
+    "verifiedAt": "2026-11-29T18:14:11.536Z",
+    "verificationClosedAt": "2026-11-29T18:29:06.723Z",
+    "sourceCommit": "2bf243c87cbff61b806f5ffd431d68e5afd9fed3",
+    "verificationFile": "editorial/verification/2026-11-29-publication.json",
+    "sitemapUrls": 1130,
+    "httpUrlsChecked": 1130,
+    "localizedGuidesCheckedInHtml": 522,
     "allSitemapPagesReachableThroughHtml": true,
     "unreachableSitemapPages": 0,
     "maximumGuideClickDepth": 2,
-    "duplicateTitlesWithinLocale": 0,
     "newArticles": 2,
     "newLocalizations": 4,
     "googleIndexationVerified": false,
-    "evidence": {
-      "wholeSiteFile": "editorial/verification/2026-11-28-publication.json",
-      "wholeSiteResultSha256": "772a4cf7c3c20808d02868d055d626e5f75213a971f1624a8b50594d6c53b401",
-      "wholeSiteRunSha256": "4ab8faa2c2fe3620de23405c6879cae1c6f6ff203ea538706ff19d1bfe15b720"
-    },
-    "scope": "Entire exact-source sitemap checked; newArticles/newLocalizations refer only to this daily batch."
+    "scope": "Entire exact-source public sitemap."
   },
   "latestBatchVerificationClosure": {
-    "verificationCompletedAt": "2026-11-28T18:12:02.845Z",
-    "verificationFile": "editorial/verification/2026-11-28-publication.json",
-    "sourceCommit": "951dc12f1bc15bc40cc10f69509a6ad454df213c",
-    "reservationDay": "2026-11-28",
-    "firstPublicationNewYorkDate": "2026-11-28",
-    "verificationCompletionNewYorkDate": "2026-11-28",
+    "verificationCompletedAt": "2026-11-29T18:29:06.723Z",
+    "verificationFile": "editorial/verification/2026-11-29-publication.json",
+    "sourceCommit": "2bf243c87cbff61b806f5ffd431d68e5afd9fed3",
+    "reservationDay": "2026-11-29",
+    "firstPublicationNewYorkDate": "2026-11-29",
     "originalsVerified": 2,
     "localizedVersionsVerified": 4,
     "documentaryPhotosVerified": 10,
     "optimizedPhotoFilesVerified": 50,
-    "publicationCadenceConfigurationUnchanged": true,
-    "authorization": {
-      "kind": "daily-two",
-      "priorVerifiedOriginalsToday": 0,
-      "priorVerifiedTopicIdsToday": [],
-      "authorizedTotalUniqueOriginalsToday": 2,
-      "dailyScheduleTargetUnchanged": 2,
-      "scheduleChanged": false
-    }
+    "publicationCadenceConfigurationUnchanged": true
   },
   "supersededPublicationVerificationHistory": [
     {
@@ -2300,6 +2293,117 @@
             "wholeLocalSuiteClaimed": false
           },
           "fullSourceProductionTestsInGitHub": 1088,
+          "batchHttpsRequests": 86,
+          "batchLocalizedVersionsVerified": 4,
+          "batchOriginalTopicsVerified": 2,
+          "selectedPhotoFilesVerified": 50,
+          "publicBrowserFlows": 8,
+          "note": "Independent phase counts are not summed."
+        }
+      }
+    },
+    {
+      "supersededAt": "2026-11-29T18:29:06.723Z",
+      "status": "superseded-historical-inventory-metadata",
+      "inheritedFromRepositoryCommit": "c82e3bc0c444b47d5afc44cb4c95281a669d6dd9",
+      "previousInventorySha256": "2bb60a4cebd564db1cb1dda225da7b5112d7e39f1a72df6f44e63794d0eeec29",
+      "previousInventoryVerifiedAt": "2026-11-28T18:12:02.845Z",
+      "previousInventoryVerificationFile": "editorial/verification/2026-11-28-publication.json",
+      "records": {
+        "countrySeoStrategy": {
+          "priorityCountries": [
+            "it",
+            "jp",
+            "mx",
+            "us"
+          ],
+          "priorityOriginals": 118,
+          "initialTargetOriginals": 100,
+          "remainingOriginals": 0,
+          "verification": "editorial/verification/2026-11-28-publication.json",
+          "targetCoveredOriginals": 100,
+          "aboveTargetOriginals": 18,
+          "targetCappedOriginals": 100,
+          "excessOriginals": 18
+        },
+        "technicalIndexability": {
+          "verifiedAt": "2026-11-28T18:00:25.757Z",
+          "verificationClosedAt": "2026-11-28T18:12:02.845Z",
+          "sourceCommit": "951dc12f1bc15bc40cc10f69509a6ad454df213c",
+          "verificationFile": "editorial/verification/2026-11-28-publication.json",
+          "sitemapUrls": 1122,
+          "httpUrlsChecked": 1122,
+          "localizedGuidesCheckedInHtml": 518,
+          "allSitemapPagesReachableThroughHtml": true,
+          "unreachableSitemapPages": 0,
+          "maximumGuideClickDepth": 2,
+          "duplicateTitlesWithinLocale": 0,
+          "newArticles": 2,
+          "newLocalizations": 4,
+          "googleIndexationVerified": false,
+          "evidence": {
+            "wholeSiteFile": "editorial/verification/2026-11-28-publication.json",
+            "wholeSiteResultSha256": "772a4cf7c3c20808d02868d055d626e5f75213a971f1624a8b50594d6c53b401",
+            "wholeSiteRunSha256": "4ab8faa2c2fe3620de23405c6879cae1c6f6ff203ea538706ff19d1bfe15b720"
+          }
+        },
+        "latestFullSitePublicationVerification": {
+          "verifiedAt": "2026-11-28T18:00:25.757Z",
+          "verificationClosedAt": "2026-11-28T18:12:02.845Z",
+          "sourceCommit": "951dc12f1bc15bc40cc10f69509a6ad454df213c",
+          "verificationFile": "editorial/verification/2026-11-28-publication.json",
+          "sitemapUrls": 1122,
+          "httpUrlsChecked": 1122,
+          "localizedGuidesCheckedInHtml": 518,
+          "allSitemapPagesReachableThroughHtml": true,
+          "unreachableSitemapPages": 0,
+          "maximumGuideClickDepth": 2,
+          "duplicateTitlesWithinLocale": 0,
+          "newArticles": 2,
+          "newLocalizations": 4,
+          "googleIndexationVerified": false,
+          "evidence": {
+            "wholeSiteFile": "editorial/verification/2026-11-28-publication.json",
+            "wholeSiteResultSha256": "772a4cf7c3c20808d02868d055d626e5f75213a971f1624a8b50594d6c53b401",
+            "wholeSiteRunSha256": "4ab8faa2c2fe3620de23405c6879cae1c6f6ff203ea538706ff19d1bfe15b720"
+          },
+          "scope": "Entire exact-source sitemap checked; newArticles/newLocalizations refer only to this daily batch."
+        },
+        "latestBatchVerificationClosure": {
+          "verificationCompletedAt": "2026-11-28T18:12:02.845Z",
+          "verificationFile": "editorial/verification/2026-11-28-publication.json",
+          "sourceCommit": "951dc12f1bc15bc40cc10f69509a6ad454df213c",
+          "reservationDay": "2026-11-28",
+          "firstPublicationNewYorkDate": "2026-11-28",
+          "verificationCompletionNewYorkDate": "2026-11-28",
+          "originalsVerified": 2,
+          "localizedVersionsVerified": 4,
+          "documentaryPhotosVerified": 10,
+          "optimizedPhotoFilesVerified": 50,
+          "publicationCadenceConfigurationUnchanged": true,
+          "authorization": {
+            "kind": "daily-two",
+            "priorVerifiedOriginalsToday": 0,
+            "priorVerifiedTopicIdsToday": [],
+            "authorizedTotalUniqueOriginalsToday": 2,
+            "dailyScheduleTargetUnchanged": 2,
+            "scheduleChanged": false
+          }
+        },
+        "httpCheckBreakdown": {
+          "verifiedAt": "2026-11-28T18:00:25.757Z",
+          "verificationClosedAt": "2026-11-28T18:12:02.845Z",
+          "verificationFile": "editorial/verification/2026-11-28-publication.json",
+          "sourceCommit": "951dc12f1bc15bc40cc10f69509a6ad454df213c",
+          "siteAndRedirects": 1132,
+          "allSitemapHtmlPages": 1122,
+          "allLocalizedGuideHtmlPages": 518,
+          "localProductionBrowserTests": 8,
+          "localProductionScope": {
+            "focusedCurrentBuildGuideCases": 8,
+            "wholeLocalSuiteClaimed": false
+          },
+          "fullSourceProductionTestsInGitHub": 1096,
           "batchHttpsRequests": 86,
           "batchLocalizedVersionsVerified": 4,
           "batchOriginalTopicsVerified": 2,

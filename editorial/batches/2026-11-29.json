@@ -2,13 +2,13 @@
   "id": "2026-11-29",
   "timeZone": "America/New_York",
   "createdAt": "2026-11-29T17:10:54.533Z",
-  "status": "reserved-not-generated",
+  "status": "published",
   "topicIds": [
     "st-augustine",
     "lecce"
   ],
   "requestedCount": 2,
-  "publishedCount": 0,
+  "publishedCount": 2,
   "errors": [],
   "execution": {
     "executionId": "c3285a53-dd7d-4a82-8b15-7a8ec64963ba",
@@ -21,13 +21,41 @@
       "lecce"
     ],
     "startedAt": "2026-11-29T17:07:25.571822+00:00",
-    "status": "reserved-active",
-    "leaseUntil": "2026-11-29T23:11:33.022208+00:00",
-    "heartbeatAt": "2026-11-29T17:11:33.022218+00:00"
+    "status": "completed-verified",
+    "leaseUntil": "2026-11-29T18:29:06.723Z",
+    "heartbeatAt": "2026-11-29T18:29:06.723Z",
+    "completedAt": "2026-11-29T18:29:06.723Z"
   },
   "dailyCensus": {
     "newYorkDate": "2026-11-29",
     "priorVerifiedOriginals": 0,
     "censusSha256": "5d45511bf1ce861fe878936773b0ea95a8297bc8ea041913f68614e22ad1465f"
-  }
+  },
+  "publishedTopicIds": [
+    "st-augustine",
+    "lecce"
+  ],
+  "verifiedTopicCount": 2,
+  "localizedVersionsPublished": 4,
+  "documentaryPhotosPublished": 10,
+  "optimizedPhotoFiles": 50,
+  "citedSourceDocuments": 14,
+  "publishedCommit": "2bf243c87cbff61b806f5ffd431d68e5afd9fed3",
+  "publiclyVerifiedAt": "2026-11-29T18:29:06.723Z",
+  "firstPublicationNewYorkDate": "2026-11-29",
+  "publicVerification": "editorial/verification/2026-11-29-publication.json",
+  "publicUrls": {
+    "es": [
+      "https://maletafeliz.com/es/guias/que-ver-en-st-augustine-florida-5-lugares/",
+      "https://maletafeliz.com/es/guias/que-ver-en-lecce-5-lugares/"
+    ],
+    "en": [
+      "https://maletafeliz.com/en/guides/things-to-do-st-augustine-florida-5-places/",
+      "https://maletafeliz.com/en/guides/things-to-do-lecce-5-places/"
+    ]
+  },
+  "sameDayUniqueVerifiedTopics": [
+    "st-augustine",
+    "lecce"
+  ]
 }

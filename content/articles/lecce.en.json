@@ -1,0 +1,226 @@
+{
+  "id": "lecce",
+  "destinationId": "lecce",
+  "locale": "en",
+  "intent": "lecce-first-visit-five-heritage-places",
+  "status": "published",
+  "title": "5 places to visit in Lecce: Baroque streets and Roman ruins",
+  "slug": "things-to-do-lecce-5-places",
+  "description": "Discover Lecce Cathedral, Santa Croce, the Roman amphitheatre, Porta Napoli and Charles V Castle. Compare tickets and plan a practical walk through the centre.",
+  "keyword": "places to visit in Lecce",
+  "relatedQueries": [
+    "Lecce Baroque architecture",
+    "Lecce church tickets",
+    "Lecce Roman amphitheatre",
+    "Porta Napoli"
+  ],
+  "coverImageId": "n29-le-napoli-photo",
+  "relatedIds": [
+    "salerno",
+    "palermo",
+    "rome"
+  ],
+  "sources": [
+    {
+      "id": "n29-le-amphitheatre",
+      "url": "https://museipuglia.cultura.gov.it/musei/anfiteatro-e-teatro-romano-di-lecce/",
+      "title": "Musei nazionali Puglia — Teatro e Anfiteatro Romano di Lecce",
+      "accessedAt": "2026-11-29T17:10:07.343Z",
+      "evidenceFile": "content/research/n29-le-amphitheatre.json"
+    },
+    {
+      "id": "n29-le-castle",
+      "url": "https://cultura.gov.it/luogo/castello-carlo-v-di-lecce",
+      "title": "Ministero della cultura — Castello Carlo V di Lecce",
+      "accessedAt": "2026-11-29T17:12:34.798Z",
+      "evidenceFile": "content/research/n29-le-castle.json"
+    },
+    {
+      "id": "n29-le-churches",
+      "url": "https://www.chieselecce.it/en/places/",
+      "title": "LeccEcclesiae — The Baroque tour in Lecce",
+      "accessedAt": "2026-11-29T17:10:01.022Z",
+      "evidenceFile": "content/research/n29-le-churches.json"
+    },
+    {
+      "id": "n29-le-croce",
+      "url": "https://www.chieselecce.it/santa-croce/",
+      "title": "LeccEcclesiae — Basilica di Santa Croce",
+      "accessedAt": "2026-11-29T17:12:38.746Z",
+      "evidenceFile": "content/research/n29-le-croce.json"
+    },
+    {
+      "id": "n29-le-duomo",
+      "url": "https://www.cattedraledilecce.it/il-duomo/",
+      "title": "Cattedrale di Lecce — Il Duomo",
+      "accessedAt": "2026-11-29T17:12:37.308Z",
+      "evidenceFile": "content/research/n29-le-duomo.json"
+    },
+    {
+      "id": "n29-le-info",
+      "url": "https://www.chieselecce.it/en/info/",
+      "title": "LeccEcclesiae — Visitor information",
+      "accessedAt": "2026-11-29T17:10:01.983Z",
+      "evidenceFile": "content/research/n29-le-info.json"
+    },
+    {
+      "id": "n29-le-region",
+      "url": "https://interregaismart.regione.puglia.it/web/guest/-/lecce-citt%C3%A0-della-fede-e-della-tradizione-1",
+      "title": "Regione Puglia — Lecce, città della fede e della tradizione",
+      "accessedAt": "2026-11-29T17:09:59.645Z",
+      "evidenceFile": "content/research/n29-le-region.json"
+    }
+  ],
+  "intro": [
+    "For a first visit to Lecce, start with the Cathedral, Basilica of Santa Croce, the Roman amphitheatre in Piazza Sant’Oronzo, Porta Napoli and Charles V Castle. These five places have different functions: worship, urban display, ancient entertainment, entry to the city and defence. Their pale stone creates a visual connection, but looking for differences makes the walk more rewarding than collecting a sequence of similar-looking facades.",
+    "The selection is designed as a walk through the centre, with interiors chosen according to your interests. You do not need every admission product or every monument in one morning. Official pages were checked on 29 November 2026; reconfirm the products and hours for your travel date. The documentary photographs are archival and do not establish present access, completed restoration work or a current events programme."
+  ],
+  "quickFacts": [
+    {
+      "label": "Type of visit",
+      "value": "A central walking route with optional interiors."
+    },
+    {
+      "label": "Church tickets",
+      "value": "The basic LeccEcclesiae circuit differs from the bell-tower product."
+    },
+    {
+      "label": "October–March",
+      "value": "Published circuit hours 9 am–6 pm, subject to religious services."
+    },
+    {
+      "label": "Castle",
+      "value": "The Ministry distinguishes a free courtyard from rooms visited on a guided tour."
+    }
+  ],
+  "sections": [
+    {
+      "id": "duomo",
+      "kind": "place",
+      "heading": "1. Lecce Cathedral: look at the square and the facades",
+      "imageId": "n29-le-duomo-photo",
+      "sourceIds": [
+        "n29-le-duomo",
+        "n29-le-region",
+        "n29-le-info"
+      ],
+      "paragraphs": [
+        "Piazza Duomo lets you understand the Cathedral as part of an ensemble, together with the bell tower and the buildings enclosing the space. Before entering, look from more than one position. The decorated side facade has a presence that becomes clearer as your viewpoint changes. The 2025 documentary photograph shows this side of the Cathedral; it is not an image of the whole square or evidence of today’s entrance arrangements.",
+        "The Cathedral’s own account dates the foundation stone of the new building to 1659 and describes difficulties during construction. That background presents the current ensemble as a result of successive choices and building work. Look at the relationship between the wall, doorway and square rather than treating each carved detail as an isolated object. Allowing time outside gives the interior a useful architectural setting.",
+        "For an interior visit, consult the LeccEcclesiae circuit. The bell-tower ascent belongs to a different product from the basic circuit and should not be assumed to come with every ticket. Cultural visits to churches pause before and during religious services. If a service is taking place, visit another part of the route and return when appropriate, respecting the people using the building as a place of worship."
+      ]
+    },
+    {
+      "id": "santa-croce",
+      "kind": "place",
+      "heading": "2. Santa Croce: read the facade before moving inside",
+      "imageId": "n29-le-croce-photo",
+      "sourceIds": [
+        "n29-le-croce",
+        "n29-le-churches"
+      ],
+      "paragraphs": [
+        "The Basilica of Santa Croce brings the city’s Baroque identity into sharp focus. Its operator highlights the rose window and the facade’s repertoire of angels, saints, human figures and animals. Begin far enough back to understand the composition and its levels, then move towards one detail. This is more useful than trying to capture every carving from a single position without first seeing how the parts work together.",
+        "LeccEcclesiae dates the present building to 1549–1646, after an earlier Santa Croce near the castle was demolished. This helps avoid confusing the two buildings or presenting the current basilica as an unchanged medieval structure. The 2022 photograph shows the rose window and facade in their street setting; it does not guarantee a visit without scaffolding, crowds or temporary changes to the way the building is approached.",
+        "Santa Croce is part of the church circuit, but special activities may be sold separately. Compare the name of a ticket with what you actually want to see. If the interior matters to you, leave enough time to look around rather than relying only on the final minutes of opening. An exterior stop can be valuable, although it is a different experience from entering the spaces included in cultural admission."
+      ]
+    },
+    {
+      "id": "anfiteatro",
+      "kind": "place",
+      "heading": "3. Roman amphitheatre and Piazza Sant’Oronzo: find the ancient city",
+      "imageId": "n29-le-amphi-photo",
+      "sourceIds": [
+        "n29-le-amphitheatre",
+        "n29-le-region"
+      ],
+      "paragraphs": [
+        "The Roman amphitheatre introduces a much earlier layer than the Baroque churches. It sits in Piazza Sant’Oronzo within the present city, and the regional museum authority explains that roughly one third of the original building is visible. Examine the seating, arena and their relationship with the square above. The unexposed part continues beneath later spaces and buildings, so the excavated outline is not the monument’s complete perimeter.",
+        "Excavation begun by Cosimo De Giorgi in 1900 and continued over subsequent decades revealed the recognisable section. This gives the site a second story: you are seeing both Roman remains and modern decisions about the city. There is no need to imagine a complete reconstruction or claim a precise ancient construction date when the official account itself treats the early chronology cautiously.",
+        "Separate viewing the remains from the square from entering the archaeological area. Check the manager’s current arrangements; a past announcement of a special opening does not establish normal admission. The 2014 photograph includes chairs arranged within the exposed area, documenting that moment rather than promising a current performance. Do not confuse this amphitheatre beside the square with the Roman theatre also covered by the same institutional website."
+      ]
+    },
+    {
+      "id": "porta-napoli",
+      "kind": "place",
+      "heading": "4. Porta Napoli: understand an entrance to the historic centre",
+      "imageId": "n29-le-napoli-photo",
+      "sourceIds": [
+        "n29-le-region"
+      ],
+      "paragraphs": [
+        "Porta Napoli is one of the surviving historic gates identified in the regional account of Lecce. Its arch provides a useful outdoor pause between interiors. Look at the opening, columns and upper decoration, then compare the monument with the scale of the streets behind it. The 2022 photograph records the structure from outside; it does not establish present traffic arrangements or an unrestricted route for vehicles.",
+        "Place this stop at the beginning if it fits your accommodation or arrival point, or leave it for a different block if starting near the Cathedral. There is little value in crossing the centre twice simply to follow a numbered list. Save all five locations on your map and choose an approach that avoids unnecessary backtracking. The numbering explains places, rather than imposing a public-transport itinerary.",
+        "This stop is about observing a form of urban architecture different from the churches and amphitheatre. Keep access clear when taking photographs and check crossings before moving to another viewpoint. If arriving by car, a historic gate is not an invitation to drive through or park beside it. Confirm authorised access and parking beforehand, then leave the vehicle where permitted and approach the centre on an appropriate route."
+      ]
+    },
+    {
+      "id": "castillo",
+      "kind": "place",
+      "heading": "5. Charles V Castle: distinguish the courtyard from the rooms",
+      "imageId": "n29-le-castle-photo",
+      "sourceIds": [
+        "n29-le-castle",
+        "n29-le-region"
+      ],
+      "paragraphs": [
+        "Charles V Castle explains Lecce’s defensive role. The Ministry of Culture describes the medieval fortification receiving a Renaissance structure with thick walls and bastions between 1539 and 1549. Compare this defensive architecture with the elaborate religious facades rather than expecting another church-like interior. Consider the scale of the entrances and the mass of the walls; the 2021 photograph identifies the west facade and Porta Reale.",
+        "The same official record distinguishes an inner courtyard described as free from exhibition rooms accessible on a guided visit included in the relevant admission. Entering the courtyard does not automatically permit exploration of every level or room. Decide between a brief architectural introduction and an interior tour before adding another paid visit. The castle is not included in the church-circuit ticket.",
+        "When checked on 29 November 2026, the Ministry listed Tuesday–Sunday opening from 10 am to 8 pm, a ticket office until 7 pm and normal Monday closure. It also listed a general admission price of €10 for the stated visit. Recheck guided departures and any special-opening notice for your date. Building hours do not mean an immediate guided departure is available, and the suitable accessible route depends on which spaces your visit includes."
+      ]
+    },
+    {
+      "id": "tickets",
+      "kind": "practical",
+      "heading": "Tickets and opening hours: compare the actual products",
+      "sourceIds": [
+        "n29-le-info",
+        "n29-le-churches",
+        "n29-le-castle"
+      ],
+      "paragraphs": [
+        "The general full-price basic LeccEcclesiae circuit was listed at €11 and the option including the bell tower at €21 when checked. These are different from reduced admission and special activities. The circuit ticket provides one entry to each included site over 15 days, rather than unlimited repeat access. The central ticket office is in the former Seminary at Piazza Duomo 5, with another at Santa Croce.",
+        "The operator’s current visitor information gives 9 am–6 pm for October–March and 9 am–9 pm for April–September, with normal last entry 15 minutes before closing. Visits pause 15 minutes before a religious service and throughout it. Give the calendar for your date priority over a generic statement that the sites open daily. Those hours cover the circuit sites, not every attraction in Lecce."
+      ]
+    },
+    {
+      "id": "route",
+      "kind": "practical",
+      "heading": "Divide the walk and choose the interiors that matter",
+      "sourceIds": [
+        "n29-le-region",
+        "n29-le-info",
+        "n29-le-amphitheatre"
+      ],
+      "paragraphs": [
+        "Group the Cathedral and Santa Croce with the streets and squares connecting them, then place the amphitheatre and castle around the access you intend to use. If choosing a guided castle visit, secure that block first and fit the rest around it. For an unhurried day, selecting the interior that interests you most usually helps more than reducing every stop to a few minutes.",
+        "Bring water, suitable footwear and a saved map. Historic streets and monumental areas do not necessarily have a uniform surface or an identical route for every mobility need. Ask about access to each interior and keep room for breaks. Separate admissions from food, transport and parking in your budget; the selection does not assume a single price or pass covering the entire day."
+      ]
+    }
+  ],
+  "itinerary": [
+    "First block: join the route at Porta Napoli or whichever point best fits your arrival, and locate all five stops. At Piazza Duomo, begin with the ensemble outside and check whether a service affects entry. Leave a proper break rather than planning a continuous chain of interiors.",
+    "Second block: spend time at Santa Croce, then move towards Piazza Sant’Oronzo to interpret the amphitheatre. If entering the archaeological area, fit the other stops around its confirmed arrangements. Viewing from a public space and taking an interior visit are different experiences and should remain separate in the budget.",
+    "Third block: finish at the castle if an appropriate guided visit is available, or explore the exterior and courtyard when access permits. If travelling on its normal Monday closing day, move the interior to another date. A special opening announced for a different day is not a promise for your visit."
+  ],
+  "faq": [
+    {
+      "question": "Can you explore these five Lecce places on foot?",
+      "answer": "The selection brings together central places and is designed as a walking route. Your arrival point, pace and choice of interiors determine the overall walking involved. Save every location before setting the order, and ask about particular entrances if your party needs to avoid steps or uneven surfaces."
+    },
+    {
+      "question": "Does the church ticket include the castle and amphitheatre?",
+      "answer": "Do not treat them as part of the same admission. LeccEcclesiae is a circuit of ecclesiastical sites, with products differing according to whether the bell tower is included. The castle and archaeological area have separate conditions even when their surroundings form part of the same walking route."
+    },
+    {
+      "question": "Do you need the bell-tower ascent to enjoy the Cathedral?",
+      "answer": "No. The square, facades and an interior Cathedral visit have their own interest. The ascent is an optional choice that changes the ticket product and your planning. Decide according to your interests and needs, and check its access conditions rather than assuming it comes with every admission."
+    },
+    {
+      "question": "What changes on a Monday or during a religious service?",
+      "answer": "The Ministry record lists normal Monday closure at the castle, with possible announced exceptions. Cultural visits to churches pause before and during services. Check each calendar and arrange the stops so that the whole walk does not depend on one particular interior being open at a precise time."
+    }
+  ],
+  "conclusion": "Lecce becomes more interesting when you notice what its buildings were for as well as their decoration. The Cathedral and Santa Croce explain part of its Baroque identity, while the amphitheatre, gate and castle reveal other layers. Choose interiors deliberately, check calendars and leave room to walk. The Salerno, Palermo and Rome guides can help shape other Italian stages without treating them as hurried extensions of this route.",
+  "publishedAt": "2026-11-29T17:28:53.146356+00:00"
+}

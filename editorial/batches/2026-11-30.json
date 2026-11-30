@@ -1,0 +1,26 @@
+{
+  "id": "2026-11-30",
+  "timeZone": "America/New_York",
+  "createdAt": "2026-11-30T17:11:28.395Z",
+  "status": "reserved-not-generated",
+  "topicIds": [
+    "taxco",
+    "kumamoto"
+  ],
+  "requestedCount": 2,
+  "publishedCount": 0,
+  "errors": [],
+  "execution": {
+    "executionId": "75ca9c8d-b1e0-4cec-9485-507a5da44f8b",
+    "status": "active",
+    "heartbeatAt": "2026-11-30T17:11:28.434556+00:00",
+    "leaseUntil": "2026-11-30T23:11:28.434556+00:00"
+  },
+  "dailyCensus": {
+    "date": "2026-11-30",
+    "timeZone": "America/New_York",
+    "priorVerifiedUniqueOriginals": 0,
+    "authorizedTarget": 2,
+    "checkedAllBatchesAndManualReceipts": true
+  }
+}

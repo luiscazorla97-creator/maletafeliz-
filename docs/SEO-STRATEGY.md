@@ -236,3 +236,8 @@ Cobertura prioritaria: it 34/30, jp 30/25, mx 28/25, us 26/20. 100 plazas cubier
 ## Dos guías nuevas verificadas: 2026-11-29 — tanda diaria
 
 St. Augustine y Lecce: dos originales y cuatro versiones completas, con 14 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 261 originales y 522 versiones. Ambos proyectos Cloudflare completaron `2bf243c87cbff61b806f5ffd431d68e5afd9fed3`. Sitemap: 1130 URLs. Guías completas en HTML: 522. CI: 1239 pruebas (1104 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-11-29-publication.json`.
+
+
+## Dos guías nuevas verificadas: 2026-11-30 — tanda diaria
+
+Taxco y Kumamoto: dos originales y cuatro versiones completas, con 17 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 263 originales y 526 versiones. Ambos proyectos Cloudflare completaron `23598b1d0d97384ab50819e4ff91e1ca1a7534eb`. Sitemap: 1138 URLs. Guías completas en HTML: 526. CI: 1247 pruebas (1112 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-11-30-publication.json`.

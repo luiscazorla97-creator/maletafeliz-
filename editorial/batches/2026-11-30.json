@@ -2,19 +2,20 @@
   "id": "2026-11-30",
   "timeZone": "America/New_York",
   "createdAt": "2026-11-30T17:11:28.395Z",
-  "status": "reserved-not-generated",
+  "status": "published",
   "topicIds": [
     "taxco",
     "kumamoto"
   ],
   "requestedCount": 2,
-  "publishedCount": 0,
+  "publishedCount": 2,
   "errors": [],
   "execution": {
     "executionId": "75ca9c8d-b1e0-4cec-9485-507a5da44f8b",
-    "status": "active",
-    "heartbeatAt": "2026-11-30T17:11:28.434556+00:00",
-    "leaseUntil": "2026-11-30T23:11:28.434556+00:00"
+    "status": "completed-verified",
+    "heartbeatAt": "2026-11-30T18:46:07.954Z",
+    "leaseUntil": "2026-11-30T18:46:07.954Z",
+    "completedAt": "2026-11-30T18:46:07.954Z"
   },
   "dailyCensus": {
     "date": "2026-11-30",
@@ -22,5 +23,32 @@
     "priorVerifiedUniqueOriginals": 0,
     "authorizedTarget": 2,
     "checkedAllBatchesAndManualReceipts": true
-  }
+  },
+  "publishedTopicIds": [
+    "taxco",
+    "kumamoto"
+  ],
+  "verifiedTopicCount": 2,
+  "localizedVersionsPublished": 4,
+  "documentaryPhotosPublished": 10,
+  "optimizedPhotoFiles": 50,
+  "citedSourceDocuments": 17,
+  "publishedCommit": "23598b1d0d97384ab50819e4ff91e1ca1a7534eb",
+  "publiclyVerifiedAt": "2026-11-30T18:46:07.954Z",
+  "firstPublicationNewYorkDate": "2026-11-30",
+  "publicVerification": "editorial/verification/2026-11-30-publication.json",
+  "publicUrls": {
+    "es": [
+      "https://maletafeliz.com/es/guias/que-ver-en-taxco-5-lugares/",
+      "https://maletafeliz.com/es/guias/que-ver-en-kumamoto-5-lugares/"
+    ],
+    "en": [
+      "https://maletafeliz.com/en/guides/things-to-do-taxco-5-places/",
+      "https://maletafeliz.com/en/guides/things-to-do-kumamoto-5-places/"
+    ]
+  },
+  "sameDayUniqueVerifiedTopics": [
+    "taxco",
+    "kumamoto"
+  ]
 }

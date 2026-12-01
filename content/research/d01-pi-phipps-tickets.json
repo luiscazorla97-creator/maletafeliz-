@@ -1,0 +1,42 @@
+{
+  "id": "d01-pi-phipps-tickets",
+  "url": "https://www.phipps.conservatory.org/tickets/",
+  "title": "Phipps Conservatory — Timed tickets",
+  "requestedAt": "2026-12-01T17:11:28.484Z",
+  "facts": [
+    {
+      "fact": "Timed tickets specify date and arrival time; advance booking is strongly recommended generally and mandatory for members/nonmembers during Holiday Magic.",
+      "location": "Timed ticket FAQ; current seasonal calendar"
+    },
+    {
+      "fact": "Current seasonal calendar lists late holiday opening with exceptions, December 24 closing at 17:00 and reopening December 26 at 09:30. These are seasonal, not year-round hours.",
+      "location": "Timed ticket FAQ; current seasonal calendar"
+    },
+    {
+      "fact": "Operator recommends at least two hours; re-entry is not permitted and tickets are nonrefundable/nonexchangeable. Prices are tiered, so no single evergreen adult admission is adopted.",
+      "location": "Timed ticket FAQ; current seasonal calendar"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-01T17:11:29.122Z",
+  "finalUrl": "https://www.phipps.conservatory.org/tickets/",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "6b4775972bdb46f297218e3f969500d03fd3cc1b2890f349980774bcdbd931d9",
+  "contentSha256": "6b4775972bdb46f297218e3f969500d03fd3cc1b2890f349980774bcdbd931d9",
+  "textSha256": "7539f6bc5d7456a5c9b066e968ad79c2bde4053015d44ba22e2bc370eea04c13",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d01/captures/d01-pi-phipps-tickets.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d01/captures/d01-pi-phipps-tickets.txt",
+  "responseBytes": 54210,
+  "success": true,
+  "redactions": [],
+  "readExcerpt": {
+    "text": "Re-entry is not permitted.",
+    "location": "Timed ticket FAQ; current seasonal calendar"
+  },
+  "reviewer": "Codex /root — actual captured official source sections read",
+  "reviewedAt": "2026-12-01T17:16:41.560124+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Checked facts and a brief excerpt only; complete response retained privately."
+}

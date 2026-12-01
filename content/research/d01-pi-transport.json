@@ -1,0 +1,48 @@
+{
+  "id": "d01-pi-transport",
+  "url": "https://www.rideprt.org/Services/",
+  "title": "Pittsburgh Regional Transit — How to ride",
+  "requestedAt": "2026-12-01T17:12:13.137Z",
+  "facts": [
+    {
+      "fact": "The official PRT services page links bus, light-rail and incline guidance, maps, journey planning, schedules and holiday changes.",
+      "location": "PRT Services; How to Ride; maps and schedules"
+    },
+    {
+      "fact": "The T connects Downtown, North Shore and South Hills; this is not evidence that it directly serves Oakland or every recommended place.",
+      "location": "PRT Services; How to Ride; maps and schedules"
+    },
+    {
+      "fact": "The requested older how-to-ride path redirects to Services; a visible platform-licence error appears above functional transport information. No unverified bus fare or headway is used.",
+      "location": "PRT Services; How to Ride; maps and schedules"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-01T17:12:13.882Z",
+  "finalUrl": "https://www.rideprt.org/Services/",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=utf-8",
+  "retryAfter": null,
+  "responseContentSha256": "b17abcada55993e667fc137f01625bb7014c402d389223937e951e230cf38235",
+  "contentSha256": "b17abcada55993e667fc137f01625bb7014c402d389223937e951e230cf38235",
+  "textSha256": "ef91cd6c19768b57434f9dc4d27002a0cc9e03dfb57ded51a4da4390f63248ac",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d01/captures/d01-pi-transport.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d01/captures/d01-pi-transport.txt",
+  "responseBytes": 68785,
+  "success": true,
+  "redactions": [],
+  "readExcerpt": {
+    "text": "The T is a fast, convenient way",
+    "location": "PRT Services; How to Ride; maps and schedules"
+  },
+  "reviewer": "Codex /root — actual captured official source sections read",
+  "reviewedAt": "2026-12-01T17:16:41.563263+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Checked facts and a brief excerpt only; complete response retained privately.",
+  "requestedUrl": "https://www.rideprt.org/inside-Pittsburgh-Regional-Transit/rider-info/how-to-ride/",
+  "urlNormalization": {
+    "reviewedAt": "2026-12-01T17:32:46.165976+00:00",
+    "method": "Final public URL identifies the already captured response; original requested URL retained separately. No new fetch or invented HTTP result.",
+    "priorRecordSha256": "f8db15d66d1e3d31dd9b89fa4c2f215ee5d552c3758027e1984a70c91e42d228"
+  }
+}

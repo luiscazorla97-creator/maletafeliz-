@@ -1,0 +1,258 @@
+{
+  "id": "pittsburgh",
+  "destinationId": "pittsburgh",
+  "locale": "en",
+  "intent": "pittsburgh-first-visit-five-heritage-and-landscape-places",
+  "status": "published",
+  "title": "5 places to visit in Pittsburgh: rivers, gardens and museums",
+  "slug": "things-to-do-pittsburgh-5-places",
+  "description": "Visit Point State Park, Duquesne Incline, the Strip District, Phipps and Carnegie in Pittsburgh, with admission rules, access details and a plan by area.",
+  "keyword": "places to visit in Pittsburgh",
+  "relatedQueries": [
+    "Pittsburgh things to do",
+    "Duquesne Incline fares and accessibility",
+    "Phipps timed tickets",
+    "Pittsburgh museums and neighbourhoods"
+  ],
+  "coverImageId": "d01-pi-incline-photo",
+  "relatedIds": [
+    "washington-dc",
+    "buffalo",
+    "columbus"
+  ],
+  "sources": [
+    {
+      "id": "d01-pi-dinosaurs",
+      "url": "https://carnegiemnh.org/dinosaurs-in-their-time/",
+      "title": "Carnegie Museum of Natural History — Dinosaurs in Their Time",
+      "accessedAt": "2026-12-01T17:13:39.275Z",
+      "evidenceFile": "content/research/d01-pi-dinosaurs.json"
+    },
+    {
+      "id": "d01-pi-incline-fares",
+      "url": "https://www.duquesneincline.org/indexe6b4.html?page=hoursandfares",
+      "title": "Duquesne Incline — Hours and fares",
+      "accessedAt": "2026-12-01T17:11:26.912Z",
+      "evidenceFile": "content/research/d01-pi-incline-fares.json"
+    },
+    {
+      "id": "d01-pi-incline",
+      "url": "https://www.duquesneincline.org/",
+      "title": "Duquesne Incline — Official visitor information",
+      "accessedAt": "2026-12-01T17:10:49.436Z",
+      "evidenceFile": "content/research/d01-pi-incline.json"
+    },
+    {
+      "id": "d01-pi-museum-info",
+      "url": "https://carnegiemnh.org/visitor-information/",
+      "title": "Carnegie Museum of Natural History — Visitor information",
+      "accessedAt": "2026-12-01T17:11:28.483Z",
+      "evidenceFile": "content/research/d01-pi-museum-info.json"
+    },
+    {
+      "id": "d01-pi-park",
+      "url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/point-state-park",
+      "title": "Pennsylvania DCNR — Point State Park",
+      "accessedAt": "2026-12-01T17:10:48.897Z",
+      "evidenceFile": "content/research/d01-pi-park.json"
+    },
+    {
+      "id": "d01-pi-phipps-history",
+      "url": "https://www.phipps.conservatory.org/visit-and-explore/explore/phipps-history/eighteen-ninety-three/",
+      "title": "Phipps Conservatory — 1893 history",
+      "accessedAt": "2026-12-01T17:13:39.844Z",
+      "evidenceFile": "content/research/d01-pi-phipps-history.json"
+    },
+    {
+      "id": "d01-pi-phipps-tickets",
+      "url": "https://www.phipps.conservatory.org/tickets/",
+      "title": "Phipps Conservatory — Timed tickets",
+      "accessedAt": "2026-12-01T17:11:29.122Z",
+      "evidenceFile": "content/research/d01-pi-phipps-tickets.json"
+    },
+    {
+      "id": "d01-pi-phipps",
+      "url": "https://www.phipps.conservatory.org/visit-and-explore/visit/",
+      "title": "Phipps Conservatory — Plan your visit",
+      "accessedAt": "2026-12-01T17:10:50.878Z",
+      "evidenceFile": "content/research/d01-pi-phipps.json"
+    },
+    {
+      "id": "d01-pi-strip",
+      "url": "https://www.visitpittsburgh.com/neighborhoods/strip-district/",
+      "title": "Visit Pittsburgh — Strip District",
+      "accessedAt": "2026-12-01T17:10:50.327Z",
+      "evidenceFile": "content/research/d01-pi-strip.json"
+    },
+    {
+      "id": "d01-pi-transport",
+      "url": "https://www.rideprt.org/Services/",
+      "title": "Pittsburgh Regional Transit — How to ride",
+      "accessedAt": "2026-12-01T17:12:13.882Z",
+      "evidenceFile": "content/research/d01-pi-transport.json"
+    }
+  ],
+  "intro": [
+    "Pittsburgh brings together river views, food-shopping streets and substantial cultural attractions, but they do not fit naturally into one continuous walk. This first-visit guide develops five places: Point State Park, Duquesne Incline, the Strip District, Phipps Conservatory and Carnegie Museum of Natural History. The idea is to alternate looking at the city from outside with two interiors that deserve time rather than a quick arrival photograph.",
+    "A useful approach is to group Downtown and the panoramic ride separately from the Oakland attractions. With one day, choose an area and a priority visit instead of trying to enter everything. Official park, operator and tourism sources were checked on 1 December 2026. The quoted fares and conditions describe that check; confirm them for your date, especially around seasonal displays and holiday closures."
+  ],
+  "quickFacts": [
+    {
+      "label": "Location",
+      "value": "Pittsburgh, Pennsylvania, United States"
+    },
+    {
+      "label": "Five places",
+      "value": "Point State Park, Duquesne Incline, Strip District, Phipps and Carnegie"
+    },
+    {
+      "label": "Suggested pace",
+      "value": "Two days for deeper visits; select fewer stops for one day"
+    },
+    {
+      "label": "Tickets",
+      "value": "Reserve Phipps as required and check the museum calendar"
+    },
+    {
+      "label": "Getting around",
+      "value": "Plan links between Downtown, Mount Washington and Oakland"
+    }
+  ],
+  "sections": [
+    {
+      "id": "point-state-park",
+      "kind": "place",
+      "heading": "1. Point State Park: make sense of the river setting",
+      "paragraphs": [
+        "Point State Park lies at the three-river confluence, at the tip of Pittsburgh’s Golden Triangle. Pennsylvania’s park authority links it with the area’s strategic history during the French and Indian War. It makes a useful opening stop for understanding the relationship between the water, bridges and buildings before moving into another part of the city.",
+        "The published address is 601 Commonwealth Place and day-use opening runs from sunrise to sunset. The park and its parking facilities have different conditions: parking hours do not establish permission to remain in every park area after dark. Our documentary photograph shows the fountain operating in June 2014. It is not evidence that the fountain will be running on the date of your visit.",
+        "Use a simple map and identify the direction of your next stop before leaving. In changing weather or with a tired group, a shorter look at the riverside setting may be enough. Check facility notices before relying on a particular service. This is a flexible outdoor visit, so there is no reason to turn it into an obligatory full circuit."
+      ],
+      "sourceIds": [
+        "d01-pi-park"
+      ],
+      "imageId": "d01-pi-point-photo"
+    },
+    {
+      "id": "duquesne-incline",
+      "kind": "place",
+      "heading": "2. Duquesne Incline: ride a historic cable railway",
+      "paragraphs": [
+        "The Duquesne Incline opened in 1877 and retains the character of its wooden cars. Riding uphill towards Mount Washington lets you experience the change in level, while the upper station includes local-history displays. Give the journey some attention as well as looking at the elevated city view: it is a different experience from walking beside the river.",
+        "The operator lists daily service from 6:30 a.m. to 12:30 a.m. Adult fares for ages 12–64 are $2.50 each way or $5 return. Payment is by exact cash or ConnectCard, without debit or credit cards and without advance individual reservations. Confirm current operation and prepare payment before arriving. Check that you are looking at Duquesne information rather than the separate Monongahela Incline.",
+        "The lower approach at 1197 West Carson Street involves many steps from the parking area. Wheelchair users are directed to the upper station at 1220 Grandview Avenue, and the operator states a 25-inch wheelchair width limit in the historic cars. Confirm your measurements and assistance needs directly. An accessible upper observation deck does not establish that every approach or vehicle will suit you."
+      ],
+      "sourceIds": [
+        "d01-pi-incline",
+        "d01-pi-incline-fares"
+      ],
+      "imageId": "d01-pi-incline-photo"
+    },
+    {
+      "id": "strip-district",
+      "kind": "place",
+      "heading": "3. Strip District: explore Penn Avenue without a rigid eating schedule",
+      "paragraphs": [
+        "The Strip District borders Downtown and brings together food shops, markets, stalls and businesses associated with different culinary traditions. You can focus a visit on Penn Avenue, observing how everyday shopping and visitor browsing share the street. The documentary photograph shows a real section in 2025; visible businesses provide context rather than a guarantee that each one will remain open.",
+        "Arrive with a flexible idea for breakfast, lunch or shopping, then compare options on the ground. The tourism authority highlights food, coffee and neighbourhood commerce, but that does not establish uniform opening hours or the availability of a specific dish. If you have an important dietary requirement, ask the chosen business directly about ingredients and handling rather than relying on a general neighbourhood description.",
+        "There is no need to turn the walk into a compulsory sequence of purchases. Choose a stretch you can manage comfortably, leave room to stop and confirm the next address before collecting shopping bags. If neighbourhood life interests you more than a museum, giving it longer and dropping another activity may be more useful than passing through in a hurry."
+      ],
+      "sourceIds": [
+        "d01-pi-strip"
+      ],
+      "imageId": "d01-pi-strip-photo"
+    },
+    {
+      "id": "phipps-conservatory",
+      "kind": "place",
+      "heading": "4. Phipps Conservatory: allow time for the glasshouse visit",
+      "paragraphs": [
+        "Phipps Conservatory stands at One Schenley Park in the Oakland area. Its institutional history records a December 1893 opening, following Henry W. Phipps’s gift to the city. The photograph here shows the exterior in winter 2014. It helps identify the glasshouse architecture, but it does not illustrate the current flower show or every part of the wider complex.",
+        "Timed tickets specify a date and arrival time. Advance reservation is recommended generally and required for both members and nonmembers during Holiday Magic. Seasonal admission uses different tiers, so check your selected slot rather than applying one supposed year-round adult price. The operator recommends at least two hours for a visit and says leaving and later re-entering is not permitted.",
+        "Check area-closure notices and the calendar before pairing it with Carnegie. The holiday schedule read for this guide includes exceptions and a Christmas Day closure; seasonal late opening should not be treated as an annual timetable. Leave enough time to reach the entrance and orient yourself. Enjoying both interiors means allowing a genuine break instead of booking them tightly back to back."
+      ],
+      "sourceIds": [
+        "d01-pi-phipps",
+        "d01-pi-phipps-tickets",
+        "d01-pi-phipps-history"
+      ],
+      "imageId": "d01-pi-phipps-photo"
+    },
+    {
+      "id": "carnegie-natural-history",
+      "kind": "place",
+      "heading": "5. Carnegie Museum of Natural History: choose a collection to explore",
+      "paragraphs": [
+        "Carnegie Museum of Natural History is at 4400 Forbes Avenue, also in Oakland. Its core Dinosaurs in Their Time exhibition brings specimens and reconstructions together. The museum says approximately 75 percent of more than 230 specimens are original fossils. That is not a statement that every mounted skeleton is entirely original; reading the labels helps distinguish material, reconstruction and scientific context.",
+        "General admission includes the Museum of Art in the same complex. This can suit a group with different interests, although having access to both does not make a complete tour of each necessary. Decide on a priority before entering, leaving space for something that catches your attention. The documentary photograph shows the shared Carnegie Institute building, rather than the interior of a dinosaur gallery.",
+        "The published calendar closes Tuesdays between Labor Day and Memorial Day, except for the Tuesday between Christmas and New Year’s; summer has seven-day opening. Holiday closures also apply. Check your particular date and the bag-storage rules. Food and drink are not allowed in galleries, and some belongings must be stored. The museum publishes accessibility information and assistance arrangements to help prepare a suitable visit."
+      ],
+      "sourceIds": [
+        "d01-pi-museum-info",
+        "d01-pi-dinosaurs"
+      ],
+      "imageId": "d01-pi-museum-photo"
+    },
+    {
+      "id": "desplazamientos",
+      "kind": "practical",
+      "heading": "Link the areas without losing the day to transfers",
+      "paragraphs": [
+        "Save separate addresses for Point State Park, both Duquesne stations and the Oakland venues before setting out. Selecting a neighbourhood name in a planner can leave you somewhere other than the entrance you need. Pittsburgh Regional Transit provides maps, journey planning, schedules and service notices. Use them for the actual route and day rather than assuming a frequency from a different journey.",
+        "The light-rail network known as the T links Downtown, North Shore and South Hills. That description does not mean it serves Oakland directly. Compare the appropriate connection and final walk for Phipps and the museum. With a car, check each parking arrangement; with public transport and walking, leave time for changes of level, crossings and finding the correct entrance."
+      ],
+      "sourceIds": [
+        "d01-pi-transport",
+        "d01-pi-park",
+        "d01-pi-incline",
+        "d01-pi-museum-info",
+        "d01-pi-phipps"
+      ]
+    },
+    {
+      "id": "entradas-y-temporada",
+      "kind": "practical",
+      "heading": "Decide what to reserve and separate the costs",
+      "paragraphs": [
+        "Phipps requires particular attention to your chosen date: check slot availability, price and booking conditions. For Carnegie, compare the ticket you actually qualify for without assuming student, resident or other discounts apply to you. The incline has its own payment arrangements, so carrying a bank card does not automatically cover every admission or journey on this route.",
+        "Separate admissions, transport, parking and food in your budget. Streets and an outdoor walk add flexibility, but associated services are not automatically free. In rain, prioritise the interior that interests you most; for outdoor plans, retain an alternative. Check each operator independently around holidays, since park, incline, conservatory and museum schedules do not form one shared calendar."
+      ],
+      "sourceIds": [
+        "d01-pi-incline-fares",
+        "d01-pi-phipps-tickets",
+        "d01-pi-museum-info",
+        "d01-pi-park"
+      ]
+    }
+  ],
+  "itinerary": [
+    "City block: begin at Point State Park during day-use hours, continue through the part of the Strip District that interests you, and plan the connection to Duquesne Incline. Swap the neighbourhood and incline order according to weather, hunger and your chosen access. This proposal does not imply that all three are linked by a short walk.",
+    "Oakland block: combine Phipps and Carnegie only if both schedules leave room to enjoy them and take a break. Use the Phipps slot as an anchor, check museum opening and decide which collection to prioritise. If plants or natural history are a major interest, visiting them on separate days may produce a more satisfying experience.",
+    "With one day, select Point State Park, the incline and one cultural venue, or concentrate on Oakland. The Strip District can replace a ticketed stop if a food-shopping walk suits you better. Finishing two or three substantial visits is more useful than reaching five facades without enough time to experience any of them."
+  ],
+  "faq": [
+    {
+      "question": "Can I visit all five places in one day?",
+      "answer": "You can pass several exteriors, but enjoying Phipps and Carnegie while changing areas takes time. With one day, select a block and a priority. Travel times and queues depend on your circumstances and date; this guide does not present them as guaranteed figures."
+    },
+    {
+      "question": "How much does the Duquesne Incline cost?",
+      "answer": "The operator checked on 1 December 2026 lists $2.50 each way or $5 return for adults aged 12–64. Other ages and concessions have conditions. Confirm the current fare and prepare the indicated payment method: debit and credit cards are not accepted."
+    },
+    {
+      "question": "Does Phipps require a timed ticket?",
+      "answer": "Its ticket system assigns a date and arrival time. Advance reservation is recommended generally and required during Holiday Magic, including for members. Check the calendar, price and conditions: re-entry after leaving is not allowed, and tickets are nonrefundable and cannot be exchanged."
+    },
+    {
+      "question": "Is Carnegie open every Tuesday?",
+      "answer": "No. Its visitor page lists Tuesday closure between Labor Day and Memorial Day, with an exception for the Tuesday between Christmas and New Year’s. Summer has seven-day opening, and holiday closures also apply. Check the exact calendar before committing to an Oakland visit."
+    },
+    {
+      "question": "Is the incline route wheelchair accessible?",
+      "answer": "The operator directs wheelchair access to the upper station on Grandview Avenue and warns of steps on the lower approach. Its historic cars accommodate wheelchairs up to 25 inches wide according to the published information. Confirm dimensions and assistance directly; one accessible point does not certify the entire itinerary."
+    }
+  ],
+  "conclusion": "Give each Pittsburgh visit an appropriate scale: the park provides orientation, the incline reveals the slope, the Strip invites browsing, and Oakland’s interiors deserve time. Reserve date-specific entries, check closing days and leave room to adjust. The related Washington, Buffalo and Columbus guides provide different options to compare when planning further United States stops.",
+  "publishedAt": "2026-12-01T17:23:36.596Z",
+  "updatedAt": "2026-12-01T17:23:36.596Z"
+}

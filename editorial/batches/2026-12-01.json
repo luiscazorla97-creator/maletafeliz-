@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-01",
+  "timeZone": "America/New_York",
+  "createdAt": "2026-12-01T17:09:45.183Z",
+  "status": "reserved-not-generated",
+  "topicIds": [
+    "arezzo",
+    "pittsburgh"
+  ],
+  "requestedCount": 2,
+  "publishedCount": 0,
+  "errors": [],
+  "execution": {
+    "executionId": "3bc34149-ed01-44e7-98b7-f0d4d3f64d41",
+    "status": "active",
+    "heartbeatAt": "2026-12-01T17:09:45.241992+00:00",
+    "leaseUntil": "2026-12-01T23:09:45.241992+00:00"
+  },
+  "dailyCensus": {
+    "date": "2026-12-01",
+    "timeZone": "America/New_York",
+    "priorVerifiedUniqueOriginals": 0,
+    "authorizedTarget": 2,
+    "checkedAllBatchesAndManualReceipts": true
+  }
+}

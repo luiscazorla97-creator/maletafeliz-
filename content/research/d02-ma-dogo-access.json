@@ -1,0 +1,49 @@
+{
+  "id": "d02-ma-dogo-access",
+  "url": "https://dogo.jp/en/access.php",
+  "title": "Dogo Onsen — Access",
+  "requestedAt": "2026-12-02T17:03:10.134Z",
+  "facts": [
+    {
+      "fact": "The Honkan address is 5-6 Dogo Yunomachi, Matsuyama.",
+      "location": "Honkan address; public transport"
+    },
+    {
+      "fact": "JR Matsuyama Station and Matsuyama City Station are distinct transport starting points; check a tram to Dogo Onsen against the actual station.",
+      "location": "Honkan address; public transport"
+    },
+    {
+      "fact": "Posted journey times are estimates, not a guaranteed connection or a guide-specific fare.",
+      "location": "Honkan address; public transport"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-02T17:03:12.030Z",
+  "finalUrl": "https://dogo.jp/en/access.php",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "602b04c8ee18f5140d7345b68753a946ad429f2479ee4967255e6dfe69fb331f",
+  "contentSha256": "c081ce5daa6554253a3f79f709ad6acab3899f618e8224fcb9e8f2a4a5fc5361",
+  "textSha256": "548cf28d67ca9943d1a27380443e7d830380237b5254f3f9342f23d3c314bbce",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d02/captures/d02-ma-dogo-access.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d02/captures/d02-ma-dogo-access.txt",
+  "responseBytes": 65760,
+  "success": true,
+  "redactions": [
+    {
+      "format": 1,
+      "count": 1
+    }
+  ],
+  "requestedUrl": "https://dogo.jp/en/access.php",
+  "urlNormalization": "Evidence URL normalized to the final URL of the actual captured response; requested URL retained.",
+  "readExcerpt": {
+    "text": "5-6 Dogo Yunomachi",
+    "location": "Honkan address; public transport"
+  },
+  "reviewer": "Codex /root — actual captured official source sections read",
+  "reviewedAt": "2026-12-02T17:11:27.177660+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Checked facts and a brief excerpt only; complete response retained privately."
+}

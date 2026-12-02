@@ -246,3 +246,8 @@ Taxco y Kumamoto: dos originales y cuatro versiones completas, con 17 fuentes of
 ## Dos guías nuevas verificadas: 2026-12-01 — tanda diaria
 
 Arezzo y Pittsburgh: dos originales y cuatro versiones completas, con 18 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 265 originales y 530 versiones. Ambos proyectos Cloudflare completaron `34070e3db637977f9c79ce889536652e8a52a8fb`. Sitemap: 1146 URLs. Guías completas en HTML: 530. CI: 1255 pruebas (1120 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-01-publication.json`.
+
+
+## Dos guías nuevas verificadas: 2026-12-02 — tanda diaria
+
+Izamal y Matsuyama: dos originales y cuatro versiones completas, con 20 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 267 originales y 534 versiones. Ambos proyectos Cloudflare completaron `f14ff322852186a080e971a9c417cecddd12b948`. Sitemap: 1154 URLs. Guías completas en HTML: 534. CI: 1263 pruebas (1128 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-02-publication.json`.

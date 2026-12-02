@@ -2,19 +2,20 @@
   "id": "2026-12-02",
   "timeZone": "America/New_York",
   "createdAt": "2026-12-02T17:02:19.715Z",
-  "status": "reserved-not-generated",
+  "status": "published",
   "topicIds": [
     "izamal",
     "matsuyama"
   ],
   "requestedCount": 2,
-  "publishedCount": 0,
+  "publishedCount": 2,
   "errors": [],
   "execution": {
     "executionId": "b2bd9683-bb74-4d36-a75d-00afd59e3107",
-    "status": "active",
-    "heartbeatAt": "2026-12-02T17:02:19.748171+00:00",
-    "leaseUntil": "2026-12-02T23:02:19.748171+00:00"
+    "status": "completed-verified",
+    "heartbeatAt": "2026-12-02T18:07:05.455Z",
+    "leaseUntil": "2026-12-02T18:07:05.455Z",
+    "completedAt": "2026-12-02T18:07:05.455Z"
   },
   "dailyCensus": {
     "date": "2026-12-02",
@@ -22,5 +23,32 @@
     "priorVerifiedUniqueOriginals": 0,
     "authorizedTarget": 2,
     "checkedAllBatchesAndManualReceipts": true
-  }
+  },
+  "publishedTopicIds": [
+    "izamal",
+    "matsuyama"
+  ],
+  "verifiedTopicCount": 2,
+  "localizedVersionsPublished": 4,
+  "documentaryPhotosPublished": 10,
+  "optimizedPhotoFiles": 50,
+  "citedSourceDocuments": 20,
+  "publishedCommit": "f14ff322852186a080e971a9c417cecddd12b948",
+  "publiclyVerifiedAt": "2026-12-02T18:07:05.455Z",
+  "firstPublicationNewYorkDate": "2026-12-02",
+  "publicVerification": "editorial/verification/2026-12-02-publication.json",
+  "publicUrls": {
+    "es": [
+      "https://maletafeliz.com/es/guias/que-ver-en-izamal-5-lugares/",
+      "https://maletafeliz.com/es/guias/que-ver-en-matsuyama-5-lugares/"
+    ],
+    "en": [
+      "https://maletafeliz.com/en/guides/things-to-do-izamal-5-places/",
+      "https://maletafeliz.com/en/guides/things-to-do-matsuyama-5-places/"
+    ]
+  },
+  "sameDayUniqueVerifiedTopics": [
+    "izamal",
+    "matsuyama"
+  ]
 }

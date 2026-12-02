@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-02",
+  "timeZone": "America/New_York",
+  "createdAt": "2026-12-02T17:02:19.715Z",
+  "status": "reserved-not-generated",
+  "topicIds": [
+    "izamal",
+    "matsuyama"
+  ],
+  "requestedCount": 2,
+  "publishedCount": 0,
+  "errors": [],
+  "execution": {
+    "executionId": "b2bd9683-bb74-4d36-a75d-00afd59e3107",
+    "status": "active",
+    "heartbeatAt": "2026-12-02T17:02:19.748171+00:00",
+    "leaseUntil": "2026-12-02T23:02:19.748171+00:00"
+  },
+  "dailyCensus": {
+    "date": "2026-12-02",
+    "timeZone": "America/New_York",
+    "priorVerifiedUniqueOriginals": 0,
+    "authorizedTarget": 2,
+    "checkedAllBatchesAndManualReceipts": true
+  }
+}

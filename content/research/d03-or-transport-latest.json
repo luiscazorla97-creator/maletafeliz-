@@ -1,0 +1,44 @@
+{
+  "id": "d03-or-transport-latest",
+  "url": "https://www.comune.orvieto.tr.it/it/news/interrogazione-polo-scolastico",
+  "title": "Orvieto municipality — latest funicular authorization update",
+  "requestedAt": "2026-12-03T17:16:30.088Z",
+  "facts": [
+    {
+      "fact": "Latest found municipal update states that final authorisation is awaited before Busitalia can reopen the funicular.",
+      "location": "Municipality update datedNovember30,2026"
+    },
+    {
+      "fact": "The statement forecasts reopening in coming days, not a witnessed reopening or a confirmed date.",
+      "location": "Municipality update datedNovember30,2026"
+    },
+    {
+      "fact": "The guide checkedDecember3 must direct travellers to current operator notices and the substitute shuttle instead of promising an operating funicular.",
+      "location": "Municipality update datedNovember30,2026"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-03T17:16:32.206Z",
+  "finalUrl": "https://www.comune.orvieto.tr.it/it/news/interrogazione-polo-scolastico",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "0f079debf00623ee309358d886ce80b47f7d8544d2abfb5e7115ca7d54968a28",
+  "contentSha256": "0f079debf00623ee309358d886ce80b47f7d8544d2abfb5e7115ca7d54968a28",
+  "textSha256": "21e81299c5cf417531dbfe4f15ba136906cf72702c6cc787b2316563f7f0fbb4",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d03/captures/d03-or-transport-latest.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d03/captures/d03-or-transport-latest.txt",
+  "responseBytes": 113030,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://www.comune.orvieto.tr.it/it/news/interrogazione-polo-scolastico",
+  "urlNormalization": "Evidence URL normalized to the final URL of the actual captured response; requested URL retained.",
+  "readExcerpt": {
+    "text": "Stiamo infatti attendendo in queste ore l’ultima autorizzazione",
+    "location": "Municipality update datedNovember30,2026"
+  },
+  "reviewer": "Codex /root — captured official source sections actually read",
+  "reviewedAt": "2026-12-03T17:18:50.089139+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Checked facts and a brief excerpt only; full response retained privately."
+}

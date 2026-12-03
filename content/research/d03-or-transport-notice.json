@@ -1,0 +1,44 @@
+{
+  "id": "d03-or-transport-notice",
+  "url": "https://www.fsbusitalia.it/it/umbria/news-umbria/2026/6/17/orvieto---sospensione-servizio-funicolare.html",
+  "title": "Busitalia — dated Orvieto funicular service notice",
+  "requestedAt": "2026-12-03T17:14:39.467Z",
+  "facts": [
+    {
+      "fact": "Funicular service is suspended until maintenance ends, according to this still-linked operator notice.",
+      "location": "Operator notice135/2026,June17"
+    },
+    {
+      "fact": "Replacement shuttle connects PiazzaMatteotti(railwaystation) and PiazzaCahen in both directions; posted frequencies are not turned into a guaranteed connection.",
+      "location": "Operator notice135/2026,June17"
+    },
+    {
+      "fact": "No statement that the funicular has reopened is inferred from general timetables.",
+      "location": "Operator notice135/2026,June17"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-03T17:14:40.643Z",
+  "finalUrl": "https://www.fsbusitalia.it/it/umbria/news-umbria/2026/6/17/orvieto---sospensione-servizio-funicolare.html",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "51246360558d214682c8b3002ad434d3c0963324e8a61a4c8c95e0bf94fd7f38",
+  "contentSha256": "51246360558d214682c8b3002ad434d3c0963324e8a61a4c8c95e0bf94fd7f38",
+  "textSha256": "804b834db78753a79f012809830be551e2461f912f9c22351e662c6c00bc72f9",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d03/captures/d03-or-transport-notice.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d03/captures/d03-or-transport-notice.txt",
+  "responseBytes": 111897,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://www.fsbusitalia.it/it/umbria/news-umbria/2026/6/17/orvieto---sospensione-servizio-funicolare.html",
+  "urlNormalization": "Evidence URL normalized to the final URL of the actual captured response; requested URL retained.",
+  "readExcerpt": {
+    "text": "il servizio della Funicolare è sospeso fino al termine lavori.",
+    "location": "Operator notice135/2026,June17"
+  },
+  "reviewer": "Codex /root — captured official source sections actually read",
+  "reviewedAt": "2026-12-03T17:18:50.088717+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Checked facts and a brief excerpt only; full response retained privately."
+}

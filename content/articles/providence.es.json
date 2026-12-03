@@ -1,0 +1,260 @@
+{
+  "id": "providence",
+  "destinationId": "providence",
+  "locale": "es",
+  "intent": "providence-first-visit-five-heritage-and-landscape-places",
+  "status": "published",
+  "title": "Qué ver en Providence: 5 lugares de arte, historia y parques",
+  "slug": "que-ver-en-providence-5-lugares",
+  "description": "Qué ver en Providence: State House, RISD Museum, Benefit Street, Waterplace y Roger Williams Park. Entradas, accesos de invierno y una ruta flexible.",
+  "keyword": "qué ver en Providence",
+  "relatedQueries": [
+    "Providence lugares que visitar",
+    "RISD Museum entrada gratis",
+    "Providence Rhode Island qué hacer",
+    "Waterplace Park Providence"
+  ],
+  "coverImageId": "d03-pr-waterplace-photo",
+  "relatedIds": [
+    "new-york",
+    "washington-dc",
+    "christmas-boston"
+  ],
+  "sources": [
+    {
+      "id": "d03-pr-benefit",
+      "url": "https://www.goprovidence.com/neighborhoods/college-hill/",
+      "title": "GoProvidence — College Hill and Benefit Street",
+      "accessedAt": "2026-12-03T17:10:24.634Z",
+      "evidenceFile": "content/research/d03-pr-benefit.json"
+    },
+    {
+      "id": "d03-pr-memorial",
+      "url": "https://www.nps.gov/rowi/planyourvisit/directions.htm",
+      "title": "National Park Service — Roger Williams National Memorial location",
+      "accessedAt": "2026-12-03T17:10:30.066Z",
+      "evidenceFile": "content/research/d03-pr-memorial.json"
+    },
+    {
+      "id": "d03-pr-risd-about",
+      "url": "https://risdmuseum.org/who-we-are",
+      "title": "RISD Museum — museum mission and collections",
+      "accessedAt": "2026-12-03T17:23:15.437Z",
+      "evidenceFile": "content/research/d03-pr-risd-about.json"
+    },
+    {
+      "id": "d03-pr-risd-access",
+      "url": "https://risdmuseum.org/accessibility-amenities",
+      "title": "RISD Museum — accessibility and winter entrance notice",
+      "accessedAt": "2026-12-03T17:11:13.407Z",
+      "evidenceFile": "content/research/d03-pr-risd-access.json"
+    },
+    {
+      "id": "d03-pr-risd",
+      "url": "https://risdmuseum.org/hours-admission",
+      "title": "RISD Museum — hours, admission and access",
+      "accessedAt": "2026-12-03T17:10:17.730Z",
+      "evidenceFile": "content/research/d03-pr-risd.json"
+    },
+    {
+      "id": "d03-pr-roger-faq",
+      "url": "https://www.rwpconservancy.org/about/faq/",
+      "title": "Roger Williams Park Conservancy — visitor FAQ",
+      "accessedAt": "2026-12-03T17:10:19.885Z",
+      "evidenceFile": "content/research/d03-pr-roger-faq.json"
+    },
+    {
+      "id": "d03-pr-roger",
+      "url": "https://www.providenceri.gov/parks/roger-williams-park/",
+      "title": "Providence Parks — Roger Williams Park",
+      "accessedAt": "2026-12-03T17:10:19.491Z",
+      "evidenceFile": "content/research/d03-pr-roger.json"
+    },
+    {
+      "id": "d03-pr-state-tours",
+      "url": "https://www.sos.ri.gov/divisions/civics-and-education/ri-state-house/state-house-tours",
+      "title": "Rhode Island Department of State — State House tours",
+      "accessedAt": "2026-12-03T17:10:16.884Z",
+      "evidenceFile": "content/research/d03-pr-state-tours.json"
+    },
+    {
+      "id": "d03-pr-state-visitor",
+      "url": "https://www.sos.ri.gov/divisions/civics-and-education/ri-state-house/visitor-information",
+      "title": "Rhode Island Department of State — visitor information",
+      "accessedAt": "2026-12-03T17:10:17.420Z",
+      "evidenceFile": "content/research/d03-pr-state-visitor.json"
+    },
+    {
+      "id": "d03-pr-waterplace",
+      "url": "https://www.providenceri.gov/parks/waterplace-park/",
+      "title": "Providence Parks — Waterplace Park",
+      "accessedAt": "2026-12-03T17:10:18.716Z",
+      "evidenceFile": "content/research/d03-pr-waterplace.json"
+    }
+  ],
+  "intro": [
+    "Providence, en Rhode Island, combina una sede parlamentaria, un museo de arte y diseño, calles históricas y espacios públicos junto al agua. Para una primera visita elegimos cinco lugares: Rhode Island State House, RISD Museum, Benefit Street, Waterplace Park y Roger Williams Park. Los cuatro primeros permiten organizar un bloque central; el gran parque de Elmwood Avenue conviene tratarlo como una salida aparte.",
+    "Las fuentes oficiales se revisaron el 3 de diciembre de 2026. La decisión más útil es elegir el día: el State House tiene horario ordinario de lunes a viernes, mientras que el RISD organiza aperturas, franjas gratuitas y cierres festivos propios. Esta guía no supone que un paseo de fin de semana incluya todos los interiores ni que haya un evento WaterFire cada noche."
+  ],
+  "quickFacts": [
+    {
+      "label": "Ubicación",
+      "value": "Providence, Rhode Island, Estados Unidos"
+    },
+    {
+      "label": "Cinco lugares",
+      "value": "State House, RISD, Benefit Street, Waterplace y Roger Williams Park"
+    },
+    {
+      "label": "Bloques de visita",
+      "value": "Centro y College Hill; parque de Elmwood Avenue por separado"
+    },
+    {
+      "label": "Entrada cultural",
+      "value": "RISD: comprobar días gratuitos y cierres festivos"
+    },
+    {
+      "label": "Invierno",
+      "value": "Revisar la entrada del museo y mantener distancia de los estanques helados"
+    }
+  ],
+  "sections": [
+    {
+      "id": "state-house",
+      "kind": "place",
+      "heading": "1. Rhode Island State House: empezar por la entrada correcta",
+      "paragraphs": [
+        "El State House es la sede de gobierno estatal que se ve destacada por su cúpula. La visita exterior ayuda a orientarte, pero no presupone acceso interior en cualquier momento. Para entrar, el Departamento de Estado indica el lado de Smith Street, que mira en sentido contrario al centro y al centro comercial Providence Place. Llegar desde downtown no significa que la puerta más cercana al primer encuadre sea la entrada de visitantes.",
+        "La dirección oficial es 82 Smith Street y el horario ordinario publicado es de lunes a viernes de 8:30 a 16:30. Las visitas guiadas gratuitas para público general se ofrecen a las 10:00 y a las 13:00 en días laborables. Podés solicitar plaza por internet con al menos un día hábil de antelación; la web también admite presentarse a esas horas cuando queda menos tiempo. Los grupos de diez o más tienen un procedimiento anticipado distinto.",
+        "Si necesitás evitar las escaleras de acceso, la información oficial indica la entrada del personal por el estacionamiento pequeño del lado este; hay ascensores interiores. Consultá las necesidades concretas y las condiciones del día, especialmente en festivos o durante actividad institucional. Las normas diferencian la fotografía personal de las reproducciones y sesiones profesionales; la imagen de esta guía es un archivo exterior, no una autorización para fotografiar cualquier sala."
+      ],
+      "sourceIds": [
+        "d03-pr-state-tours",
+        "d03-pr-state-visitor"
+      ],
+      "imageId": "d03-pr-state-photo"
+    },
+    {
+      "id": "risd-museum",
+      "kind": "place",
+      "heading": "2. RISD Museum: arte y diseño con una visita elegida",
+      "paragraphs": [
+        "El RISD Museum, fundado en 1877, reúne arte y diseño desde la Antigüedad hasta la actualidad. Su colección incluye pintura, escultura, artes decorativas, textiles, indumentaria y mobiliario. Esa amplitud permite elegir una pregunta sencilla para la visita: cómo cambia un objeto de uso cotidiano al convertirse en pieza de museo, o cómo dialogan materiales y técnicas de periodos diferentes.",
+        "La entrada ordinaria de adulto publicada es de 22 dólares; menores de hasta dieciocho años entran gratis. También hay acceso gratuito los domingos de apertura de 10:00 a 17:00 y los jueves de 17:00 a 20:00. El horario general es de 10:00 a 17:00 martes, miércoles, viernes, sábado y domingo; el jueves abre de 12:00 a 20:00. El calendario excluye, entre otros cierres, del 21 al 25 de diciembre, Nochevieja y Año Nuevo.",
+        "En invierno, la entrada de Benefit Street y Café Pearl cierran los jueves de 17:00 a 20:00: el museo pide usar 20 North Main Street. Las dos entradas y las galerías figuran como accesibles para sillas de ruedas, pero comprobá cualquier necesidad específica. La foto identifica la entrada Chace Center; no promete una exposición temporal ni que la totalidad de la colección esté a la vista. Elegí algunas salas y dejá tiempo para mirar las piezas."
+      ],
+      "sourceIds": [
+        "d03-pr-risd-about",
+        "d03-pr-risd",
+        "d03-pr-risd-access"
+      ],
+      "imageId": "d03-pr-risd-photo"
+    },
+    {
+      "id": "benefit-street",
+      "kind": "place",
+      "heading": "3. Benefit Street: arquitectura de calle y límites de lo privado",
+      "paragraphs": [
+        "Benefit Street forma parte de College Hill, un barrio con residencias históricas e instituciones culturales. Se la conoce como la Mile of History, y su interés está en caminar observando puertas, escaleras, proporciones y cambios entre edificios. La casa Thomas F. Hoppin que muestra la foto es un hito de esa calle; su presencia en la guía no supone que tenga un interior abierto para esta ruta.",
+        "GoProvidence aclara que la calle es pública y no tiene una entrada general. Eso no vuelve gratuitos los museos situados a lo largo del paseo ni permite entrar en casas, jardines privados o edificios universitarios sin comprobar sus reglas. Podés disfrutar la arquitectura desde el espacio público y decidir por separado si querés visitar alguna institución con entrada.",
+        "El entorno permite combinar el paseo con RISD, aunque la cercanía no elimina las pendientes de College Hill ni los tramos de acera irregular. Llevá calzado firme y ajustá la distancia a tu grupo. Si usás un recorrido guiado o una propuesta estacional, revisá sus propias condiciones; no hace falta contratar una actividad para caminar por la calle y observar sus fachadas con calma."
+      ],
+      "sourceIds": [
+        "d03-pr-benefit"
+      ],
+      "imageId": "d03-pr-benefit-photo"
+    },
+    {
+      "id": "waterplace-park",
+      "kind": "place",
+      "heading": "4. Waterplace Park: recuperar el río en el centro de la ciudad",
+      "paragraphs": [
+        "Waterplace Park es parte del Riverwalk y de la transformación que volvió a conectar Providence con sus ríos. El municipio describe un espacio con anfiteatro y áreas públicas frente al agua, en 1 Finance Way. Para entenderlo, recorré sus bordes y mirá cómo los puentes, el paseo y los edificios se relacionan con la cuenca, sin limitarte a buscar el lugar de una fotografía famosa.",
+        "La ficha municipal lo marca abierto todo el año. WaterFire y los conciertos son actividades con fechas propias: un espacio preparado para eventos no asegura que haya fuego, música o embarcaciones en tu visita. Si ese es tu interés principal, consultá el programa correspondiente antes de reservar una noche; para una primera exploración, el paseo diurno mantiene interés por sí mismo.",
+        "La imagen es de abril de 2021, anterior a mejoras que el municipio describe para años posteriores. Sirve para identificar el entorno, no para garantizar el aspecto exacto del escenario o un evento actual. Con lluvia, hielo o poca luz, seguí las áreas habilitadas y elegí una pausa en un espacio seguro. Las zonas junto al agua no deben convertirse en un atajo para saltar barreras o acercarse al borde."
+      ],
+      "sourceIds": [
+        "d03-pr-waterplace"
+      ],
+      "imageId": "d03-pr-waterplace-photo"
+    },
+    {
+      "id": "roger-williams-park",
+      "kind": "place",
+      "heading": "5. Roger Williams Park: reservar otro bloque para paisaje y descanso",
+      "paragraphs": [
+        "Roger Williams Park es el gran parque urbano de 1000 Elmwood Avenue, al sur del bloque central. Sus lagos, caminos y el Temple to Music permiten cambiar del paseo entre edificios a un recorrido de paisaje. La historia municipal vincula su creación con el legado de Betsey Williams y el diseño de Horace Cleveland; la fotografía muestra el Temple to Music, no un programa de conciertos garantizado.",
+        "La Conservancy publica acceso ordinario gratuito al parque de 7:00 a 21:00 todos los días. Las atracciones que funcionan dentro, como el zoológico, los recintos museísticos o actividades de temporada, tienen condiciones propias y no se vuelven gratuitas por compartir el parque. Para esta selección, elegí un paseo por los espacios abiertos que estén habilitados y una pausa, sin intentar entrar en todas las instalaciones.",
+        "Hay una advertencia importante en invierno: los estanques no son aptos para patinaje ni otras actividades sobre el hielo, aunque parezcan congelados. La Conservancy pide mantenerse fuera de ellos. Tampoco confundas este parque con Roger Williams National Memorial, que está en 282 North Main Street, cerca de College Hill. Son lugares distintos; confirmá el destino en el mapa y el traslado de ida y vuelta antes de salir del centro."
+      ],
+      "sourceIds": [
+        "d03-pr-roger",
+        "d03-pr-roger-faq",
+        "d03-pr-memorial"
+      ],
+      "imageId": "d03-pr-roger-photo"
+    },
+    {
+      "id": "recorrido-y-transporte",
+      "kind": "practical",
+      "heading": "Cómo organizar los traslados y el día de visita",
+      "paragraphs": [
+        "Usá dos bloques de planificación. En el central podés combinar State House, Waterplace, Benefit Street y RISD según sus horarios y tu ritmo. Roger Williams Park requiere un traslado aparte o más tiempo; no conviene presentarlo como si estuviera junto a las mismas manzanas. Si vas a usar transporte público, consultá el servicio para la fecha concreta y guardá el punto de regreso.",
+        "La información de llegada del RISD confirma que Providence Station tiene servicios de Amtrak y MBTA, y que hay enlaces urbanos en la zona de Kennedy Plaza. Eso no establece una tarifa interurbana, un tiempo fijo desde Boston o Nueva York ni una ruta de autobús actual hacia el parque. Revisá billetes y conexiones con el operador antes de organizar un tren ajustado a una visita guiada.",
+        "Si llevás coche, comprobá el estacionamiento permitido en cada zona y las condiciones de los parquímetros. La web del State House diferencia aparcamiento en calles cercanas y disponibilidad limitada en un lote legislativo cuando no hay sesión; no se garantiza una plaza gratuita. En College Hill, priorizá caminar desde un punto bien elegido si resulta adecuado para tu grupo."
+      ],
+      "sourceIds": [
+        "d03-pr-state-visitor",
+        "d03-pr-risd",
+        "d03-pr-benefit",
+        "d03-pr-roger-faq"
+      ]
+    },
+    {
+      "id": "presupuesto-y-estacion",
+      "kind": "practical",
+      "heading": "Entradas, invierno y cómo continuar el viaje",
+      "paragraphs": [
+        "La combinación puede ajustarse al presupuesto sin una lista de actividades pagadas: las visitas guiadas ordinarias del State House son gratuitas, Benefit Street no tiene entrada general y Roger Williams Park publica acceso gratuito. Para RISD, compará la entrada ordinaria con las franjas gratuitas de los días que realmente estén abiertos. Los precios de exposiciones especiales, transporte, comida o atracciones del parque requieren su propia comprobación.",
+        "En los meses fríos, conviene aprovechar el día para los exteriores y reservar un interior disponible como pausa, respetando los cierres festivos. Para ampliar un viaje por el este de Estados Unidos, revisá nuestras guías de Nueva York y Washington, con traslados y jornadas propios. La guía relacionada de Boston está centrada en Navidad: usala para ese contexto estacional, sin deducir que sus actividades funcionan todo el año."
+      ],
+      "sourceIds": [
+        "d03-pr-state-tours",
+        "d03-pr-risd",
+        "d03-pr-risd-access",
+        "d03-pr-roger-faq"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Antes de viajar: elegir día laborable si querés una visita interior al State House y comprobar el calendario del RISD. En invierno, anotar la entrada de North Main Street para el jueves por la tarde.",
+    "Primer bloque: organizar el State House en torno al horario disponible y continuar por Waterplace. Hacer una pausa antes de pasar a Benefit Street y al museo, sin convertir el paseo en una conexión cronometrada entre puertas.",
+    "Segundo bloque o segunda jornada: trasladarse a Roger Williams Park con el regreso definido. Elegir un recorrido razonable por los espacios abiertos y mantenerse fuera de los estanques helados.",
+    "Con poco tiempo: combinar Waterplace, Benefit Street y una visita interior abierta. Con más tiempo: repartir el museo y el parque. Un domingo gratuito de RISD no convierte al State House en un edificio abierto de fin de semana."
+  ],
+  "faq": [
+    {
+      "question": "¿Cuántos días convienen para conocer Providence?",
+      "answer": "Un día permite una selección del centro y College Hill. Para sumar Roger Williams Park y mirar el museo con calma, conviene repartir el recorrido o ampliar el tiempo. El día de la semana importa si querés entrar al State House y aprovechar las franjas gratuitas del RISD."
+    },
+    {
+      "question": "¿Cuándo se puede entrar gratis al RISD Museum?",
+      "answer": "La página consultada publica entrada gratuita los domingos de apertura de 10:00 a 17:00 y los jueves de 17:00 a 20:00, además de gratuidad para menores de hasta dieciocho años. Comprobá los cierres: la franja gratuita no anula el calendario festivo."
+    },
+    {
+      "question": "¿Qué entrada del RISD se usa el jueves de invierno por la tarde?",
+      "answer": "El museo indica 20 North Main Street. La entrada de Benefit Street y Café Pearl cierran los jueves de invierno entre las 17:00 y las 20:00, aunque el museo mantenga su apertura vespertina."
+    },
+    {
+      "question": "¿Hay WaterFire todas las noches en Waterplace?",
+      "answer": "No hay una actividad diaria garantizada en las fuentes consultadas. El parque se puede recorrer como espacio público, mientras que WaterFire y los conciertos requieren consultar un programa fechado antes de organizar el viaje alrededor de ellos."
+    },
+    {
+      "question": "¿Roger Williams Park y Roger Williams National Memorial son lo mismo?",
+      "answer": "No. El parque de esta guía está en 1000 Elmwood Avenue; el National Memorial se encuentra en 282 North Main Street. Revisá la dirección antes de pedir un traslado o buscar transporte para no terminar en un lugar distinto."
+    }
+  ],
+  "conclusion": "Providence ofrece una primera visita variada cuando el día está bien elegido: gobierno e historia, arte y diseño, arquitectura de calle y dos paisajes urbanos distintos. Ordená los interiores según sus calendarios y reservá otro bloque para el gran parque. Las cinco paradas funcionan mejor con margen para mirar y descansar que con la obligación de completar todo en una sola jornada.",
+  "publishedAt": "2026-12-03T17:27:39.449Z",
+  "updatedAt": "2026-12-03T17:27:39.449Z"
+}

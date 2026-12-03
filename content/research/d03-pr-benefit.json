@@ -1,0 +1,49 @@
+{
+  "id": "d03-pr-benefit",
+  "url": "https://www.goprovidence.com/neighborhoods/college-hill/",
+  "title": "GoProvidence — College Hill and Benefit Street",
+  "requestedAt": "2026-12-03T17:10:19.890Z",
+  "facts": [
+    {
+      "fact": "BenefitStreet is a public street with no general admission; individual museums have separate charges.",
+      "location": "CollegeHill description; visitor FAQ"
+    },
+    {
+      "fact": "CollegeHill includes historic residences and cultural institutions; walkable streets do not imply entry into private houses or universally even pavements.",
+      "location": "CollegeHill description; visitor FAQ"
+    },
+    {
+      "fact": "Selected photo shows ThomasFHoppinHouse as a street landmark, not a recommended private interior.",
+      "location": "CollegeHill description; visitor FAQ"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-03T17:10:24.634Z",
+  "finalUrl": "https://www.goprovidence.com/neighborhoods/college-hill/",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "84060ffc9157e1b409611c0bdb00a82edd40dac933720bc11c229580fad11188",
+  "contentSha256": "1236856f86c55abf3f3bfcf4d20fdb3421e271a2e32ca52e60fe386ebd7da09f",
+  "textSha256": "7467771421240a4559ccf50678361082e07b229302e6780ae647d5b55e766356",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d03/captures/d03-pr-benefit.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d03/captures/d03-pr-benefit.txt",
+  "responseBytes": 721746,
+  "success": true,
+  "redactions": [
+    {
+      "format": 0,
+      "count": 1
+    }
+  ],
+  "requestedUrl": "https://www.goprovidence.com/neighborhoods/college-hill/",
+  "urlNormalization": "Evidence URL normalized to the final URL of the actual captured response; requested URL retained.",
+  "readExcerpt": {
+    "text": "Benefit Street is a public street open at all times",
+    "location": "CollegeHill description; visitor FAQ"
+  },
+  "reviewer": "Codex /root — captured official source sections actually read",
+  "reviewedAt": "2026-12-03T17:18:50.096647+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Checked facts and a brief excerpt only; full response retained privately."
+}

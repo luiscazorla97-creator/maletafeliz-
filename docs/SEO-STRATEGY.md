@@ -251,3 +251,8 @@ Arezzo y Pittsburgh: dos originales y cuatro versiones completas, con 18 fuentes
 ## Dos guías nuevas verificadas: 2026-12-02 — tanda diaria
 
 Izamal y Matsuyama: dos originales y cuatro versiones completas, con 20 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 267 originales y 534 versiones. Ambos proyectos Cloudflare completaron `f14ff322852186a080e971a9c417cecddd12b948`. Sitemap: 1154 URLs. Guías completas en HTML: 534. CI: 1263 pruebas (1128 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-02-publication.json`.
+
+
+## Dos guías nuevas verificadas: 2026-12-03 — tanda diaria
+
+Orvieto y Providence: dos originales y cuatro versiones completas, con 21 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 269 originales y 538 versiones. Ambos proyectos Cloudflare completaron `c528dbfbad283a91cda15bbbb22bd642ec11be4b`. Sitemap: 1162 URLs. Guías completas en HTML: 538. CI: 1271 pruebas (1136 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-03-publication.json`.

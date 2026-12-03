@@ -2,19 +2,20 @@
   "id": "2026-12-03",
   "timeZone": "America/New_York",
   "createdAt": "2026-12-03T17:07:20.407Z",
-  "status": "reserved-not-generated",
+  "status": "published",
   "topicIds": [
     "orvieto",
     "providence"
   ],
   "requestedCount": 2,
-  "publishedCount": 0,
+  "publishedCount": 2,
   "errors": [],
   "execution": {
     "executionId": "9011a730-14fe-4916-8f38-ca4e9d6c49bc",
-    "status": "active",
-    "heartbeatAt": "2026-12-03T17:07:20.445830+00:00",
-    "leaseUntil": "2026-12-03T23:07:20.445830+00:00"
+    "status": "completed-verified",
+    "heartbeatAt": "2026-12-03T18:25:01.547Z",
+    "leaseUntil": "2026-12-03T18:25:01.547Z",
+    "completedAt": "2026-12-03T18:25:01.547Z"
   },
   "dailyCensus": {
     "date": "2026-12-03",
@@ -22,5 +23,32 @@
     "priorVerifiedUniqueOriginals": 0,
     "authorizedTarget": 2,
     "checkedAllBatchesAndManualReceipts": true
-  }
+  },
+  "publishedTopicIds": [
+    "orvieto",
+    "providence"
+  ],
+  "verifiedTopicCount": 2,
+  "localizedVersionsPublished": 4,
+  "documentaryPhotosPublished": 10,
+  "optimizedPhotoFiles": 50,
+  "citedSourceDocuments": 21,
+  "publishedCommit": "c528dbfbad283a91cda15bbbb22bd642ec11be4b",
+  "publiclyVerifiedAt": "2026-12-03T18:25:01.547Z",
+  "firstPublicationNewYorkDate": "2026-12-03",
+  "publicVerification": "editorial/verification/2026-12-03-publication.json",
+  "publicUrls": {
+    "es": [
+      "https://maletafeliz.com/es/guias/que-ver-en-orvieto-5-lugares/",
+      "https://maletafeliz.com/es/guias/que-ver-en-providence-5-lugares/"
+    ],
+    "en": [
+      "https://maletafeliz.com/en/guides/things-to-do-orvieto-5-places/",
+      "https://maletafeliz.com/en/guides/things-to-do-providence-5-places/"
+    ]
+  },
+  "sameDayUniqueVerifiedTopics": [
+    "orvieto",
+    "providence"
+  ]
 }

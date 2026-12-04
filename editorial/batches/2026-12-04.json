@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-04",
+  "timeZone": "America/New_York",
+  "createdAt": "2026-12-04T17:02:30.381Z",
+  "status": "reserved-not-generated",
+  "topicIds": [
+    "cholula",
+    "uji"
+  ],
+  "requestedCount": 2,
+  "publishedCount": 0,
+  "errors": [],
+  "execution": {
+    "executionId": "f9a7fef6-5db6-4bc9-b4ca-a8c94dcfe79c",
+    "status": "active",
+    "heartbeatAt": "2026-12-04T17:02:30.432371+00:00",
+    "leaseUntil": "2026-12-04T23:02:30.432371+00:00"
+  },
+  "dailyCensus": {
+    "date": "2026-12-04",
+    "timeZone": "America/New_York",
+    "priorVerifiedUniqueOriginals": 0,
+    "authorizedTarget": 2,
+    "checkedAllBatchesAndManualReceipts": true
+  }
+}

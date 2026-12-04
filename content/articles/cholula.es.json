@@ -1,0 +1,235 @@
+{
+  "id": "cholula",
+  "destinationId": "cholula",
+  "locale": "es",
+  "intent": "cholula-first-visit-five-heritage-and-landscape-places",
+  "status": "published",
+  "title": "Qué ver en Cholula: 5 lugares entre la pirámide y el barroco",
+  "slug": "que-ver-en-cholula-5-lugares",
+  "description": "Qué ver en Cholula: pirámide, Santuario de los Remedios, San Gabriel, Tonantzintla y Acatepec. Ruta práctica, entradas y aviso sobre el túnel.",
+  "keyword": "qué ver en Cholula",
+  "relatedQueries": [
+    "lugares que visitar en Cholula",
+    "Gran Pirámide de Cholula túnel",
+    "Tonantzintla y Acatepec"
+  ],
+  "coverImageId": "d04-ch-remedios-photo",
+  "relatedIds": [
+    "puebla",
+    "mexico-city",
+    "oaxaca"
+  ],
+  "sources": [
+    {
+      "id": "d04-ch-acatepec-inah",
+      "url": "https://inah.gob.mx/foto-del-dia/la-talavera-del-templo-de-san-francisco-acatepec",
+      "title": "INAH: the Talavera facade of San Francisco Acatepec",
+      "accessedAt": "2026-12-04T17:05:51.142Z",
+      "evidenceFile": "content/research/d04-ch-acatepec-inah.json"
+    },
+    {
+      "id": "d04-ch-acatepec",
+      "url": "https://sic.gob.mx/ficha.php?disciplina=&table=monumento_icahe&table_id=2075",
+      "title": "Federal cultural inventory: San Francisco Acatepec",
+      "accessedAt": "2026-12-04T17:05:49.681Z",
+      "evidenceFile": "content/research/d04-ch-acatepec.json"
+    },
+    {
+      "id": "d04-ch-gabriel",
+      "url": "https://www.cholula.gob.mx/turismo/que-visitar/item/4-convento-de-san-gabriel",
+      "title": "San Pedro Cholula: San Gabriel Convent",
+      "accessedAt": "2026-12-04T17:04:21.052Z",
+      "evidenceFile": "content/research/d04-ch-gabriel.json"
+    },
+    {
+      "id": "d04-ch-inah",
+      "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-de-cholula",
+      "title": "INAH Cholula archaeological zone",
+      "accessedAt": "2026-12-04T17:01:50.776Z",
+      "evidenceFile": "content/research/d04-ch-inah.json"
+    },
+    {
+      "id": "d04-ch-places",
+      "url": "https://lugares.inah.gob.mx/es/node/5678",
+      "title": "Lugares INAH Cholula official visitor record",
+      "accessedAt": "2026-12-04T17:01:51.536Z",
+      "evidenceFile": "content/research/d04-ch-places.json"
+    },
+    {
+      "id": "d04-ch-remedios",
+      "url": "https://www.cholula.gob.mx/turismo/que-visitar/item/471-santuario-de-la-virgen-de-los-remedios",
+      "title": "San Pedro Cholula: Sanctuary of Our Lady of Remedies",
+      "accessedAt": "2026-12-04T17:04:20.017Z",
+      "evidenceFile": "content/research/d04-ch-remedios.json"
+    },
+    {
+      "id": "d04-ch-tonantzintla",
+      "url": "https://www.inah.gob.mx/index.php/foto-del-dia/barroco-estucado-novohispano-el-esplendor-de-la-ornamentacion",
+      "title": "INAH: Santa Maria Tonantzintla stucco baroque",
+      "accessedAt": "2026-12-04T17:04:23.280Z",
+      "evidenceFile": "content/research/d04-ch-tonantzintla.json"
+    }
+  ],
+  "intro": [
+    "Para una primera visita a Cholula, elegí cinco paradas que permiten leer paisajes distintos: la zona arqueológica de la Gran Pirámide, el Santuario de Nuestra Señora de los Remedios, el convento de San Gabriel, Santa María Tonantzintla y San Francisco Acatepec. Las tres primeras forman un bloque central; las dos últimas conviene organizarlas como otro recorrido. Así podés comparar la ciudad prehispánica, la arquitectura conventual y dos maneras de trabajar el barroco sin confundir todas las iglesias ni convertir la jornada en una carrera.",
+    "Esta guía utiliza información oficial consultada el 4 de diciembre de 2026. El aviso del INAH sigue indicando que el túnel de la pirámide está cerrado hasta nuevo aviso. La visita conserva interés por los vestigios abiertos y el museo de sitio, pero no debe venderse como un recorrido subterráneo disponible. También hay que separar las entradas arqueológicas de los accesos y tiempos de culto de los templos."
+  ],
+  "quickFacts": [
+    {
+      "label": "Destino",
+      "value": "Cholula, Puebla, México"
+    },
+    {
+      "label": "Lista",
+      "value": "Cinco lugares: arqueología, santuario y tres conjuntos religiosos"
+    },
+    {
+      "label": "Distribución",
+      "value": "Centro de Cholula y segundo bloque hacia Tonantzintla y Acatepec"
+    },
+    {
+      "label": "Aviso importante",
+      "value": "Túnel cerrado hasta nuevo aviso según el INAH"
+    },
+    {
+      "label": "Revisión",
+      "value": "Fuentes oficiales consultadas el 4 de diciembre de 2026"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pyramid",
+      "kind": "place",
+      "heading": "1. Gran Pirámide de Cholula: mirar las etapas de la ciudad",
+      "paragraphs": [
+        "Empezá por la zona arqueológica si querés comprender por qué una elevación cubierta de vegetación ocupa un papel tan importante en el paisaje. El conjunto creció mediante construcciones superpuestas: lo que se visita permite acercarse a distintas etapas, patios y restos arquitectónicos. Mirar los volúmenes expuestos, en lugar de buscar una única fachada monumental, ayuda a entender la diferencia con otros sitios arqueológicos de México. La fotografía de esta sección muestra el sector del Edificio F del conjunto, no una entrada al túnel.",
+        "El dato decisivo para organizarse es el cierre del recorrido subterráneo. En la consulta del 4 de diciembre, el INAH lo mantiene cerrado hasta nuevo aviso; una noticia que pronostique una reapertura no reemplaza la confirmación del operador. La alternativa es dedicar tiempo a las áreas abiertas y al museo de sitio, incluido en el boleto según el registro oficial. Esa combinación permite relacionar objetos y arquitectura sin prometer sectores que no estén habilitados.",
+        "El INAH publica apertura de miércoles a domingo, de 9:00 a 17:00. La tarifa general indicada es de 210 pesos mexicanos y la de nacionales y extranjeros residentes en México, de 105 pesos. Confirmá tu categoría y la documentación necesaria antes de pagar. Llegá con margen para la visita y consultá qué sectores están abiertos ese día; el cierre del recinto no es una buena hora para empezar el recorrido."
+      ],
+      "sourceIds": [
+        "d04-ch-inah",
+        "d04-ch-places"
+      ],
+      "imageId": "d04-ch-pyramid-photo"
+    },
+    {
+      "id": "remedios",
+      "kind": "place",
+      "heading": "2. Santuario de los Remedios: una subida con otra lectura",
+      "paragraphs": [
+        "El Santuario de Nuestra Señora de los Remedios se encuentra sobre el Tlachihualtépetl, la elevación de la Gran Pirámide. Conviene observarlo como un lugar de devoción activo, además de una referencia visual de Cholula. El contraste entre la base arqueológica y el templo superior permite plantear preguntas sobre los cambios de uso del territorio; una fotografía general no alcanza para explicar por sí sola esa historia ni representa todos los espacios que se pueden recorrer.",
+        "La ficha municipal destaca la fachada con dos torres y la cúpula revestida exteriormente con Talavera. Desde el atrio se abre la vista hacia el valle y, cuando las condiciones lo permiten, hacia el Popocatépetl. El volcán puede quedar oculto por nubes o bruma: elegí la visita por el conjunto y el paisaje, sin supeditarla a conseguir una imagen precisa. Si hay una celebración, dejá libres los accesos y priorizá el uso religioso.",
+        "La subida exige valorar escalones, desniveles y el esfuerzo de regreso. No deduzcas una ruta sin barreras de la simple presencia del santuario en una lista turística. El municipio publica un horario de 7:00 a 19:00, que conviene reconfirmar junto con los accesos. Si la subida no te resulta adecuada, podés centrarte en la visita arqueológica y observar la silueta desde abajo, sin intentar atajos por sectores restringidos."
+      ],
+      "sourceIds": [
+        "d04-ch-remedios",
+        "d04-ch-inah"
+      ],
+      "imageId": "d04-ch-remedios-photo"
+    },
+    {
+      "id": "gabriel",
+      "kind": "place",
+      "heading": "3. Convento de San Gabriel: detenerse en el centro de San Pedro",
+      "paragraphs": [
+        "El conjunto de San Gabriel está en el centro de San Pedro Cholula, sobre 2 Norte, frente al zócalo. Es una parada útil para cambiar de escala después de la zona arqueológica: acá importan la presencia del templo en la plaza, los accesos y la relación del edificio con la vida cotidiana del centro. Antes de buscar un detalle interior, mirá la fachada desde cierta distancia y ubicá los límites entre áreas religiosas y espacios de circulación pública.",
+        "La información municipal sitúa la construcción principal entre 1549 y 1552 y reconoce el trabajo indígena en su ejecución. Ese contexto evita presentar la arquitectura conventual como una pieza aislada de la población que la construyó. Podés usar la visita para comparar la sobriedad del volumen exterior con la ornamentación que encontrarás después en Tonantzintla y Acatepec, sin asumir que los tres edificios comparten época, decoración o condiciones de acceso.",
+        "La ficha del municipio no proporciona un horario completo de visita de sus dependencias. Por eso, la disponibilidad del templo, el claustro o una eventual exposición debe confirmarse en el lugar; no se incluyen como interiores garantizados. Si una zona está cerrada o se celebra un oficio, conservá la parada exterior y aprovechá el centro para descansar y reorganizar el siguiente traslado. La guía de Puebla enlazada entre los artículos relacionados amplía otra jornada, centrada en aquella ciudad."
+      ],
+      "sourceIds": [
+        "d04-ch-gabriel"
+      ],
+      "imageId": "d04-ch-gabriel-photo"
+    },
+    {
+      "id": "tonantzintla",
+      "kind": "place",
+      "heading": "4. Santa María Tonantzintla: aprender a mirar el estuco",
+      "paragraphs": [
+        "Santa María Tonantzintla, en San Andrés Cholula, permite observar una expresión diferente del barroco. El INAH describe un interior de yeserías modeladas, santos, ángeles, flores y colores que integra aportaciones de artesanos indígenas. La visita gana interés si elegís pequeños grupos de formas y los seguís con la mirada, en vez de intentar reconocer cada figura de una vez. La densidad ornamental es parte del lenguaje del edificio, no un motivo para recorrerlo apurado.",
+        "Conviene distinguir entre lo que documenta la fuente y una interpretación cerrada de todos sus símbolos. No hace falta atribuir una identidad concreta a cada rostro para apreciar cómo se combinan la tradición religiosa y el trabajo local. Compará el relieve del estuco con las superficies cerámicas de Acatepec: esa diferencia de material ofrece una pregunta sencilla que puede guiar las dos visitas y evitar que terminen siendo una sucesión indistinta de fachadas.",
+        "Organizá Tonantzintla junto con Acatepec, mediante un traslado independiente del recorrido central. Las fuentes culturales consultadas describen el patrimonio, pero no confirman una tarifa ni un horario diario de acceso al interior. Verificalos antes de salir y respetá las indicaciones de la comunidad, especialmente sobre celebraciones y fotografías. Usá la cámara solo donde esté permitido; si una zona no puede fotografiarse, dedicarle unos minutos de observación sigue siendo una buena forma de conocerla."
+      ],
+      "sourceIds": [
+        "d04-ch-tonantzintla"
+      ],
+      "imageId": "d04-ch-tonantzintla-photo"
+    },
+    {
+      "id": "acatepec",
+      "kind": "place",
+      "heading": "5. San Francisco Acatepec: cerámica que organiza la fachada",
+      "paragraphs": [
+        "El templo de San Francisco Acatepec, en Puebla 6, La Purísima, pertenece también a San Andrés Cholula. Su fachada permite cambiar la atención del volumen de las yeserías al revestimiento cerámico. El INAH destaca piezas de Talavera blancas, azules, amarillas y verdes combinadas con ladrillo rojo; el inventario cultural describe una composición que recuerda a un retablo. Buscá cómo los colores y las líneas acompañan columnas, cuerpos y remates, en lugar de reducir la visita a una foto frontal.",
+        "La comparación con Tonantzintla funciona mejor mirando primero los materiales y después los detalles. Acatepec no es una réplica del otro templo: el tratamiento exterior tiene su propia organización. El inventario también recuerda que los antiguos retablos de madera del interior se perdieron en el incendio de 1939 y fueron reemplazados por trabajos de yesería. Eso ayuda a no describir todo lo visible como si fuera original de una sola etapa constructiva.",
+        "Reservá un momento para mirar el conjunto desde el atrio y otro para reconocer los detalles cerámicos, siguiendo únicamente los accesos habilitados. La visita interior debe confirmarse por separado: no hay una apertura garantizada ni una entrada común con otros templos en las fuentes consultadas. Acordá el traslado de regreso antes de empezar esta segunda parte de la ruta y llevá identificada la dirección, porque no estás visitando otra iglesia junto al zócalo."
+      ],
+      "sourceIds": [
+        "d04-ch-acatepec",
+        "d04-ch-acatepec-inah"
+      ],
+      "imageId": "d04-ch-acatepec-photo"
+    },
+    {
+      "id": "planning",
+      "kind": "practical",
+      "heading": "Cómo organizar los traslados, las entradas y el esfuerzo",
+      "paragraphs": [
+        "Dividí la visita en dos bloques. La zona arqueológica, el santuario y San Gabriel permiten construir un recorrido por el centro; Tonantzintla y Acatepec requieren planificar el desplazamiento hasta sus localidades. El INAH indica que es posible llegar a Cholula en transporte público desde Puebla, pero las páginas consultadas no acreditan una línea, frecuencia o tarifa actual. Elegí la conexión para tu fecha y confirmá dónde subir, dónde bajar y cómo regresar, en vez de depender de un número de autobús antiguo.",
+        "Para el presupuesto, separá transporte, comida y entradas. La tarifa arqueológica comprobada no funciona como un pase para todos los interiores religiosos. Si contratás un traslado, aclarar si incluye esperas y regreso evita confundir el precio de un trayecto con el de una visita completa. No hace falta reservar una agenda de cinco interiores: según el tiempo disponible, tres paradas desarrolladas pueden servir mejor que cinco accesos hechos sin margen.",
+        "La jornada incluye exposición al tiempo, superficies irregulares y una subida que no todas las personas querrán realizar. Llevá agua, protección para el sol y una capa adecuada a las condiciones del día. Si necesitás acceso sin escalones, consultá por cada sector concreto; un servicio general de accesibilidad no describe todo el recorrido. Repartí las pausas y conservá una alternativa si el santuario o un templo restringen la entrada."
+      ],
+      "sourceIds": [
+        "d04-ch-inah",
+        "d04-ch-places",
+        "d04-ch-remedios"
+      ]
+    },
+    {
+      "id": "respect",
+      "kind": "practical",
+      "heading": "Cuándo ir y cómo visitar los espacios religiosos",
+      "paragraphs": [
+        "Para incluir la zona arqueológica, armá la jornada dentro de su apertura publicada de miércoles a domingo. Un lunes o martes puede permitir otro paseo por Cholula, pero no equivale a esta ruta completa. Si la prioridad son los interiores de Tonantzintla y Acatepec, verificá sus accesos antes de decidir el orden. Las celebraciones pueden modificar la circulación y la disponibilidad, aunque una ficha turística muestre un horario general.",
+        "En los templos, bajá la voz, seguí los recorridos señalados y preguntá antes de fotografiar. No bloquees una entrada para repetir una toma y no interpretes la autorización de usar una foto histórica de esta web como permiso de reproducción en el lugar. La luz, las nubes y la actividad religiosa cambian la experiencia: podés ajustar el itinerario a esas condiciones sin buscar una supuesta temporada que garantice cielos despejados, ausencia de gente o acceso irrestricto."
+      ],
+      "sourceIds": [
+        "d04-ch-remedios",
+        "d04-ch-gabriel",
+        "d04-ch-tonantzintla",
+        "d04-ch-acatepec"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Antes de salir de Puebla: confirmar la conexión de ida y vuelta, comprobar la apertura arqueológica y consultar los accesos religiosos. Elegir si la subida al santuario es adecuada para el grupo.",
+    "Primer bloque: zona arqueológica y museo de sitio, sin contar con el túnel. Después, santuario si hay acceso y la subida resulta viable; reservar una pausa antes de continuar por el centro.",
+    "Segundo bloque central: San Gabriel y su entorno, respetando las áreas abiertas. Si quedan horas útiles y hay accesos confirmados, realizar el traslado a Tonantzintla y Acatepec con el regreso acordado.",
+    "Con poco tiempo: quedarse con las tres paradas centrales. Con dos jornadas: dedicar una al centro y otra a los templos exteriores, o combinar Cholula con los museos y calles del centro histórico de Puebla."
+  ],
+  "faq": [
+    {
+      "question": "¿Qué lugares ver en Cholula por primera vez?",
+      "answer": "La zona arqueológica de la Gran Pirámide, el Santuario de los Remedios y San Gabriel forman un primer bloque. Tonantzintla y Acatepec añaden dos visitas para comparar el barroco y sus materiales, con un traslado separado."
+    },
+    {
+      "question": "¿Se puede entrar al túnel de la Gran Pirámide?",
+      "answer": "En la revisión del 4 de diciembre de 2026, el INAH mantiene el túnel cerrado hasta nuevo aviso. La zona abierta y el museo de sitio son alternativas, sujetas a los sectores habilitados ese día. No hay una reapertura confirmada en las fuentes consultadas."
+    },
+    {
+      "question": "¿Cuánto cuesta la zona arqueológica de Cholula?",
+      "answer": "El INAH publica 210 pesos mexicanos de tarifa general y 105 para nacionales y extranjeros residentes en México. Su registro incluye el museo de sitio. Confirmá categoría, documentación y posibles cambios antes de comprar."
+    },
+    {
+      "question": "¿Se puede hacer todo caminando desde Puebla?",
+      "answer": "Esta ruta no se plantea como una caminata desde Puebla. Primero hay que llegar a Cholula; después, separar el bloque central del traslado a Tonantzintla y Acatepec. Las fuentes consultadas no permiten afirmar una tarifa o frecuencia de autobús vigente."
+    },
+    {
+      "question": "¿El santuario y todos los templos tienen acceso sin escalones?",
+      "answer": "No conviene asumirlo. El santuario ocupa la parte superior de la elevación y exige valorar la subida; en cada edificio deben consultarse los accesos concretos. Podés mantener paradas exteriores y adaptar el orden según las necesidades del grupo."
+    }
+  ],
+  "conclusion": "Cholula permite organizar una visita con preguntas concretas: cómo creció la pirámide, cómo se relaciona el santuario con el paisaje y cómo cambian los materiales entre San Gabriel, Tonantzintla y Acatepec. Separá los dos bloques de traslado, verificá los interiores y no bases el viaje en un túnel todavía cerrado. Así los cinco lugares ofrecen contexto y decisiones prácticas, con margen para recorrerlos a tu ritmo.",
+  "publishedAt": "2026-12-04T17:24:44.803Z",
+  "updatedAt": "2026-12-04T17:24:44.803Z"
+}

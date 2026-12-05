@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-05",
+  "timeZone": "America/New_York",
+  "createdAt": "2026-12-05T17:08:14.836Z",
+  "status": "reserved-not-generated",
+  "topicIds": [
+    "viterbo",
+    "santa-fe-new-mexico"
+  ],
+  "requestedCount": 2,
+  "publishedCount": 0,
+  "errors": [],
+  "execution": {
+    "executionId": "4ee0a4cf-511b-41f7-bfac-8b512708d3bb",
+    "status": "active",
+    "heartbeatAt": "2026-12-05T17:08:14.877397+00:00",
+    "leaseUntil": "2026-12-05T23:08:14.877397+00:00"
+  },
+  "dailyCensus": {
+    "date": "2026-12-05",
+    "timeZone": "America/New_York",
+    "priorVerifiedUniqueOriginals": 0,
+    "authorizedTarget": 2,
+    "checkedAllBatchesAndManualReceipts": true
+  }
+}

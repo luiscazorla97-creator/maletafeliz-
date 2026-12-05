@@ -1,0 +1,44 @@
+{
+  "id": "d05-sf-history",
+  "url": "https://www.nmhistorymuseum.dca.nm.gov/visit/hours-and-admission/",
+  "title": "New Mexico History Museum current hours and admission",
+  "requestedAt": "2026-12-05T17:07:50.414Z",
+  "facts": [
+    {
+      "fact": "Ordinary museum dayticket NMresidentsUSD7,nonresidentsUSD12. Children16andunderfree.",
+      "location": "Admission and holidays"
+    },
+    {
+      "fact": "ClosedJanuary1,Thanksgiving,Christmas.",
+      "location": "Admission and holidays"
+    },
+    {
+      "fact": "FirstFridayevening text conflicts: opening paragraph general, freeAdmission list restrictsMay–October. Do not promise DecemberFridayfree admission or specific normal dailyhours absent inreadtext.",
+      "location": "Admission and holidays"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-05T17:07:50.790Z",
+  "finalUrl": "https://www.nmhistorymuseum.dca.nm.gov/visit/hours-and-admission/",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "c75b2ebf3dbb68053c0ecf85d479d94b8b167dbd2980b4e6f6eeac4800dddc00",
+  "contentSha256": "c75b2ebf3dbb68053c0ecf85d479d94b8b167dbd2980b4e6f6eeac4800dddc00",
+  "textSha256": "d0bd339cbbdc8c4b1e093c72e56e3df26bc3e59a633ad26d81d6186ab1c5556d",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d05/captures/d05-sf-history.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d05/captures/d05-sf-history.txt",
+  "responseBytes": 239445,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://www.nmhistorymuseum.dca.nm.gov/visit/hours-and-admission/",
+  "urlNormalization": "Actual final response URL; requested URL retained.",
+  "readExcerpt": {
+    "text": "New Mexico residents $7, nonresidents $12",
+    "location": "Admission and holidays"
+  },
+  "reviewer": "Codex /root — official sections actually read",
+  "reviewedAt": "2026-12-05T17:13:16.110555+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Checked facts and brief excerpt only; full response retained privately."
+}

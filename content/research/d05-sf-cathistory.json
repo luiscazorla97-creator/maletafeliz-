@@ -1,0 +1,49 @@
+{
+  "id": "d05-sf-cathistory",
+  "url": "https://www.cbsfa.org/our-parish-history",
+  "title": "Cathedral Basilica parish history",
+  "requestedAt": "2026-12-05T17:11:58.856Z",
+  "facts": [
+    {
+      "fact": "Currentcathedralconstruction1869–1887underBishopLamy; RomanesqueFrencharchitects/Italianmasons.",
+      "location": "Parish construction history"
+    },
+    {
+      "fact": "Earlier1714adobechurchreplacedexceptOurLadychapel; basilicastatus2005.",
+      "location": "Parish construction history"
+    },
+    {
+      "fact": "No16centurydatingofcurrentstonefacadeorclaimofcompletedspires.",
+      "location": "Parish construction history"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-05T17:11:59.205Z",
+  "finalUrl": "https://www.cbsfa.org/our-parish-history",
+  "httpStatus": 200,
+  "contentType": "text/html;charset=utf-8",
+  "retryAfter": null,
+  "responseContentSha256": "699400e712539242c556c6f1def766b8a25a66e0eff4980e085f7f8e2e6c81d0",
+  "contentSha256": "f94d54baeef843e6cea533fae2a85c8c259a3553daf79402e80353a5bf62c9e3",
+  "textSha256": "85f1ee995c4ca1e62afa9648facdc68866fcf4f9e80366790846a8fbdc4b99c7",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d05/captures/d05-sf-cathistory.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d05/captures/d05-sf-cathistory.txt",
+  "responseBytes": 100136,
+  "success": true,
+  "redactions": [
+    {
+      "format": 0,
+      "count": 1
+    }
+  ],
+  "requestedUrl": "https://www.cbsfa.org/our-parish-history",
+  "urlNormalization": "Actual final response URL; requested URL retained.",
+  "readExcerpt": {
+    "text": "Construction of the Cathedral began in 1869 and continued until 1887.",
+    "location": "Parish construction history"
+  },
+  "reviewer": "Codex /root — official sections actually read",
+  "reviewedAt": "2026-12-05T17:13:16.116531+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Checked facts and brief excerpt only; full response retained privately."
+}

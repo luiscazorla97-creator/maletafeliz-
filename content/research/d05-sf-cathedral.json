@@ -1,0 +1,49 @@
+{
+  "id": "d05-sf-cathedral",
+  "url": "https://www.cbsfa.org/",
+  "title": "Cathedral Basilica of St Francis of Assisi official visitor access",
+  "requestedAt": "2026-12-05T17:11:11.272Z",
+  "facts": [
+    {
+      "fact": "131CathedralPlace; visitorchurchclosedMondayforcleaning. Tue–Fri09:30–16,Sat09:30–15; funerals/weddingsmayalterhours.",
+      "location": "Current visitor hours"
+    },
+    {
+      "fact": "Massscheduleisnotvisitoropening; Sundayworshipnotguaranteedleisurevisit.",
+      "location": "Current visitor hours"
+    },
+    {
+      "fact": "Cathedralparkingfreeonlywhileattendingservicesorvisitingchurch/offices,notgeneralcityparking.",
+      "location": "Current visitor hours"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-05T17:11:11.897Z",
+  "finalUrl": "https://www.cbsfa.org/",
+  "httpStatus": 200,
+  "contentType": "text/html;charset=utf-8",
+  "retryAfter": null,
+  "responseContentSha256": "eec9531acebf7eec8ee9d584387c0c33eadf651f98e5c2599ecbcd733d1beffa",
+  "contentSha256": "1b4fb5c526c28609c289d144d2ed8278cdcba5d9875fa3e3b458f68e9268664d",
+  "textSha256": "b99728bbeb349375f4c3838c875c7d0485d6b19add9384027e850d36449cb0be",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d05/captures/d05-sf-cathedral.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d05/captures/d05-sf-cathedral.txt",
+  "responseBytes": 194217,
+  "success": true,
+  "redactions": [
+    {
+      "format": 0,
+      "count": 1
+    }
+  ],
+  "requestedUrl": "https://www.cbsfa.org/",
+  "urlNormalization": "Actual final response URL; requested URL retained.",
+  "readExcerpt": {
+    "text": "Please note that Funerals and Weddings may affect these hours",
+    "location": "Current visitor hours"
+  },
+  "reviewer": "Codex /root — official sections actually read",
+  "reviewedAt": "2026-12-05T17:13:16.116099+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Checked facts and brief excerpt only; full response retained privately."
+}

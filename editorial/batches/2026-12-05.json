@@ -2,19 +2,20 @@
   "id": "2026-12-05",
   "timeZone": "America/New_York",
   "createdAt": "2026-12-05T17:08:14.836Z",
-  "status": "reserved-not-generated",
+  "status": "published",
   "topicIds": [
     "viterbo",
     "santa-fe-new-mexico"
   ],
   "requestedCount": 2,
-  "publishedCount": 0,
+  "publishedCount": 2,
   "errors": [],
   "execution": {
     "executionId": "4ee0a4cf-511b-41f7-bfac-8b512708d3bb",
-    "status": "active",
-    "heartbeatAt": "2026-12-05T17:08:14.877397+00:00",
-    "leaseUntil": "2026-12-05T23:08:14.877397+00:00"
+    "status": "completed-verified",
+    "heartbeatAt": "2026-12-05T17:56:04.066Z",
+    "leaseUntil": "2026-12-05T17:56:04.066Z",
+    "completedAt": "2026-12-05T17:56:04.066Z"
   },
   "dailyCensus": {
     "date": "2026-12-05",
@@ -22,5 +23,32 @@
     "priorVerifiedUniqueOriginals": 0,
     "authorizedTarget": 2,
     "checkedAllBatchesAndManualReceipts": true
-  }
+  },
+  "publishedTopicIds": [
+    "viterbo",
+    "santa-fe-new-mexico"
+  ],
+  "verifiedTopicCount": 2,
+  "localizedVersionsPublished": 4,
+  "documentaryPhotosPublished": 10,
+  "optimizedPhotoFiles": 50,
+  "citedSourceDocuments": 17,
+  "publishedCommit": "3f36be95f325019759151e46ae30d490f214810b",
+  "publiclyVerifiedAt": "2026-12-05T17:56:04.066Z",
+  "firstPublicationNewYorkDate": "2026-12-05",
+  "publicVerification": "editorial/verification/2026-12-05-publication.json",
+  "publicUrls": {
+    "es": [
+      "https://maletafeliz.com/es/guias/que-ver-en-viterbo-5-lugares/",
+      "https://maletafeliz.com/es/guias/que-ver-santa-fe-nuevo-mexico-5-lugares/"
+    ],
+    "en": [
+      "https://maletafeliz.com/en/guides/things-to-do-viterbo-5-places/",
+      "https://maletafeliz.com/en/guides/things-to-do-santa-fe-new-mexico-5-places/"
+    ]
+  },
+  "sameDayUniqueVerifiedTopics": [
+    "viterbo",
+    "santa-fe-new-mexico"
+  ]
 }

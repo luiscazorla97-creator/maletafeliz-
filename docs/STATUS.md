@@ -531,3 +531,8 @@ Orvieto y Providence: dos originales y cuatro versiones completas, con 21 fuente
 ## Dos guías nuevas verificadas: 2026-12-04 — tanda diaria
 
 Cholula y Uji: dos originales y cuatro versiones completas, con 19 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 271 originales y 542 versiones. Ambos proyectos Cloudflare completaron `8b7aefd3f33c2a2d5a630483feb8803fb59bb08e`. Sitemap: 1170 URLs. Guías completas en HTML: 542. CI: 1279 pruebas (1144 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-04-publication.json`.
+
+
+## Dos guías nuevas verificadas: 2026-12-05 — tanda diaria
+
+Viterbo y Santa Fe, Nuevo México: dos originales y cuatro versiones completas, con 17 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 273 originales y 546 versiones. Ambos proyectos Cloudflare completaron `3f36be95f325019759151e46ae30d490f214810b`. Sitemap: 1178 URLs. Guías completas en HTML: 546. CI: 1287 pruebas (1152 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-05-publication.json`.

@@ -256,3 +256,8 @@ Izamal y Matsuyama: dos originales y cuatro versiones completas, con 20 fuentes 
 ## Dos guías nuevas verificadas: 2026-12-03 — tanda diaria
 
 Orvieto y Providence: dos originales y cuatro versiones completas, con 21 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 269 originales y 538 versiones. Ambos proyectos Cloudflare completaron `c528dbfbad283a91cda15bbbb22bd642ec11be4b`. Sitemap: 1162 URLs. Guías completas en HTML: 538. CI: 1271 pruebas (1136 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-03-publication.json`.
+
+
+## Dos guías nuevas verificadas: 2026-12-04 — tanda diaria
+
+Cholula y Uji: dos originales y cuatro versiones completas, con 19 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 271 originales y 542 versiones. Ambos proyectos Cloudflare completaron `8b7aefd3f33c2a2d5a630483feb8803fb59bb08e`. Sitemap: 1170 URLs. Guías completas en HTML: 542. CI: 1279 pruebas (1144 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-04-publication.json`.

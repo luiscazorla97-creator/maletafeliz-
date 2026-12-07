@@ -1,0 +1,236 @@
+{
+  "id": "tlaxcala",
+  "destinationId": "tlaxcala",
+  "locale": "es",
+  "intent": "tlaxcala-first-visit-five-history-and-culture-places",
+  "status": "published",
+  "title": "Qué ver en Tlaxcala: 5 lugares entre arte, historia y Ocotlán",
+  "slug": "que-ver-en-tlaxcala-5-lugares",
+  "description": "Qué ver en Tlaxcala: cinco paradas con arte, historia y Ocotlán, recorrido sugerido, tarifas verificadas y consejos para organizar la visita.",
+  "keyword": "qué ver en Tlaxcala",
+  "relatedQueries": [
+    "lugares para visitar en Tlaxcala",
+    "museos de Tlaxcala",
+    "Tlaxcala centro y Ocotlán"
+  ],
+  "coverImageId": "d07-tl-plaza-photo",
+  "relatedIds": [
+    "puebla",
+    "cholula",
+    "mexico-city"
+  ],
+  "sources": [
+    {
+      "id": "d07-tl-art-about",
+      "url": "https://www.culturatlaxcala.com.mx/mat/Acerca%20de.html",
+      "title": "MAT official museum background",
+      "accessedAt": "2026-12-07T17:12:36.440Z",
+      "evidenceFile": "content/research/d07-tl-art-about.json"
+    },
+    {
+      "id": "d07-tl-art-contact",
+      "url": "https://www.culturatlaxcala.com.mx/mat/Contacto.html",
+      "title": "MAT official visitor hours and location",
+      "accessedAt": "2026-12-07T17:12:36.880Z",
+      "evidenceFile": "content/research/d07-tl-art-contact.json"
+    },
+    {
+      "id": "d07-tl-cathedral",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=monumento_historico_pf&table_id=2262",
+      "title": "Federal inventory Tlaxcala cathedral",
+      "accessedAt": "2026-12-07T17:08:47.900Z",
+      "evidenceFile": "content/research/d07-tl-cathedral.json"
+    },
+    {
+      "id": "d07-tl-inah-current",
+      "url": "https://www.inah.gob.mx/museos/227-museo-regional-de-tlaxcala",
+      "title": "INAH Regional Museum current visitor page",
+      "accessedAt": "2026-12-07T17:08:49.452Z",
+      "evidenceFile": "content/research/d07-tl-inah-current.json"
+    },
+    {
+      "id": "d07-tl-network",
+      "url": "https://www.culturatlaxcala.com.mx/index.php/infraestructura/red-de-museos/",
+      "title": "State culture museum network",
+      "accessedAt": "2026-12-07T17:12:09.210Z",
+      "evidenceFile": "content/research/d07-tl-network.json"
+    },
+    {
+      "id": "d07-tl-ocotlan",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=monumento_historico_pf&table_id=2259",
+      "title": "Federal inventory Nuestra Señora de Ocotlán",
+      "accessedAt": "2026-12-07T17:08:47.427Z",
+      "evidenceFile": "content/research/d07-tl-ocotlan.json"
+    },
+    {
+      "id": "d07-tl-openmuseums",
+      "url": "https://sic.cultura.gob.mx/opendata/d/29_museo_directorio.json",
+      "title": "SIC Tlaxcala open museum directory JSON",
+      "accessedAt": "2026-12-07T17:10:54.785Z",
+      "evidenceFile": "content/research/d07-tl-openmuseums.json"
+    },
+    {
+      "id": "d07-tl-places",
+      "url": "https://lugares.inah.gob.mx/es/node/4257",
+      "title": "INAH Places Regional Museum visitor record",
+      "accessedAt": "2026-12-07T17:08:50.468Z",
+      "evidenceFile": "content/research/d07-tl-places.json"
+    },
+    {
+      "id": "d07-tl-regional",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=635",
+      "title": "Federal cultural inventory Regional Museum of Tlaxcala",
+      "accessedAt": "2026-12-07T17:05:24.408Z",
+      "evidenceFile": "content/research/d07-tl-regional.json"
+    },
+    {
+      "id": "d07-tl-unesco",
+      "url": "https://whc.unesco.org/en/list/702/",
+      "title": "UNESCO earliest monasteries including Tlaxcala extension",
+      "accessedAt": "2026-12-07T17:03:44.164Z",
+      "evidenceFile": "content/research/d07-tl-unesco.json"
+    }
+  ],
+  "intro": [
+    "Tlaxcala de Xicohténcatl permite combinar una plaza para orientarse, un conjunto conventual reconocido por la UNESCO, dos museos con enfoques distintos y la basílica de Ocotlán. Para una primera visita, estas cinco paradas ofrecen una ruta con contenido histórico y artístico sin convertir todo el estado en una excursión imposible. La clave es agrupar los espacios del centro y reservar tiempo aparte para Ocotlán.",
+    "Esta guía distingue la catedral del Museo Regional, la colección del Museo de Arte de una exposición concreta y las iglesias de los museos con entrada regulada. Los datos prácticos se comprobaron el 7 de diciembre de 2026. El itinerario es una propuesta de organización: no incluye traslados contratados, entradas garantizadas ni un calendario religioso que no haya sido publicado."
+  ],
+  "quickFacts": [
+    {
+      "label": "Destino",
+      "value": "Tlaxcala de Xicohténcatl, capital del estado de Tlaxcala, México"
+    },
+    {
+      "label": "Recorrido",
+      "value": "Centro histórico, conjunto de la Asunción y una salida a Ocotlán"
+    },
+    {
+      "label": "Museos",
+      "value": "Regional y MAT: horario habitual de martes a domingo, 10:00–18:00"
+    },
+    {
+      "label": "Planificación",
+      "value": "Confirmar apertura del Museo de la Memoria y acceso religioso antes de fijar el día"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plaza",
+      "kind": "place",
+      "heading": "1. Plaza de la Constitución: empezar por el centro",
+      "paragraphs": [
+        "La Plaza de la Constitución sirve como referencia para ordenar las visitas del centro. El Museo de Arte tiene dirección en el número 21 de la propia plaza; por eso conviene situarlo en el mapa antes de salir hacia otros recintos. En vez de atravesar la zona buscando una lista interminable de monumentos, hacé una primera vuelta para reconocer calles, accesos y lugares donde descansar entre museos.",
+        "Esta parada aporta una pausa al recorrido cultural: observá la relación entre el espacio público y los edificios de su entorno, buscá los cruces adecuados y decidí dónde hacer la pausa para comer. Si llegás con equipaje, resolvé primero dónde dejarlo. La foto es un archivo de noviembre de 2026; los adornos que aparecen no acreditan un montaje festivo vigente ni un evento programado para tu visita.",
+        "Usá la plaza como punto de reencuentro si el grupo se divide por intereses. Quien prefiera arte puede dedicar más tiempo al MAT, mientras otra persona descansa antes del tramo hacia el conjunto conventual. No hace falta pagar una visita guiada para orientarse en el espacio público, aunque cualquier servicio contratado debe acordarse con su prestador."
+      ],
+      "sourceIds": [
+        "d07-tl-network",
+        "d07-tl-art-contact"
+      ],
+      "imageId": "d07-tl-plaza-photo"
+    },
+    {
+      "id": "asuncion",
+      "kind": "place",
+      "heading": "2. Conjunto de la Asunción y Museo Regional: dos accesos que conviene distinguir",
+      "paragraphs": [
+        "El antiguo conjunto franciscano de la Asunción reúne arquitectura religiosa y espacios hoy dedicados al Museo Regional de Tlaxcala. La UNESCO lo incorporó en 2021 al bien en serie de los primeros monasterios del siglo XVI en las laderas del Popocatépetl. La distinción corresponde al conjunto reconocido, no a toda la ciudad. Entre sus particularidades figuran la torre exenta y el artesonado de madera de tradición mudéjar.",
+        "Para entender el lugar, combiná la observación de la arquitectura con las salas del Museo Regional. Su interpretación recorre sociedades indígenas, el encuentro y la alianza con los españoles y distintos aspectos de la época virreinal. Evitá reducir esa historia a una única anécdota sobre la conquista: compará los objetos, sus fechas y las explicaciones sobre gobierno, intercambio y religión. Las exposiciones temporales antiguas del sitio web no equivalen a la programación actual.",
+        "El INAH publica para el museo un horario de martes a domingo, de 10:00 a 18:00, y tarifas de 155 pesos mexicanos en la categoría general y 85 para mexicanos y extranjeros residentes en México. Son datos del museo; no deben trasladarse automáticamente al acceso a la catedral. La llegada peatonal por Calzada de San Francisco incluye una subida: si hay dificultades de movilidad, consultá el acceso vehicular y las condiciones concretas antes de salir."
+      ],
+      "sourceIds": [
+        "d07-tl-unesco",
+        "d07-tl-places",
+        "d07-tl-inah-current",
+        "d07-tl-regional",
+        "d07-tl-cathedral"
+      ],
+      "imageId": "d07-tl-convent-photo"
+    },
+    {
+      "id": "memoria",
+      "kind": "place",
+      "heading": "3. Museo de la Memoria: leer la historia desde la vida social",
+      "paragraphs": [
+        "En Avenida Independencia 3, el Museo de la Memoria ocupa un inmueble del siglo XVII. La Secretaría de Cultura de Tlaxcala define su trabajo alrededor de la investigación y conservación del patrimonio tlaxcalteca de la etapa virreinal hasta el siglo XVIII. Es una visita adecuada para quien quiera seguir el hilo histórico después del Museo Regional y prestar más atención a la construcción de la memoria local.",
+        "La red estatal describe cinco salas permanentes, espacios temporales, una sala inmersiva y un patio multifuncional. La propuesta no consiste en correr por todas las salas: elegí un tema, seguí sus documentos u objetos y compará cómo se explican las relaciones sociales, los oficios o las devociones. La fotografía documental muestra una sala con un telar; es un registro de archivo y no una promesa de que cada montaje permanezca idéntico.",
+        "La fuente consultada no detalla una tarifa y un horario de visita que permitan dar por asegurada la entrada. Antes de organizar el día alrededor de este museo, comprobá la información del operador; la red estatal publica el teléfono 246 466 0792. Si la visita no se confirma, mantené tiempo libre en el centro sin sustituirla por una entrada supuestamente garantizada. Los recorridos para grupos también requieren coordinación previa."
+      ],
+      "sourceIds": [
+        "d07-tl-network"
+      ],
+      "imageId": "d07-tl-memory-photo"
+    },
+    {
+      "id": "mat",
+      "kind": "place",
+      "heading": "4. Museo de Arte de Tlaxcala: arquitectura y una mirada distinta a Frida",
+      "paragraphs": [
+        "El Museo de Arte de Tlaxcala, conocido como MAT, está en Plaza de la Constitución 21. Abrió el 27 de mayo de 2004 en un edificio que había funcionado como cárcel y juzgado. Su fachada de ladrillo y cantera gris y los espacios adaptados al uso museístico permiten observar una transformación concreta del patrimonio: un inmueble administrativo pasó a albergar exposiciones y actividades culturales.",
+        "El operador identifica en su acervo seis obras de la etapa formativa de Frida Kahlo. Ese dato permite acercarse a un período diferente de los autorretratos más difundidos, pero pertenecer a una colección no garantiza que todas las piezas estén expuestas el mismo día. Consultá la programación y preguntá qué salas están abiertas. También vale la pena reservar atención para las exposiciones temporales, en vez de tratar el museo solo como una parada para buscar un nombre célebre.",
+        "La página de contacto del MAT anuncia apertura de martes a domingo de 10:00 a 18:00 y entrada general gratuita, con visitas guiadas mediante cita previa. Verificá posibles cambios antes del viaje, especialmente si dependés de una sala o actividad específica. La fotografía incluida muestra el interior y su escalera; no representa una exposición concreta ni permite certificar por sí sola un recorrido completamente accesible."
+      ],
+      "sourceIds": [
+        "d07-tl-art-about",
+        "d07-tl-art-contact",
+        "d07-tl-openmuseums",
+        "d07-tl-network"
+      ],
+      "imageId": "d07-tl-art-photo"
+    },
+    {
+      "id": "ocotlan",
+      "kind": "place",
+      "heading": "5. Basílica de Ocotlán: reservar un tramo propio para el santuario",
+      "paragraphs": [
+        "La basílica de Nuestra Señora de Ocotlán añade al recorrido un santuario que el catálogo federal identifica como inmueble de culto público. La ficha lo sitúa en Lira y Ortega, Tlaxcala, y lo clasifica en el siglo XVII. Dedicale una salida propia desde el centro, con el tiempo necesario para llegar, observar el exterior y decidir si las condiciones del momento permiten una visita interior respetuosa.",
+        "La fotografía permite reconocer el conjunto y su explanada, pero no demuestra el estado diario del recinto ni la disponibilidad de sus espacios. En una iglesia en uso, una ceremonia puede cambiar la experiencia prevista: mantené distancia de quienes participan, moderá el volumen de voz y preguntá antes de fotografiar interiores. Una visita arquitectónica debe adaptarse a la actividad religiosa, incluso cuando eso suponga limitarse al exterior.",
+        "La ficha patrimonial consultada es antigua y no ofrece un horario turístico actual verificable. Por eso no asignamos una hora de entrada ni un precio. Acordá el regreso si utilizás un vehículo contratado y dejá margen para el traslado; no encadenes esta parada con el cierre de un museo. Si el acceso interior es importante para vos, confirmalo antes de salir del centro."
+      ],
+      "sourceIds": [
+        "d07-tl-ocotlan"
+      ],
+      "imageId": "d07-tl-ocotlan-photo"
+    },
+    {
+      "id": "organizacion",
+      "kind": "practical",
+      "heading": "Cómo organizar el día, el presupuesto y los accesos",
+      "paragraphs": [
+        "Para aprovechar las aperturas habituales del Regional y del MAT, elegí de martes a domingo. Un lunes puede servir para una estancia urbana, pero no es el día adecuado para dar por hechas esas dos visitas interiores. Consultá primero el Museo de la Memoria y después repartí los bloques del día. Si venís desde Puebla, Cholula o Ciudad de México, revisá por separado el transporte de ida y vuelta: esta guía no acredita una frecuencia de autobuses ni un tiempo fijo de carretera.",
+        "En el presupuesto separá transporte, comida y entradas. La tarifa del Museo Regional depende de la categoría del visitante y el MAT anuncia gratuidad; no los sumes como si existiera un pase conjunto. Llevá documentación si pretendés acceder a una categoría reducida. Para movilidad limitada, preguntá por pendientes, escalones, baños y accesos de cada recinto. Que un museo anuncie servicios de accesibilidad no hace accesible toda la ruta urbana."
+      ],
+      "sourceIds": [
+        "d07-tl-places",
+        "d07-tl-inah-current",
+        "d07-tl-art-contact",
+        "d07-tl-network"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Propuesta de mañana: orientate en la Plaza de la Constitución y visitá el MAT dentro de su apertura habitual. Continuá al Museo de la Memoria únicamente si su acceso quedó confirmado. Elegí una pausa para comer que permita llegar al siguiente museo con margen; no conviertas tres colecciones en una carrera.",
+    "Propuesta de tarde: recorré el conjunto de la Asunción y el Museo Regional, distinguiendo la visita cultural de los momentos de culto. Dejá Ocotlán para un tramo separado con regreso previsto. Si preferís leer las salas con calma, repartí estas cinco paradas entre dos jornadas; esa distribución es una recomendación de ritmo, no una duración oficial de las visitas."
+  ],
+  "faq": [
+    {
+      "question": "¿Qué lugares ver en una primera visita a Tlaxcala?",
+      "answer": "Esta ruta combina Plaza de la Constitución, conjunto de la Asunción y Museo Regional, Museo de la Memoria, MAT y basílica de Ocotlán. Agrupa arte e historia del centro y reserva un traslado propio para el santuario."
+    },
+    {
+      "question": "¿Toda Tlaxcala es Patrimonio Mundial de la UNESCO?",
+      "answer": "La inscripción citada corresponde al conjunto conventual y catedralicio de la Asunción, integrado en 2021 a un bien en serie de monasterios del siglo XVI. No equivale a declarar toda la ciudad ni la basílica de Ocotlán bajo esa inscripción."
+    },
+    {
+      "question": "¿Cuánto cuesta el Museo Regional de Tlaxcala?",
+      "answer": "El INAH publica 155 pesos mexicanos de entrada general y 85 para mexicanos y extranjeros residentes en México. Comprobá la tarifa y los requisitos de tu categoría antes del viaje; la entrada no debe confundirse con el acceso religioso a la catedral."
+    },
+    {
+      "question": "¿Se pueden visitar los museos un lunes?",
+      "answer": "El horario habitual publicado para el Regional y el MAT es de martes a domingo. No planifiques sus interiores para un lunes. El acceso al Museo de la Memoria debe confirmarse aparte y los templos dependen de su actividad religiosa."
+    }
+  ],
+  "conclusion": "Tlaxcala resulta más interesante cuando cada parada cumple una función: la plaza orienta, los museos aportan perspectivas distintas y los conjuntos religiosos exigen otro ritmo. Priorizá los interiores que más te interesen, confirmá los accesos inciertos y usá nuestras guías relacionadas de Puebla, Cholula y Ciudad de México para continuar el viaje con traslados planificados.",
+  "publishedAt": "2026-12-07T17:24:08.338Z",
+  "updatedAt": "2026-12-07T17:24:08.338Z"
+}

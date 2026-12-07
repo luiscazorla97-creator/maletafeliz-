@@ -1,0 +1,242 @@
+{
+  "id": "hagi",
+  "destinationId": "hagi",
+  "locale": "en",
+  "intent": "hagi-first-visit-five-history-and-culture-places",
+  "status": "published",
+  "title": "5 places to visit in Hagi: castle town, schools and history",
+  "slug": "things-to-do-hagi-5-places",
+  "description": "Discover five places in Hagi, from its castle town to museums and historic schools, with checked bus fares and year-end opening arrangements.",
+  "keyword": "things to do in Hagi",
+  "relatedQueries": [
+    "places to visit in Hagi",
+    "Hagi castle town and museums",
+    "getting around Hagi"
+  ],
+  "coverImageId": "d07-ha-town-photo",
+  "relatedIds": [
+    "hiroshima",
+    "matsue",
+    "okayama"
+  ],
+  "sources": [
+    {
+      "id": "d07-ha-heritage",
+      "url": "https://www.hagishi.com/en/world-heritage/",
+      "title": "Hagi official World Heritage components",
+      "accessedAt": "2026-12-07T17:07:11.626Z",
+      "evidenceFile": "content/research/d07-ha-heritage.json"
+    },
+    {
+      "id": "d07-ha-meirin-holiday",
+      "url": "https://hagimeirin.jp/%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e9%96%8b%e9%a4%a8%e3%83%bb%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93/",
+      "title": "Meirin Gakusha year-end opening notice",
+      "accessedAt": "2026-12-07T17:07:19.869Z",
+      "evidenceFile": "content/research/d07-ha-meirin-holiday.json"
+    },
+    {
+      "id": "d07-ha-meirin-main",
+      "url": "https://hagimeirin.jp/main-building/",
+      "title": "Meirin Gakusha main building visitor centre",
+      "accessedAt": "2026-12-07T17:07:18.037Z",
+      "evidenceFile": "content/research/d07-ha-meirin-main.json"
+    },
+    {
+      "id": "d07-ha-meirin-ticket",
+      "url": "https://hagimeirin.jp/ticket/",
+      "title": "Meirin Gakusha visitor tickets",
+      "accessedAt": "2026-12-07T17:07:15.681Z",
+      "evidenceFile": "content/research/d07-ha-meirin-ticket.json"
+    },
+    {
+      "id": "d07-ha-meirin",
+      "url": "https://hagimeirin.jp/",
+      "title": "Hagi Meirin Gakusha official visitor centre",
+      "accessedAt": "2026-12-07T17:04:46.194Z",
+      "evidenceFile": "content/research/d07-ha-meirin.json"
+    },
+    {
+      "id": "d07-ha-museum-visit",
+      "url": "https://hagimuseum.jp/guidance/",
+      "title": "Hagi Museum admission and visitor information",
+      "accessedAt": "2026-12-07T17:05:29.830Z",
+      "evidenceFile": "content/research/d07-ha-museum-visit.json"
+    },
+    {
+      "id": "d07-ha-newmuseum",
+      "url": "https://hagimuseum.jp/",
+      "title": "Hagi Museum current operator site",
+      "accessedAt": "2026-12-07T17:03:04.746Z",
+      "evidenceFile": "content/research/d07-ha-newmuseum.json"
+    },
+    {
+      "id": "d07-ha-shoin-school",
+      "url": "https://showin-jinja.or.jp/about/syokasonjuku/",
+      "title": "Shoin Shrine Shoka Sonjuku school history",
+      "accessedAt": "2026-12-07T17:07:20.896Z",
+      "evidenceFile": "content/research/d07-ha-shoin-school.json"
+    },
+    {
+      "id": "d07-ha-shoin",
+      "url": "https://showin-jinja.or.jp/",
+      "title": "Shoin Shrine official site",
+      "accessedAt": "2026-12-07T17:04:48.120Z",
+      "evidenceFile": "content/research/d07-ha-shoin.json"
+    },
+    {
+      "id": "d07-ha-town",
+      "url": "https://www.hagishi.com/en/locations/castle_town/",
+      "title": "Hagi Castle Town official visitor guide",
+      "accessedAt": "2026-12-07T17:03:06.308Z",
+      "evidenceFile": "content/research/d07-ha-town.json"
+    },
+    {
+      "id": "d07-ha-transport",
+      "url": "https://www.hagishi.com/en/transportation/",
+      "title": "Hagi official local transport information",
+      "accessedAt": "2026-12-07T17:03:41.160Z",
+      "evidenceFile": "content/research/d07-ha-transport.json"
+    }
+  ],
+  "intro": [
+    "Hagi, in Japan’s Yamaguchi Prefecture, becomes easier to understand when its streets are connected with places of government, education and historical interpretation. This guide selects five complementary stops: the castle site, the historic town, Hagi Museum, Meirin Gakusha and the Shoin Shrine complex with Shoka Sonjuku school. They provide different perspectives rather than five labels for the same monument.",
+    "For a first stay, group the castle area and museum, use Meirin as an orientation point and allow a separate block for Shoin. Information was checked on December 7, 2026, including specific year-end notices. Some places are components of a UNESCO serial property; that does not designate the whole city or mean its attractions share one admission ticket."
+  ],
+  "quickFacts": [
+    {
+      "label": "Location",
+      "value": "Hagi, Yamaguchi Prefecture, Japan"
+    },
+    {
+      "label": "Arrival",
+      "value": "JR Higashi-Hagi Station and Hagi Bus Center are useful transport references"
+    },
+    {
+      "label": "Getting around",
+      "value": "Walk within districts and use the community Ma-ru bus between areas"
+    },
+    {
+      "label": "Winter planning",
+      "value": "Museum closed December30–January1; Meirin has special year-end hours"
+    }
+  ],
+  "sections": [
+    {
+      "id": "castle",
+      "kind": "place",
+      "heading": "1. Hagi Castle ruins: look for the shape of the former stronghold",
+      "paragraphs": [
+        "Mōri Terumoto built Hagi Castle in 1604, and the town subsequently served as the centre of the domain’s activities for around 260 years. Approach today’s visit as an exploration of a historic site and its remains. Expecting a completely preserved original wooden castle tower would lead to the wrong sort of itinerary. The boundaries of the stronghold help explain how the seat of power related to the town growing around it.",
+        "The documentary photograph in this section shows a reconstructed earthen wall on the castle site, rather than establishing an untouched seventeenth-century structure. That distinction matters when interpreting what survives and what has been recreated. Compare the stonework, changing ground levels and open spaces, then continue towards the historic streets to see the shift in scale between defensive boundaries and the places where everyday urban life developed.",
+        "Check current access arrangements before visiting. No specific admission charge or opening timetable was verified for this stop, and hours from a neighbouring museum should not be transferred to it. The tourism office includes the castle area in its walking suggestions and community bus network. Combine the walk with breaks and a planned return instead of allowing an outdoor detour to consume the time needed for your indoor visits."
+      ],
+      "sourceIds": [
+        "d07-ha-town",
+        "d07-ha-transport"
+      ],
+      "imageId": "d07-ha-castle-photo"
+    },
+    {
+      "id": "town",
+      "kind": "place",
+      "heading": "2. Castle Town and Kikuya Lane: read the street plan as you walk",
+      "paragraphs": [
+        "The historic town retains streets, earthen walls and residences that help explain Hagi’s former organisation. The tourism office describes how samurai and merchant districts were separated. Look at junctions, entrances and proportions instead of making the visit only a search for an empty street photograph. Hagi Castle Town is one of the local components of the serial heritage property associated with Japan’s Meiji industrial transformation.",
+        "Kikuya Lane gives this walk a specific reference point and has its own documentary photograph in the guide. Do not confuse the public street with the Kikuya family residence, an individual property with separate visiting arrangements. The tourism office says that residence’s garden opens periodically. Walking through the neighbourhood therefore does not establish access to every garden, house or courtyard that looks interesting from the street.",
+        "Keep doors and entrances clear for residents and businesses, and let other people pass during photographs. If you want to add residential interiors, check their opening arrangements before extending the route. With limited time, choosing one stretch to explore carefully is more useful than collecting unconfirmed house visits and then cutting the museum short or discovering that your return transport has already left."
+      ],
+      "sourceIds": [
+        "d07-ha-town",
+        "d07-ha-heritage"
+      ],
+      "imageId": "d07-ha-town-photo"
+    },
+    {
+      "id": "museum",
+      "kind": "place",
+      "heading": "3. Hagi Museum: connect the streets with local history and nature",
+      "paragraphs": [
+        "Hagi Museum, at 355 Horiuchi, broadens the walking route through local history, nature and culture. It is not a museum devoted exclusively to Hagi pottery, so match both name and address when locating it on your map. Its wider approach can help connect the surrounding landscape with historical developments and daily life, rather than presenting the city only through the biographies of political figures.",
+        "Published normal hours are 9am to 5pm, with final admission at 4:30pm. Ordinary adult admission is 520 yen; some special-exhibition periods can use a 700-yen rate. The listed 410-yen group price applies to groups of at least twenty, not to a standard individual visitor. Keep your ticket if planning to return on the same day and follow the museum’s instructions about obtaining the required stamp.",
+        "The current winter calendar closes the museum from December 30, 2026, through January 1, 2027. It also lists Wednesday closures from January 6 through March 10, 2027, plus maintenance on January 27–29. That does not mean every Wednesday in December is closed. Check the actual date on the visitor calendar, especially around holiday periods or maintenance, before arranging non-flexible transport around a museum visit."
+      ],
+      "sourceIds": [
+        "d07-ha-newmuseum",
+        "d07-ha-museum-visit"
+      ],
+      "imageId": "d07-ha-museum-photo"
+    },
+    {
+      "id": "meirin",
+      "kind": "place",
+      "heading": "4. Hagi Meirin Gakusha: distinguish the domain academy from the later school",
+      "paragraphs": [
+        "At 602 Emukai, opposite city hall, Hagi Meirin Gakusha reuses the former Meirin primary school on the site of the older domain academy. These are different stages of the site’s history: the school buildings seen today should not automatically be dated as though they were all the original feudal academy. The complex presents itself as a starting point for understanding Hagi’s history, culture and natural setting before exploring the city.",
+        "The main building interprets the domain academy and primary school, includes a reconstructed classroom, and provides tourist information and a geopark visitor centre. Building 2 houses World Heritage interpretation and the Bakumatsu Museum, with ordinary adult admission of 300 yen. Separate this ticketed visit from time in the main building. Saying you have visited Meirin does not establish that you have entered every exhibition or annex in the complex.",
+        "Normal opening is advertised as 9am to 5pm, but a notice published on October 14, 2026, specifies 10am to 4pm from December 29 to January 3. Restaurants and annexes have their own arrangements. A used-ticket discount links Building 2 and Hagi Museum within three days; it is not one inclusive ticket covering the whole city. Retain your ticket and ask about the applicable concession at the second institution."
+      ],
+      "sourceIds": [
+        "d07-ha-meirin",
+        "d07-ha-meirin-ticket",
+        "d07-ha-meirin-main",
+        "d07-ha-meirin-holiday"
+      ],
+      "imageId": "d07-ha-meirin-photo"
+    },
+    {
+      "id": "shoin",
+      "kind": "place",
+      "heading": "5. Shoin Shrine and Shoka Sonjuku: connect worship with education",
+      "paragraphs": [
+        "The Shoin Shrine complex at 1537 Chinto brings a religious setting together with Shoka Sonjuku school. The private school was founded by Tamaki Bunnoshin in 1842 and later led by Yoshida Shōin; the surviving schoolhouse is associated with his teaching from 1857. Calling it simply a school founded by Shōin would omit an earlier stage and confuse the best-known teacher with the institution’s beginnings.",
+        "The small school is a component of the UNESCO serial property concerning Japan’s Meiji industrialisation. Tourism information identifies Takasugi Shinsaku and Itō Hirobumi among its students. Use the visit to consider educational networks and political change, rather than expecting one uncomplicated explanation of every person or historical process. The heritage designation concerns the recognised component and should not be extended automatically to the entire shrine grounds.",
+        "The shrine operator describes free access to the grounds while the school buildings are secured at night. That is not a promise of permanent classroom entry or free admission to every associated museum. Plan the outing in daylight, with enough time to return, follow restrictions around protected buildings and respect worshippers. The archive photograph shows the shrine entrance; it should not be mistaken for a view inside the historic school."
+      ],
+      "sourceIds": [
+        "d07-ha-shoin",
+        "d07-ha-shoin-school",
+        "d07-ha-heritage"
+      ],
+      "imageId": "d07-ha-shoin-photo"
+    },
+    {
+      "id": "transport",
+      "kind": "practical",
+      "heading": "Arriving, getting around and comparing tickets",
+      "paragraphs": [
+        "The tourism office identifies JR Higashi-Hagi as the city’s main railway station. It also describes bus links with JR Shin-Yamaguchi and services stopping at Hagi Bus Center. Verify the actual departure times for your travel date: the existence of a connection does not establish a convenient service after a museum closes. This guide does not promise a direct train from another city or quote an intercity fare that was not checked.",
+        "The circular Ma-ru community bus has two routes. Published tourist information lists departures every 45 minutes, a 100-yen single fare, a 500-yen one-day pass and a 700-yen two-day pass. At 100 yen per ride, five journeys equal the daily pass price; two bus rides alone do not make that pass cheaper. Check the current route map before boarding. The same official source says transport cards such as Suica and ICOCA are accepted.",
+        "Combine walking within districts with transport between them. The tourism office cautions that taxis generally need to be called or taken from a stand rather than hailed in the street. Travellers with limited mobility should check each entrance individually: museum accessibility facilities cannot remove uneven surfaces around castle remains or establish a step-free historic street route. Hiring a bicycle also requires a realistic assessment of individual comfort and local conditions."
+      ],
+      "sourceIds": [
+        "d07-ha-transport",
+        "d07-ha-museum-visit"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Suggested full-day sequence: start at Meirin for orientation and the exhibitions that interest you, then walk through Castle Town and Kikuya Lane. Give Hagi Museum a distinct block before its last admission. The castle site belongs in the same general area, but the schedule should still leave time for breaks and reading.",
+    "Keep Shoin for another block with checked transport and a return plan. If the schedule becomes tight, divide the five stops across two days. The museum closure from December 30 to January 1 prevents completing this indoor route on those dates. Move museum visits to open days and use Meirin’s special hours without assuming its annexes or restaurants follow the same schedule."
+  ],
+  "faq": [
+    {
+      "question": "What should I see on a first visit to Hagi?",
+      "answer": "This selection combines the castle site, Castle Town and Kikuya Lane, Hagi Museum, Meirin Gakusha and the Shoin–Shoka Sonjuku complex. It balances street walking with historical interpretation and keeps the shrine outing distinct from the castle district for more practical planning."
+    },
+    {
+      "question": "Does Hagi have a train station and local buses?",
+      "answer": "JR Higashi-Hagi is the main railway reference identified by the tourism office. The Ma-ru community bus serves city districts on two routes. Check the map and final service for your date; local bus frequency does not establish the timetable of an onward intercity connection."
+    },
+    {
+      "question": "Is the Ma-ru daily bus pass worth buying?",
+      "answer": "Published information lists a 100-yen single fare and a 500-yen daily pass, so five rides reach the same cost. Paying individually can be cheaper for fewer journeys. Confirm current prices and conditions before purchasing rather than assuming a pass always saves money."
+    },
+    {
+      "question": "Can I visit Hagi Museum over New Year?",
+      "answer": "The museum announces closure from December 30, 2026, through January 1, 2027. Meirin advertises special opening of 10am–4pm from December 29 to January 3. These are separate institutions: one opening notice cannot be applied to the other site."
+    }
+  ],
+  "conclusion": "Hagi works best when its streets, castle remains, museums and schools are connected without blurring their different histories or access rules. Match the route to actual calendars and return transport. Our related Hiroshima, Matsue and Okayama guides can help extend a Japanese itinerary, with each onward stage planned separately rather than presented as a local detour.",
+  "publishedAt": "2026-12-07T17:24:08.338Z",
+  "updatedAt": "2026-12-07T17:24:08.338Z"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "d07-tl-openmuseums",
+  "url": "https://sic.cultura.gob.mx/opendata/d/29_museo_directorio.json",
+  "title": "SIC Tlaxcala open museum directory JSON",
+  "requestedAt": "2026-12-07T17:10:54.018Z",
+  "facts": [
+    {
+      "fact": "FederalCulturaSICJSONmuseum574officialwebsiteculturatlaxcala.com.mx/mat/, publiclyownedMATfounded2004-05-27,addressPlazaConstitucion21.",
+      "location": "Federal official open museum directory"
+    },
+    {
+      "fact": "DirectoryentryupdatedNov5,2026; sourceestablishesofficialoperatorlink, notsearchvolumeoraccesspromise.",
+      "location": "Federal official open museum directory"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-07T17:10:54.785Z",
+  "finalUrl": "https://sic.cultura.gob.mx/opendata/d/29_museo_directorio.json",
+  "httpStatus": 200,
+  "contentType": "application/json",
+  "retryAfter": null,
+  "responseContentSha256": "d14647bcb4fa4dc3400c683d4bd082983c96fa8c7b5a005d902891619f26e308",
+  "contentSha256": "d14647bcb4fa4dc3400c683d4bd082983c96fa8c7b5a005d902891619f26e308",
+  "textSha256": "dc251c915363cf0c9edf2e6c5912b54ec45b2d21400f85d119e644e4ab9bcf5a",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d07/captures/d07-tl-openmuseums.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d07/captures/d07-tl-openmuseums.txt",
+  "responseBytes": 28783,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://sic.cultura.gob.mx/opendata/d/29_museo_directorio.json",
+  "urlNormalization": "Actual final response URL; requested URL retained.",
+  "readExcerpt": {
+    "text": "https://www.culturatlaxcala.com.mx/mat/",
+    "location": "Federal official open museum directory"
+  },
+  "reviewer": "Codex /root — official sections actually read",
+  "reviewedAt": "2026-12-07T17:19:20.246730+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Checked facts and brief excerpt only; full response retained privately."
+}

@@ -1,0 +1,236 @@
+{
+  "id": "tlaxcala",
+  "destinationId": "tlaxcala",
+  "locale": "en",
+  "intent": "tlaxcala-first-visit-five-history-and-culture-places",
+  "status": "published",
+  "title": "5 places to visit in Tlaxcala: history, art and Ocotlán",
+  "slug": "things-to-do-tlaxcala-5-places",
+  "description": "Explore five places in Tlaxcala, from its UNESCO convent complex to art museums and Ocotlán, with checked fees and practical route planning.",
+  "keyword": "things to do in Tlaxcala",
+  "relatedQueries": [
+    "places to visit in Tlaxcala",
+    "Tlaxcala museums",
+    "Tlaxcala historic centre and Ocotlán"
+  ],
+  "coverImageId": "d07-tl-plaza-photo",
+  "relatedIds": [
+    "puebla",
+    "cholula",
+    "mexico-city"
+  ],
+  "sources": [
+    {
+      "id": "d07-tl-art-about",
+      "url": "https://www.culturatlaxcala.com.mx/mat/Acerca%20de.html",
+      "title": "MAT official museum background",
+      "accessedAt": "2026-12-07T17:12:36.440Z",
+      "evidenceFile": "content/research/d07-tl-art-about.json"
+    },
+    {
+      "id": "d07-tl-art-contact",
+      "url": "https://www.culturatlaxcala.com.mx/mat/Contacto.html",
+      "title": "MAT official visitor hours and location",
+      "accessedAt": "2026-12-07T17:12:36.880Z",
+      "evidenceFile": "content/research/d07-tl-art-contact.json"
+    },
+    {
+      "id": "d07-tl-cathedral",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=monumento_historico_pf&table_id=2262",
+      "title": "Federal inventory Tlaxcala cathedral",
+      "accessedAt": "2026-12-07T17:08:47.900Z",
+      "evidenceFile": "content/research/d07-tl-cathedral.json"
+    },
+    {
+      "id": "d07-tl-inah-current",
+      "url": "https://www.inah.gob.mx/museos/227-museo-regional-de-tlaxcala",
+      "title": "INAH Regional Museum current visitor page",
+      "accessedAt": "2026-12-07T17:08:49.452Z",
+      "evidenceFile": "content/research/d07-tl-inah-current.json"
+    },
+    {
+      "id": "d07-tl-network",
+      "url": "https://www.culturatlaxcala.com.mx/index.php/infraestructura/red-de-museos/",
+      "title": "State culture museum network",
+      "accessedAt": "2026-12-07T17:12:09.210Z",
+      "evidenceFile": "content/research/d07-tl-network.json"
+    },
+    {
+      "id": "d07-tl-ocotlan",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=monumento_historico_pf&table_id=2259",
+      "title": "Federal inventory Nuestra Señora de Ocotlán",
+      "accessedAt": "2026-12-07T17:08:47.427Z",
+      "evidenceFile": "content/research/d07-tl-ocotlan.json"
+    },
+    {
+      "id": "d07-tl-openmuseums",
+      "url": "https://sic.cultura.gob.mx/opendata/d/29_museo_directorio.json",
+      "title": "SIC Tlaxcala open museum directory JSON",
+      "accessedAt": "2026-12-07T17:10:54.785Z",
+      "evidenceFile": "content/research/d07-tl-openmuseums.json"
+    },
+    {
+      "id": "d07-tl-places",
+      "url": "https://lugares.inah.gob.mx/es/node/4257",
+      "title": "INAH Places Regional Museum visitor record",
+      "accessedAt": "2026-12-07T17:08:50.468Z",
+      "evidenceFile": "content/research/d07-tl-places.json"
+    },
+    {
+      "id": "d07-tl-regional",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=635",
+      "title": "Federal cultural inventory Regional Museum of Tlaxcala",
+      "accessedAt": "2026-12-07T17:05:24.408Z",
+      "evidenceFile": "content/research/d07-tl-regional.json"
+    },
+    {
+      "id": "d07-tl-unesco",
+      "url": "https://whc.unesco.org/en/list/702/",
+      "title": "UNESCO earliest monasteries including Tlaxcala extension",
+      "accessedAt": "2026-12-07T17:03:44.164Z",
+      "evidenceFile": "content/research/d07-tl-unesco.json"
+    }
+  ],
+  "intro": [
+    "Tlaxcala de Xicohténcatl brings together a central square, a UNESCO-listed convent complex, museums with different perspectives and the sanctuary of Ocotlán. These five stops make a focused introduction to the city. Group the central sights together and allow a separate block for Ocotlán, rather than treating attractions across the whole state as one easy excursion.",
+    "This guide separates cathedral access from admission to the Regional Museum, an art collection from a guaranteed current display, and working churches from ticketed museums. Practical information was checked on December 7, 2026. The suggested sequence is a planning aid: transport services, admission slots and religious schedules have not been booked on your behalf."
+  ],
+  "quickFacts": [
+    {
+      "label": "Location",
+      "value": "Tlaxcala de Xicohténcatl, capital of Tlaxcala state, Mexico"
+    },
+    {
+      "label": "Route",
+      "value": "Historic centre, the Assumption complex and a separate visit to Ocotlán"
+    },
+    {
+      "label": "Museum hours",
+      "value": "Regional Museum and MAT normally Tuesday–Sunday, 10am–6pm"
+    },
+    {
+      "label": "Before travelling",
+      "value": "Confirm Museo de la Memoria access and church visiting arrangements"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plaza",
+      "kind": "place",
+      "heading": "1. Plaza de la Constitución: establish your bearings",
+      "paragraphs": [
+        "Plaza de la Constitución provides a useful reference point for the central part of the route. The Art Museum has its address at number 21 on the square, so locate that entrance before moving between other institutions. Take an initial circuit to understand the surrounding streets, identify suitable crossings and decide where a break would fit between museum visits. This is more useful than immediately chasing every monument on a map.",
+        "The square also gives the cultural itinerary a change of pace. Look at the relationship between public space and the buildings around it, and use the stop to settle practical matters such as lunch and luggage storage. Our documentary photograph dates from November 2026. Decorations visible in that image are an archive record, rather than evidence of a festive installation or scheduled event on the day you arrive.",
+        "If people in your group have different interests, agree on a meeting point here. One person might spend longer at the MAT while another rests before the climb towards the convent complex. Orienting yourself in public space does not require a paid guided visit; any tour or other service you choose should have its terms agreed with the actual provider."
+      ],
+      "sourceIds": [
+        "d07-tl-network",
+        "d07-tl-art-contact"
+      ],
+      "imageId": "d07-tl-plaza-photo"
+    },
+    {
+      "id": "asuncion",
+      "kind": "place",
+      "heading": "2. The Assumption complex and Regional Museum: separate the visits",
+      "paragraphs": [
+        "The former Franciscan complex of the Assumption combines religious architecture with spaces now occupied by the Regional Museum of Tlaxcala. UNESCO added this cathedral and convent component in 2021 to its serial property of early sixteenth-century monasteries on the slopes of Popocatépetl. That designation applies to the recognised complex, rather than the entire city. A detached bell tower and a wooden Mudéjar-style ceiling are among its distinctive features.",
+        "Pair time looking at the architecture with the Regional Museum galleries. Their interpretation addresses Indigenous societies, contact and alliance with the Spanish, and different aspects of colonial life. Compare objects, dates and explanations of government, exchange and religion instead of reducing the city’s past to one story about conquest. Older temporary exhibitions listed online should not be treated as the programme currently available in the building.",
+        "INAH publishes museum opening hours of Tuesday to Sunday, 10am to 6pm. The current general admission is 155 Mexican pesos, with an 85-peso category for Mexican visitors and foreign residents of Mexico. Those are museum arrangements, not automatic rules for entering the cathedral. Pedestrian access along Calzada de San Francisco involves an uphill approach; if mobility is a concern, ask about vehicle access and the exact visitor route first."
+      ],
+      "sourceIds": [
+        "d07-tl-unesco",
+        "d07-tl-places",
+        "d07-tl-inah-current",
+        "d07-tl-regional",
+        "d07-tl-cathedral"
+      ],
+      "imageId": "d07-tl-convent-photo"
+    },
+    {
+      "id": "memoria",
+      "kind": "place",
+      "heading": "3. Museo de la Memoria: follow the city’s social history",
+      "paragraphs": [
+        "Museo de la Memoria occupies a seventeenth-century building at Avenida Independencia 3. Tlaxcala’s state culture department describes its research and conservation work as focusing on Tlaxcalan heritage during the colonial period through the eighteenth century. Choose it if the Regional Museum leaves you wanting a closer look at how local history is remembered and presented, rather than another architectural stop without time to read.",
+        "The state museum network lists five permanent galleries, temporary exhibition spaces, an immersive room and a multipurpose courtyard. Pick a theme and follow its documents, objects and explanations of society, work or religious practice. Trying to finish every panel quickly offers less than following a question through several rooms. The photograph here records a gallery with a loom in November 2026; individual displays can change after a photograph is taken.",
+        "The official network page checked for this guide does not provide a usable current opening schedule or admission price. Confirm access before building your day around the museum; the published operator contact is 246 466 0792. If a visit cannot be confirmed, retain flexible time in the centre instead of assuming a guaranteed entrance. Group visits and educational activities also need to be arranged rather than inferred from their appearance in a services list."
+      ],
+      "sourceIds": [
+        "d07-tl-network"
+      ],
+      "imageId": "d07-tl-memory-photo"
+    },
+    {
+      "id": "mat",
+      "kind": "place",
+      "heading": "4. Tlaxcala Art Museum: a former prison and an early Kahlo collection",
+      "paragraphs": [
+        "The Museo de Arte de Tlaxcala, usually called the MAT, stands at Plaza de la Constitución 21. It opened on May 27, 2004, in a building previously used as a prison and courthouse. Its brick and grey-stone exterior and adapted gallery spaces make the building’s change of purpose part of the visit. Look at that conversion alongside the artworks instead of treating the architecture as a backdrop alone.",
+        "The museum identifies six works from Frida Kahlo’s formative years within its collection. They offer an angle beyond the self-portraits most frequently reproduced, but ownership by a museum does not guarantee every work will be displayed during your visit. Check the current programme and ask which rooms are open. Leave attention for temporary exhibitions too: the museum can be worthwhile as a broader encounter with art rather than a single-name checklist.",
+        "The MAT contact page currently advertises Tuesday–Sunday opening from 10am to 6pm and free general admission. Guided visits require a prior appointment. Recheck arrangements if a particular exhibition is central to your plans. The documentary image in this guide shows the interior staircase, not a specific exhibition, and it does not establish that every part of this historic building or the surrounding streets is step-free."
+      ],
+      "sourceIds": [
+        "d07-tl-art-about",
+        "d07-tl-art-contact",
+        "d07-tl-openmuseums",
+        "d07-tl-network"
+      ],
+      "imageId": "d07-tl-art-photo"
+    },
+    {
+      "id": "ocotlan",
+      "kind": "place",
+      "heading": "5. Ocotlán Basilica: allow a distinct outing for the sanctuary",
+      "paragraphs": [
+        "The Basilica of Our Lady of Ocotlán adds a religious sanctuary to the central museum itinerary. Mexico’s federal heritage catalogue identifies it as a place of public worship on Lira y Ortega in Tlaxcala and classifies the monument in the seventeenth century. Give it a separate travel block, allowing time to arrive, appreciate the exterior and assess whether an interior visit is appropriate when you get there.",
+        "Our archive photograph helps you recognise the complex and its forecourt, but cannot establish daily conditions or access to individual spaces. At a working church, a ceremony can change the visit you had imagined. Keep clear of worshippers, speak quietly and ask about interior photography. Architectural sightseeing should fit around religious use, including accepting an exterior-only stop when activities make that the considerate choice.",
+        "The heritage record consulted is old and does not establish current tourist opening hours. We therefore give neither an invented entrance time nor an unsupported admission fee. Arrange your return if you use a hired vehicle and keep a comfortable margin before any museum closing time. If seeing the interior matters particularly to you, confirm arrangements before leaving the centre rather than relying on a historic monument listing."
+      ],
+      "sourceIds": [
+        "d07-tl-ocotlan"
+      ],
+      "imageId": "d07-tl-ocotlan-photo"
+    },
+    {
+      "id": "planning",
+      "kind": "practical",
+      "heading": "Planning the route, costs and accessibility",
+      "paragraphs": [
+        "Choose Tuesday to Sunday if you want to use the normal opening hours of both the Regional Museum and MAT. A Monday stay can still include time in the city, but those two indoor visits should not be assumed. Confirm Museo de la Memoria first, then distribute your museum blocks. If arriving from Puebla, Cholula or Mexico City, check the outward and return transport separately; no intercity timetable or fixed road journey time was verified for this guide.",
+        "Budget for transport, food and admission as separate items. The Regional Museum charges according to visitor category while MAT currently advertises free entry; no shared museum pass has been established. Bring documentation if seeking a particular concession. Travellers with limited mobility should ask about slopes, stairs, toilets and individual entrances. Accessibility services advertised by one museum cannot certify the whole city route, especially the approach to the convent complex."
+      ],
+      "sourceIds": [
+        "d07-tl-places",
+        "d07-tl-inah-current",
+        "d07-tl-art-contact",
+        "d07-tl-network"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Suggested morning: get your bearings around Plaza de la Constitución and visit MAT within its usual opening period. Continue to Museo de la Memoria only if access has been confirmed. Choose a lunch break that leaves enough time for the next museum rather than trying to rush through three different collections.",
+    "Suggested afternoon: explore the Assumption complex and Regional Museum, keeping cultural visits separate from worship. Make Ocotlán a distinct outing with a return plan. If you enjoy reading museum interpretation closely, spread these five stops across two days. That is a suggested pace, rather than an official duration for visiting any institution."
+  ],
+  "faq": [
+    {
+      "question": "Which places should I prioritise on a first visit to Tlaxcala?",
+      "answer": "This route links Plaza de la Constitución, the Assumption complex and Regional Museum, Museo de la Memoria, MAT and Ocotlán Basilica. It combines central art and history stops with a separate outing to the sanctuary, leaving room for breaks."
+    },
+    {
+      "question": "Is the whole city of Tlaxcala a UNESCO World Heritage Site?",
+      "answer": "The designation discussed here applies to the Assumption cathedral and convent complex, added in 2021 to a serial property of early sixteenth-century monasteries. It does not designate the whole city or automatically include Ocotlán Basilica."
+    },
+    {
+      "question": "How much does Tlaxcala Regional Museum cost?",
+      "answer": "Current INAH information lists general admission at 155 Mexican pesos and an 85-peso category for Mexican visitors and foreign residents of Mexico. Check current eligibility and fees before travelling. Museum admission should not be confused with religious access to the cathedral."
+    },
+    {
+      "question": "Can I visit these museums on a Monday?",
+      "answer": "The Regional Museum and MAT publish normal hours from Tuesday to Sunday. Do not plan their interiors for Monday. Confirm Museo de la Memoria independently; the churches follow their own religious activities and access arrangements rather than one shared museum calendar."
+    }
+  ],
+  "conclusion": "Tlaxcala rewards giving each stop its own purpose: the square helps you navigate, the museums develop different perspectives and the religious complexes call for a more flexible rhythm. Confirm uncertain access, choose the galleries that interest you most and use our related Puebla, Cholula and Mexico City guides to extend the journey with separately planned transfers.",
+  "publishedAt": "2026-12-07T17:24:08.338Z",
+  "updatedAt": "2026-12-07T17:24:08.338Z"
+}

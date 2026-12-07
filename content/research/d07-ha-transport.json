@@ -1,0 +1,44 @@
+{
+  "id": "d07-ha-transport",
+  "url": "https://www.hagishi.com/en/transportation/",
+  "title": "Hagi official local transport information",
+  "requestedAt": "2026-12-07T17:03:39.627Z",
+  "facts": [
+    {
+      "fact": "MainJRstationHigashiHagi; busShinYamaguchiandHagiBusCenter.",
+      "location": "Arrival and community bus"
+    },
+    {
+      "fact": "Ma-rubustwoloops45minservice,100yenride,500oneday/700twoday,SuicaICOCAaccepted; computebreak-evenbeforepass.",
+      "location": "Arrival and community bus"
+    },
+    {
+      "fact": "Taxiusuallystandorcallratherthanhail. Nointercitytimetableorroutefrequencyguaranteedbeyondcurrentpublishedservice.",
+      "location": "Arrival and community bus"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-07T17:03:41.160Z",
+  "finalUrl": "https://www.hagishi.com/en/transportation/",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "36e6b59e3f7f73f01cc0dd11a0a560adde8a3b081df615658e3998286e2e8242",
+  "contentSha256": "36e6b59e3f7f73f01cc0dd11a0a560adde8a3b081df615658e3998286e2e8242",
+  "textSha256": "fd0a8b05539136ade0d8675c7a1863a25be7d4a0cf5f767d286e62ff27e3f90e",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d07/captures/d07-ha-transport.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d07/captures/d07-ha-transport.txt",
+  "responseBytes": 42647,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://www.hagishi.com/en/transportation/",
+  "urlNormalization": "Actual final response URL; requested URL retained.",
+  "readExcerpt": {
+    "text": "The fare is ¥100 per ride",
+    "location": "Arrival and community bus"
+  },
+  "reviewer": "Codex /root — official sections actually read",
+  "reviewedAt": "2026-12-07T17:19:20.247980+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Checked facts and brief excerpt only; full response retained privately."
+}

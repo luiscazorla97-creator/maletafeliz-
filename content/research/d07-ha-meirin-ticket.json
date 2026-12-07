@@ -1,0 +1,40 @@
+{
+  "id": "d07-ha-meirin-ticket",
+  "url": "https://hagimeirin.jp/ticket/",
+  "title": "Meirin Gakusha visitor tickets",
+  "requestedAt": "2026-12-07T17:07:12.514Z",
+  "facts": [
+    {
+      "fact": "Building2WorldHeritageVisitorCenterandBakumatsuMuseumadult300yen,schoolagefeesdifferent.",
+      "location": "Building2 admission"
+    },
+    {
+      "fact": "MutualusedticketdiscountwithHagiMuseumvalid3days; notonecombinedticket.",
+      "location": "Building2 admission"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-07T17:07:15.681Z",
+  "finalUrl": "https://hagimeirin.jp/ticket/",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "7f796cd0bea07d95689ea464a4e3205e78d93dee9822b550f587e3fdc5d2194a",
+  "contentSha256": "7f796cd0bea07d95689ea464a4e3205e78d93dee9822b550f587e3fdc5d2194a",
+  "textSha256": "cd5d707a2a40d9700c42bb0225ce51a483ae5d18240d55bd3f194ba051869b39",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d07/captures/d07-ha-meirin-ticket.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d07/captures/d07-ha-meirin-ticket.txt",
+  "responseBytes": 125445,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://hagimeirin.jp/ticket/",
+  "urlNormalization": "Actual final response URL; requested URL retained.",
+  "readExcerpt": {
+    "text": "300",
+    "location": "Building2 admission"
+  },
+  "reviewer": "Codex /root — official sections actually read",
+  "reviewedAt": "2026-12-07T17:19:29.563144+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Checked facts and brief excerpt only; full response retained privately."
+}

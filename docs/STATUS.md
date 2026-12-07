@@ -536,3 +536,8 @@ Cholula y Uji: dos originales y cuatro versiones completas, con 19 fuentes ofici
 ## Dos guías nuevas verificadas: 2026-12-05 — tanda diaria
 
 Viterbo y Santa Fe, Nuevo México: dos originales y cuatro versiones completas, con 17 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 273 originales y 546 versiones. Ambos proyectos Cloudflare completaron `3f36be95f325019759151e46ae30d490f214810b`. Sitemap: 1178 URLs. Guías completas en HTML: 546. CI: 1287 pruebas (1152 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-05-publication.json`.
+
+
+## Dos guías nuevas verificadas: 2026-12-07 — tanda diaria
+
+Tlaxcala y Hagi: dos originales y cuatro versiones completas, con 21 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 275 originales y 550 versiones. Ambos proyectos Cloudflare completaron `fc7d52e3a51eeba8d44eaaf7386f9973856d0959`. Sitemap: 1186 URLs. Guías completas en HTML: 550. CI: 1295 pruebas (1160 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-07-publication.json`.

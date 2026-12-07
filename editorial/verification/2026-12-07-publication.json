@@ -1,0 +1,1390 @@
+{
+  "sourceEvidenceMetadataCorrections": [
+    {
+      "file": "content/research/d07-tl-network.json",
+      "beforeSha256": "cb109b7ebd1ed9b85b7473c3917c055bb978e594ecf0a2b990b83bca77a3d3c6",
+      "reason": "The official Spanish source says Librería, meaning bookshop. Neither published article claims a library; this corrects an unused facilities detail in research metadata only.",
+      "publicHtmlUnchanged": true
+    }
+  ],
+  "schemaVersion": 1,
+  "status": "publicly-verified",
+  "verifiedAt": "2026-12-07T17:56:20.375Z",
+  "commit": "fc7d52e3a51eeba8d44eaaf7386f9973856d0959",
+  "sourceCommit": "fc7d52e3a51eeba8d44eaaf7386f9973856d0959",
+  "batch": "2026-12-07",
+  "publicationDay": "2026-12-07",
+  "reservationDay": "2026-12-07",
+  "firstPublicationNewYorkDate": "2026-12-07",
+  "timeZone": "America/New_York",
+  "executionId": "5a020d66-d419-410c-8bf9-5af1c0ad051b",
+  "originals": 2,
+  "newOriginals": 2,
+  "localizations": 4,
+  "publishedTopicIds": [
+    "tlaxcala",
+    "hagi"
+  ],
+  "priorSameDayUniqueVerifiedOriginals": 0,
+  "sameDayUniqueVerifiedOriginalsAfter": 2,
+  "sameDayUniqueVerifiedTopicIds": [
+    "tlaxcala",
+    "hagi"
+  ],
+  "urls": {
+    "es": [
+      "https://maletafeliz.com/es/guias/que-ver-en-tlaxcala-5-lugares/",
+      "https://maletafeliz.com/es/guias/que-ver-en-hagi-5-lugares/"
+    ],
+    "en": [
+      "https://maletafeliz.com/en/guides/things-to-do-tlaxcala-5-places/",
+      "https://maletafeliz.com/en/guides/things-to-do-hagi-5-places/"
+    ]
+  },
+  "globalOriginals": 275,
+  "globalLocalizations": 550,
+  "globalPhotos": 1192,
+  "globalCitedSourceRecords": 1544,
+  "photos": 10,
+  "optimizedPhotoFiles": 50,
+  "citedSourceDocuments": 21,
+  "coverage": {
+    "countries": [
+      {
+        "countryId": "it",
+        "publishedOriginals": 38,
+        "localizedVersions": 76,
+        "targetOriginals": 30,
+        "missingOriginals": 0,
+        "excessOriginals": 8,
+        "articleIds": [
+          "amalfi-coast",
+          "arezzo",
+          "assisi",
+          "bergamo",
+          "bologna",
+          "brescia",
+          "christmas-florence",
+          "christmas-milan",
+          "christmas-naples",
+          "christmas-rome",
+          "christmas-turin",
+          "christmas-venice",
+          "christmas-verona",
+          "ferrara",
+          "florence",
+          "florence-uffizi",
+          "lecce",
+          "lucca",
+          "mantua",
+          "milan",
+          "orvieto",
+          "padua",
+          "palermo",
+          "parma",
+          "perugia",
+          "pisa",
+          "ravenna",
+          "rome",
+          "rome-colosseum-visit",
+          "salerno",
+          "siena",
+          "trento",
+          "trieste",
+          "venice",
+          "venice-vaporetto",
+          "verona",
+          "vicenza",
+          "viterbo"
+        ]
+      },
+      {
+        "countryId": "jp",
+        "publishedOriginals": 34,
+        "localizedVersions": 68,
+        "targetOriginals": 25,
+        "missingOriginals": 0,
+        "excessOriginals": 9,
+        "articleIds": [
+          "christmas-fukuoka",
+          "christmas-osaka",
+          "christmas-sapporo",
+          "christmas-tokyo",
+          "christmas-yokohama",
+          "hagi",
+          "halloween-japan",
+          "himeji",
+          "hiroshima",
+          "kamakura",
+          "kanazawa",
+          "kobe",
+          "kumamoto",
+          "kurashiki",
+          "kyoto",
+          "kyoto-higashiyama-walk",
+          "matsue",
+          "matsumoto",
+          "matsuyama",
+          "mount-fuji",
+          "nagasaki",
+          "nagoya",
+          "nara",
+          "nara-day-trip-transport",
+          "nikko",
+          "okayama",
+          "osaka",
+          "sapporo",
+          "sendai",
+          "takamatsu",
+          "takayama",
+          "tokyo",
+          "tokyo-new-year-2027",
+          "uji"
+        ]
+      },
+      {
+        "countryId": "mx",
+        "publishedOriginals": 32,
+        "localizedVersions": 64,
+        "targetOriginals": 25,
+        "missingOriginals": 0,
+        "excessOriginals": 7,
+        "articleIds": [
+          "aguascalientes",
+          "campeche",
+          "cancun",
+          "chapultepec-museums-day",
+          "cholula",
+          "cuernavaca",
+          "durango",
+          "guadalajara",
+          "guanajuato",
+          "izamal",
+          "leon-guanajuato",
+          "los-cabos",
+          "mexico-city",
+          "morelia",
+          "muertos-merida",
+          "muertos-mexico-city",
+          "muertos-mixquic",
+          "muertos-oaxaca",
+          "muertos-puebla",
+          "oaxaca",
+          "patzcuaro",
+          "puebla",
+          "queretaro",
+          "riviera-maya",
+          "san-cristobal-de-las-casas",
+          "san-luis-potosi",
+          "san-miguel-de-allende",
+          "taxco",
+          "tlaxcala",
+          "valladolid-yucatan",
+          "veracruz",
+          "zacatecas"
+        ]
+      },
+      {
+        "countryId": "us",
+        "publishedOriginals": 30,
+        "localizedVersions": 60,
+        "targetOriginals": 20,
+        "missingOriginals": 0,
+        "excessOriginals": 10,
+        "articleIds": [
+          "buffalo",
+          "charleston",
+          "christmas-boston",
+          "christmas-chicago",
+          "christmas-los-angeles",
+          "christmas-miami",
+          "christmas-new-york",
+          "christmas-philadelphia",
+          "christmas-san-francisco",
+          "columbus",
+          "greenville-sc",
+          "halloween-usa",
+          "hawaii",
+          "hilo",
+          "las-vegas",
+          "las-vegas-new-year-2027",
+          "los-angeles",
+          "miami",
+          "new-orleans",
+          "new-york",
+          "new-york-new-year-2027",
+          "orlando",
+          "pittsburgh",
+          "providence",
+          "san-antonio",
+          "san-diego",
+          "santa-fe-new-mexico",
+          "savannah",
+          "st-augustine",
+          "washington-dc"
+        ]
+      }
+    ],
+    "priorityOriginals": 134,
+    "targetCappedOriginals": 100,
+    "missingToInitial100": 0,
+    "excessOriginals": 34
+  },
+  "authorization": {
+    "kind": "daily-two",
+    "priorVerifiedOriginalsToday": 0,
+    "authorizedTotalUniqueOriginalsToday": 2,
+    "dailyScheduleTargetUnchanged": 2,
+    "scheduleChanged": false
+  },
+  "tests": {
+    "local": [
+      {
+        "command": [
+          "npm",
+          "run",
+          "check"
+        ],
+        "startedAt": "2026-12-07T17:24:16.110Z",
+        "finishedAt": "2026-12-07T17:24:28.074Z",
+        "exitCode": 0,
+        "logFile": "local-check.log",
+        "logSha256": "9a1f8ddca8cb41c76807818f05d8402db776bd1dff6d30b48e4bf903e77fbf33"
+      },
+      {
+        "command": [
+          "npm",
+          "test"
+        ],
+        "startedAt": "2026-12-07T17:24:28.080Z",
+        "finishedAt": "2026-12-07T17:24:41.870Z",
+        "exitCode": 0,
+        "logFile": "local-unit.log",
+        "logSha256": "e0b2500ceb667103da48ee55daa64816afa5e5a2c1742e4134fd8265c22ce63e"
+      }
+    ],
+    "github": {
+      "runId": 47878536553,
+      "runUrl": "https://github.com/luiscazorla97-creator/maletafeliz-/actions/runs/47878536553",
+      "counts": {
+        "unit": 107,
+        "navigation": 28,
+        "production": 1160,
+        "total": 1295
+      },
+      "decodedLogSha256": "df095e88f4ef7df4c3eb5552902ac3e2733a3801230b3e6d4eb4ac026baacac2"
+    }
+  },
+  "cloudflare": {
+    "checkedAt": "2026-12-07T17:38:29.001Z",
+    "sourceCommit": "fc7d52e3a51eeba8d44eaaf7386f9973856d0959",
+    "success": true,
+    "projects": [
+      {
+        "name": "maletafeliz-web",
+        "deploymentId": "617560c0-6f3a-4b1d-9681-94b352167260",
+        "sourceCommit": "fc7d52e3a51eeba8d44eaaf7386f9973856d0959",
+        "canonicalCommit": "fc7d52e3a51eeba8d44eaaf7386f9973856d0959",
+        "latestStage": {
+          "name": "deploy",
+          "started_on": "2026-12-07T17:37:43.994344Z",
+          "ended_on": "2026-12-07T17:37:57.020961Z",
+          "status": "success"
+        },
+        "stages": [
+          {
+            "name": "queued",
+            "started_on": "2026-12-07T17:25:20.551279Z",
+            "ended_on": "2026-12-07T17:25:20.552865Z",
+            "status": "success"
+          },
+          {
+            "name": "initialize",
+            "started_on": "2026-12-07T17:25:20.552865Z",
+            "ended_on": "2026-12-07T17:25:24.096481Z",
+            "status": "success"
+          },
+          {
+            "name": "clone_repo",
+            "started_on": "2026-12-07T17:25:24.096481Z",
+            "ended_on": "2026-12-07T17:26:00.301773Z",
+            "status": "success"
+          },
+          {
+            "name": "build",
+            "started_on": "2026-12-07T17:26:00.301773Z",
+            "ended_on": "2026-12-07T17:37:43.994344Z",
+            "status": "success"
+          },
+          {
+            "name": "deploy",
+            "started_on": "2026-12-07T17:37:43.994344Z",
+            "ended_on": "2026-12-07T17:37:57.020961Z",
+            "status": "success"
+          }
+        ],
+        "projectResponseSha256": "ffb04e6de3aab5e48dcd2f53e6c7342d34684a6f99a482c9a0f314716ce9c12f"
+      },
+      {
+        "name": "maletafeliz-www",
+        "deploymentId": "c1a6a005-f4bb-4441-a3bd-db35e74563ca",
+        "sourceCommit": "fc7d52e3a51eeba8d44eaaf7386f9973856d0959",
+        "canonicalCommit": "fc7d52e3a51eeba8d44eaaf7386f9973856d0959",
+        "latestStage": {
+          "name": "deploy",
+          "started_on": "2026-12-07T17:26:04.85016Z",
+          "ended_on": "2026-12-07T17:26:12.237659Z",
+          "status": "success"
+        },
+        "stages": [
+          {
+            "name": "queued",
+            "started_on": "2026-12-07T17:25:22.704683Z",
+            "ended_on": "2026-12-07T17:25:22.708292Z",
+            "status": "success"
+          },
+          {
+            "name": "initialize",
+            "started_on": "2026-12-07T17:25:22.708292Z",
+            "ended_on": "2026-12-07T17:25:25.057609Z",
+            "status": "success"
+          },
+          {
+            "name": "clone_repo",
+            "started_on": "2026-12-07T17:25:25.057609Z",
+            "ended_on": "2026-12-07T17:26:02.83847Z",
+            "status": "success"
+          },
+          {
+            "name": "build",
+            "started_on": "2026-12-07T17:26:02.83847Z",
+            "ended_on": "2026-12-07T17:26:04.85016Z",
+            "status": "success"
+          },
+          {
+            "name": "deploy",
+            "started_on": "2026-12-07T17:26:04.85016Z",
+            "ended_on": "2026-12-07T17:26:12.237659Z",
+            "status": "success"
+          }
+        ],
+        "projectResponseSha256": "5ec94401195442907d4638ab4e54aba00b95b4edf5b5ecdc09084b91d6102e5f"
+      }
+    ],
+    "logs": [
+      {
+        "project": "maletafeliz-web",
+        "sourceCommit": "fc7d52e3a51eeba8d44eaaf7386f9973856d0959",
+        "checkoutMarkerPresent": true,
+        "builtPages": 1192,
+        "logFile": "cloudflare-maletafeliz-web.full.log",
+        "logSha256": "590673a3d336da2bac36a007f45188ce946f5d62c518fd148d5fdfaa64fab3db",
+        "providerResponseSha256": "8fd38151145da14548071f5373ce28069895a5fe253c6540908d5af710db4ef8"
+      },
+      {
+        "project": "maletafeliz-www",
+        "sourceCommit": "fc7d52e3a51eeba8d44eaaf7386f9973856d0959",
+        "checkoutMarkerPresent": true,
+        "builtPages": null,
+        "logFile": "cloudflare-maletafeliz-www.full.log",
+        "logSha256": "fb96459377740a472eb8d45fcf295917e37f7295c3fdc59d89c2088d4adcf5b8",
+        "providerResponseSha256": "8132a614df6f8511b7d776656786d9d97f73917bd6ed28392835c82b172373f3"
+      }
+    ]
+  },
+  "https": {
+    "proofSha256": "24d0828e12263bf44f31f50e3b1c8ff39ddef765d901843b1d6573f575fd688c",
+    "localizedVersions": 4,
+    "photoFiles": 50
+  },
+  "wholeSiteVerification": {
+    "sitemapUrls": 1186,
+    "guideVersions": 550,
+    "errors": 0,
+    "sha256": "78b6d6b836186d11a55f65b9df1600a128ea8a39fba38b5d5186992937acd5cc"
+  },
+  "browser": {
+    "flows": 8,
+    "screenshots": 14,
+    "visualReview": {
+      "reviewedAt": "2026-12-07T17:40:27.333Z",
+      "reviewer": "Codex /root — all five contact sheets actually viewed after production browser navigation",
+      "success": true,
+      "sourceCommit": "fc7d52e3a51eeba8d44eaaf7386f9973856d0959",
+      "contacts": [
+        {
+          "file": "public-contact-guides-es-390.jpg",
+          "sha256": "a736ce718fdc9e51b434e7787efdd2847110b5784c9ff78aca88b88613ada328",
+          "screenshots": [
+            "public-guide-tlaxcala-es-390.png",
+            "public-guide-hagi-es-390.png"
+          ],
+          "actuallyViewed": true
+        },
+        {
+          "file": "public-contact-guides-es-1440.jpg",
+          "sha256": "9e42adc5ea93eca5dbeed0508f311721eae65010ab6f9e55ceb7b8c15c1302dc",
+          "screenshots": [
+            "public-guide-tlaxcala-es-1440.png",
+            "public-guide-hagi-es-1440.png"
+          ],
+          "actuallyViewed": true
+        },
+        {
+          "file": "public-contact-guides-en-390.jpg",
+          "sha256": "937cb8b9138ede8c3ee41adc27a94e89ea561ff2e1fd243945b94b4c8c5eda02",
+          "screenshots": [
+            "public-guide-tlaxcala-en-390.png",
+            "public-guide-hagi-en-390.png"
+          ],
+          "actuallyViewed": true
+        },
+        {
+          "file": "public-contact-guides-en-1440.jpg",
+          "sha256": "a9f7ad716caad7c001bee6f125419e8a90912a4f0b2e08ca66b0c4d81d604961",
+          "screenshots": [
+            "public-guide-tlaxcala-en-1440.png",
+            "public-guide-hagi-en-1440.png"
+          ],
+          "actuallyViewed": true
+        },
+        {
+          "file": "public-contact-navigation.jpg",
+          "sha256": "ea993691ac355d7b79d7e293197ed7c98eccc67b23722fef2bcc4a07813b3503",
+          "screenshots": [
+            "public-search-es-390.png",
+            "public-menu-es.png",
+            "public-search-es-1440.png",
+            "public-search-en-390.png",
+            "public-menu-en.png",
+            "public-search-en-1440.png"
+          ],
+          "actuallyViewed": true
+        }
+      ],
+      "screenshots": [
+        {
+          "file": "public-search-es-390.png",
+          "sha256": "8385d8440c03b660643c5733ce60682fb057631c00cbd2ab166ba733cf612c11",
+          "reviewedViaContactSheet": true
+        },
+        {
+          "file": "public-guide-tlaxcala-es-390.png",
+          "sha256": "e3a78c5e4c02ea3eb040e31e317b5ae52d6f67d8a60d0cb57525905b3b1d6533",
+          "reviewedViaContactSheet": true
+        },
+        {
+          "file": "public-guide-hagi-es-390.png",
+          "sha256": "c7ec58706c26bd21c6bff8132d63b9c5e0eb5ed900398ce9c5c03d113e0260ac",
+          "reviewedViaContactSheet": true
+        },
+        {
+          "file": "public-menu-es.png",
+          "sha256": "70d40323e6a9065af817ba3b98993f81db8841bfcc1c92b3cf33390cd14ea39b",
+          "reviewedViaContactSheet": true
+        },
+        {
+          "file": "public-search-es-1440.png",
+          "sha256": "7eba5f1d6bfd432ffa8cd63dfd9ae887f33120a14056c15ace01703c09af45a1",
+          "reviewedViaContactSheet": true
+        },
+        {
+          "file": "public-guide-tlaxcala-es-1440.png",
+          "sha256": "dd3fa9617a07a9ad5e27295fe83e080c70f0ee9341b1d000bdef88e3fc6effde",
+          "reviewedViaContactSheet": true
+        },
+        {
+          "file": "public-guide-hagi-es-1440.png",
+          "sha256": "f1bf041a5641f3254b9f6ae5f13596128820c264e2905f055745d9401b564cbd",
+          "reviewedViaContactSheet": true
+        },
+        {
+          "file": "public-search-en-390.png",
+          "sha256": "48293080473511c248abed774cb1650c64a9eb2fbbfc3a839018f5106bf980a2",
+          "reviewedViaContactSheet": true
+        },
+        {
+          "file": "public-guide-tlaxcala-en-390.png",
+          "sha256": "ac8aa769bab8cb5c4577298aa40195263099b04aee1620df51f7727f8eb959f5",
+          "reviewedViaContactSheet": true
+        },
+        {
+          "file": "public-guide-hagi-en-390.png",
+          "sha256": "01c5f7c7d49ffdab987d8e48837300ab5d262c9ddf37b3d1268b23abdb4242c0",
+          "reviewedViaContactSheet": true
+        },
+        {
+          "file": "public-menu-en.png",
+          "sha256": "209a229bc56b56b3e677d2c30d6fdca36f73f9d90584d3a80843ae8e6ce20e74",
+          "reviewedViaContactSheet": true
+        },
+        {
+          "file": "public-search-en-1440.png",
+          "sha256": "2517b4f1b097753f36ffacf086e5ab66bd67609925b6aa2813c491bf1353c53c",
+          "reviewedViaContactSheet": true
+        },
+        {
+          "file": "public-guide-tlaxcala-en-1440.png",
+          "sha256": "7b6e34c43eb05f8faec926bf780489c8860c067d87e1dbcf9816f5465d79f512",
+          "reviewedViaContactSheet": true
+        },
+        {
+          "file": "public-guide-hagi-en-1440.png",
+          "sha256": "c089f8e56720b16dad5bd86845e1996dd7d0e856ff75700ddb2f69c1d997f2f9",
+          "reviewedViaContactSheet": true
+        }
+      ],
+      "observations": [
+        "Spanish and English Tlaxcala and Hagi guide headings, cover photographs, navy 3D header and logo inspected at mobile390 and desktop1440 widths.",
+        "Search result contacts show the new destinations and guides; mobile-menu contacts show both locales with usable navigation.",
+        "Public browser flows independently loaded each cover and all five body photographs per version, checked natural dimensions, ALT, reciprocal language navigation and no horizontal overflow.",
+        "Advertising code and slots, Analytics and consent, old content and application design preserved by source hashes; third-party providers isolated during QA. No ad-fill, PageSpeed, search-demand, Google-indexation or unsupervised scheduler result claimed."
+      ],
+      "limits": "Visual review uses all14 production screenshots through five contact sheets; body image byte integrity and loading verified separately. Not an independent peer review."
+    }
+  },
+  "preservation": {
+    "checkedAt": "2026-12-07T17:56:17.382Z",
+    "success": true,
+    "sourceCommit": "fc7d52e3a51eeba8d44eaaf7386f9973856d0959",
+    "validationLocation": "Exact-source unmodified GitHub and Cloudflare builds plus entire public HTTPS sitemap and browser verification. No local dist comparison or local build execution claimed.",
+    "historicalSourceVersionsUnchanged": 546,
+    "historicalAssetsAndProtectedFilesUnchanged": true,
+    "oldManifestRecordsUnchanged": 1182,
+    "priorSitemapUrlsRetained": 1178,
+    "publicSitemapUrls": 1186,
+    "publicFullHtmlGuides": 550,
+    "newPhotoHashesVerified": 50,
+    "sourceInventorySha256": "8f01be959a3a2bf236fe256605e1abdeb837ee75d85bab67b942f0e39728d320",
+    "ciProofSha256": "e11b7fe8930252e68c3bc9f4fb1a4053329b313a62f9dce2b8fb8f8613b6e752",
+    "cloudflareProofSha256": "f53534d3b21f9c39dd0db622ef7c076d32c255f37166275526e9b1c1989f9fee",
+    "liveProofSha256": "78b6d6b836186d11a55f65b9df1600a128ea8a39fba38b5d5186992937acd5cc",
+    "preserved": [
+      "article texts and publication dates",
+      "URLs and SEO templates",
+      "ads and ad slots",
+      "Analytics and consent",
+      "3D design and logo",
+      "search, menus and languages",
+      "daily publication frequency"
+    ]
+  },
+  "evidence": {
+    "github-success.json": "ebd2988332275a5bfa922f09e76218b3bfd6ef12d0a6933276395ee3fd567f75",
+    "github-ci-log-proof.json": "e11b7fe8930252e68c3bc9f4fb1a4053329b313a62f9dce2b8fb8f8613b6e752",
+    "cloudflare-success.json": "f53534d3b21f9c39dd0db622ef7c076d32c255f37166275526e9b1c1989f9fee",
+    "public-completed.json": "4c1bf10db16755f33101e4555384cd444f513e3424a0d59255e3252c2b29a7a8",
+    "public-browser.json": "17f54331f9361a8e7d18c3b048c6c63d9508519beace6077fcede388499dcbff",
+    "public-https-audit.json": "24d0828e12263bf44f31f50e3b1c8ff39ddef765d901843b1d6573f575fd688c",
+    "live-verification.json": "78b6d6b836186d11a55f65b9df1600a128ea8a39fba38b5d5186992937acd5cc",
+    "root-public-visual-review.json": "ce3153aad2d577b42699069152268e896df5f8fc47d3a633b6e69750dad644ca",
+    "post-build-preservation.json": "db15b1ec571ebd572a7b7766bc659771f072b70cfb989977990cc45b6144ef9c",
+    "local-completed.json": "193f6a4166d997ded1d5a6678d365a132a56a696ba417f17bbffc454a7a3ce56",
+    "root-final-curation.json": "45fcf6fdfdcb0fd2acbc74a719c76a483468b881dc611a37aa90acff2b8ebe42",
+    "photo-review.json": "a8c3cda0f26d370b2a4d01d2f2cdba8ab419274a1ef7b29e32f53eb678fc34ee",
+    "initial-census.json": "9cc0aae84cd2b6463981bf046e0310500b25867bc33f1c692fcd1f378de7bc71",
+    "native-reservation.json": "d4da88bad7d522ef8350180beb6cfc64107783efddeb4ce7bd0344bb9ac367e4",
+    "source-capture-audit.json": "0c4203da600cae102347be6be0abc0ba970d8993b261521b346af7e1be60d3e3",
+    "image-download-completed.json": "a9516bb231d52eefea0e7d99ba7afab38ba6bf1e5f8d0e93be99a85944122d49",
+    "dependency-readiness.json": "fe5fbb50774289b66804d156ace1ce778e57e3e44ebaeac89f84826f2495f87e",
+    "source-preflight.json": "620b97a2b39d6c952ddf1e0e164b8811a8e75c131fd0a7bc97f2e5b0111db312",
+    "remote-baseline-verification-method.json": "bc682985bde36c53ed06566a860b1d1aa436eeb25fb57fdcff7ba49dac14ef7c",
+    "photo-rejections.json": "08c4b6c28b25ff2aec6e52a46d93490d774b0b4a13e9a85c0884a71cf3c56931",
+    "final-cited-source-summary.json": "4560520e2c0a5f6ace68a1aadee9ec3178f730ce8655594fd5bad8bd95ff3852"
+  },
+  "reservation": {
+    "command": [
+      "npm",
+      "run",
+      "editorial:batch",
+      "--",
+      "2"
+    ],
+    "startedAt": "2026-12-07T17:05:58.685802+00:00",
+    "finishedAt": "2026-12-07T17:05:59.538120+00:00",
+    "exitCode": 0,
+    "batch": {
+      "id": "2026-12-07",
+      "timeZone": "America/New_York",
+      "createdAt": "2026-12-07T17:05:59.501Z",
+      "status": "reserved-not-generated",
+      "topicIds": [
+        "tlaxcala",
+        "hagi"
+      ],
+      "requestedCount": 2,
+      "publishedCount": 0,
+      "errors": []
+    },
+    "reused": false
+  },
+  "setupHistory": {
+    "publicVerificationMethod": {
+      "preparedAt": "2026-12-07T17:39:19.962Z",
+      "sourceCommit": "fc7d52e3a51eeba8d44eaaf7386f9973856d0959",
+      "method": "Unmodified exported verifyLive with all1178 independent prior verified sitemap URLs plus four new guides and four destinations. Exact-source production build verified in Cloudflare. All native HTTP/SEO/HTML/robots/hreflang/reachability/404/www checks retained.",
+      "expectedSitemapUrls": 1186,
+      "independentExpectedUrlsSha256": "3232dcb4db241260181997488193e8762b6b47571a4f5e44a90ce8d9ea4ec54b",
+      "noRepositoryValidatorChanged": true,
+      "noLocalProductionBuildClaimed": true
+    },
+    "photoRejections": {
+      "rejected": [
+        {
+          "id": "tl-palace",
+          "reason": "Official factual coverage could not be verified; removed from new-guide recommendations and never integrated into historical content."
+        },
+        {
+          "id": "tl-memory-02",
+          "reason": "Preferred the loom display and gallery architecture in file01 instead of an image dominated by interpretive artwork."
+        }
+      ],
+      "selectedMemory": "File:Museo de la Memoria de Tlaxcala 01.jpg"
+    },
+    "sourcePreflight": {
+      "checkedAt": "2026-12-07T17:24:43.951Z",
+      "success": true,
+      "historicalFilesUnchanged": true,
+      "protectedTrackedFiles": 11015,
+      "oldArticleVersionsUnchanged": 546,
+      "oldPhotosUnchanged": 1182,
+      "approvedNewVersions": 4,
+      "newPhotoFiles": 50,
+      "sourceFiles": 101,
+      "expectedSourceBuilds": {
+        "originals": 275,
+        "versions": 550,
+        "photos": 1192,
+        "plan": 276,
+        "sources": 1544,
+        "sitemap": 1186,
+        "productionHtml": 1192,
+        "unit": 107,
+        "navigation": 28,
+        "publication": 1160,
+        "previewHtml": 1194,
+        "ci": 1295
+      },
+      "validationLocation": "Local schema, type, unit and preservation preflight; mandatory unmodified production gates run remotely on source commit before public verification or publication closure."
+    },
+    "dependencyReadiness": {
+      "checkedAt": "2026-12-07T17:24:14.386Z",
+      "success": true,
+      "method": "Existing installed dependencies checked against unchanged package lock; no local npm ci claimed. Exact-source GitHub workflow performs npm ci.",
+      "packages": 19,
+      "lockSha256": "7c3622a1e328e5655659802b586efb24f4f10ff4884d877ebbd7ca9368330664"
+    },
+    "imageDownloads": {
+      "finishedAt": "2026-12-07T17:17:06.040Z",
+      "success": true,
+      "photos": 10,
+      "noAlternateHostSizeOrQuotaWorkaround": true,
+      "requestsSequential": true,
+      "actualWaitHistory": [],
+      "successfulDownloads": [
+        {
+          "id": "d07-tl-plaza-photo",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Plaza_de_la_Constituci%C3%B3n_de_Tlaxcala_02.jpg/1280px-Plaza_de_la_Constituci%C3%B3n_de_Tlaxcala_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "httpStatus": 200,
+          "fetchedAt": "2026-12-07T17:08:51.542Z",
+          "sha256": "cbf2aab181c6171a8795797794f4b0b5519f4411eafc78ab297bea62b00528fd"
+        },
+        {
+          "id": "d07-tl-convent-photo",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Torre_de_San_Francisco%2C_Tlaxcala.jpg/1280px-Torre_de_San_Francisco%2C_Tlaxcala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "httpStatus": 200,
+          "fetchedAt": "2026-12-07T17:08:53.887Z",
+          "sha256": "61256a6f33ae2fbf07709adc94f71295eabd7467bc0da8f1d6045864e3974711"
+        },
+        {
+          "id": "d07-tl-memory-photo",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Museo_de_la_Memoria_de_Tlaxcala_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "httpStatus": 200,
+          "fetchedAt": "2026-12-07T17:17:49.219Z",
+          "sha256": "de47506caa5b2da75c1edd35945ab2cbc64571f567f50281a5f8850944550526"
+        },
+        {
+          "id": "d07-tl-ocotlan-photo",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Panoramica_de_la_Bas%C3%ADlica_de_Ocotl%C3%A1n.jpg/1280px-Panoramica_de_la_Bas%C3%ADlica_de_Ocotl%C3%A1n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "httpStatus": 200,
+          "fetchedAt": "2026-12-07T17:08:57.467Z",
+          "sha256": "68ba00ca69c61b7c1312faa45c2fb41afa69d18a64ead2e8ec3f0b8ba43893c5"
+        },
+        {
+          "id": "d07-tl-art-photo",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Museo_de_Arte_de_Tlaxcala_%28Tlaxcala_de_Xicoht%C3%A9ncatl%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "httpStatus": 200,
+          "fetchedAt": "2026-12-07T17:08:59.112Z",
+          "sha256": "a91493e34ef663fd1517e3ed099ba268f550c7e5531d8b823bc243cd9006d4bc"
+        },
+        {
+          "id": "d07-ha-castle-photo",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Hagi_Castle_Walls.jpg/1280px-Hagi_Castle_Walls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "httpStatus": 200,
+          "fetchedAt": "2026-12-07T17:09:00.738Z",
+          "sha256": "7237fbde935899ef5c83995506feb4b5d07349242576815ba62678ea36b39f5e"
+        },
+        {
+          "id": "d07-ha-town-photo",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Kikuya_Lane_in_Hagi_Castle_Town_2.jpg/1280px-Kikuya_Lane_in_Hagi_Castle_Town_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "httpStatus": 200,
+          "fetchedAt": "2026-12-07T17:09:02.359Z",
+          "sha256": "6eed457ffb2d597fd694594412de3ed681ab08a1237b0137dbb2864d4774aacc"
+        },
+        {
+          "id": "d07-ha-museum-photo",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Hagi_Museum_20170504.jpg/1280px-Hagi_Museum_20170504.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "httpStatus": 200,
+          "fetchedAt": "2026-12-07T17:09:03.991Z",
+          "sha256": "78bc8823f183f4f6de5fa2048d7474c6b82babfc18acc58a0f2f8be9fa3ae924"
+        },
+        {
+          "id": "d07-ha-meirin-photo",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/View_in_front_of_Former_Meirinkan_School.jpg/1280px-View_in_front_of_Former_Meirinkan_School.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "httpStatus": 200,
+          "fetchedAt": "2026-12-07T17:09:05.617Z",
+          "sha256": "526b179e7c088324c0a96a8f157a45faf2f885a30137afe60a005a0c5b3f06ca"
+        },
+        {
+          "id": "d07-ha-shoin-photo",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Shoin_Shrine_in_Hagi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "httpStatus": 200,
+          "fetchedAt": "2026-12-07T17:09:07.378Z",
+          "sha256": "2015a3886402bcda6c0ebd66ac836760d4311d3d6700299d0dbbcc270d1a28bc"
+        }
+      ],
+      "rejectedInitialPhoto": "tl-palace: no sufficient accessible official factual source for recommendation"
+    },
+    "sourceAccessAudit": {
+      "checkedAt": "2026-12-07T17:19:29.570299+00:00",
+      "captures": [
+        {
+          "id": "d07-ha-castle",
+          "url": "https://www.hagishi.com/search/detail.php?d=100001",
+          "finalUrl": "https://www.hagishi.com/search/detail.php?d=100001",
+          "fetchedAt": "2026-12-07T17:07:12.513Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "9b50d820e21a20f5ff0edd55f9bcfa41e40774ee76a01ed2c4f20b6488d8c249",
+          "textSha256": "f5f65f79f9965a0036dd7b3f1d5596808da07b216f5760712396c453f9be58e6"
+        },
+        {
+          "id": "d07-ha-heritage",
+          "url": "https://www.hagishi.com/en/world-heritage/",
+          "finalUrl": "https://www.hagishi.com/en/world-heritage/",
+          "fetchedAt": "2026-12-07T17:07:11.626Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "b20c9c3798b7005e93001d06da4836a65dfdf6706165926096216e01fdc800eb",
+          "textSha256": "50cb643d665ead9599d736ba4751f9eb07c4734d135f1bddaaf437589a747a1e"
+        },
+        {
+          "id": "d07-ha-meirin-holiday",
+          "url": "https://hagimeirin.jp/%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e9%96%8b%e9%a4%a8%e3%83%bb%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93/",
+          "finalUrl": "https://hagimeirin.jp/%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e9%96%8b%e9%a4%a8%e3%83%bb%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93/",
+          "fetchedAt": "2026-12-07T17:07:19.869Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "384c444ee7e394716afca0a206e1de5c5b955e967eda12b58fd32f56f4fb1f31",
+          "textSha256": "3079e86bae26a0abb857cf5c9d919c1bc7c6d61ffbbb37bdfe774a43d7db3bdd"
+        },
+        {
+          "id": "d07-ha-meirin-main",
+          "url": "https://hagimeirin.jp/main-building/",
+          "finalUrl": "https://hagimeirin.jp/main-building/",
+          "fetchedAt": "2026-12-07T17:07:18.037Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "1ca6bacc6ed257a6ba13a80e2c5493cf77c694da055640e5b75405650c382413",
+          "textSha256": "cc4e39e2496f6adb542807cacc2117269a612ebeae1a01f7b1430df02db1ccfa"
+        },
+        {
+          "id": "d07-ha-meirin-ticket",
+          "url": "https://hagimeirin.jp/ticket/",
+          "finalUrl": "https://hagimeirin.jp/ticket/",
+          "fetchedAt": "2026-12-07T17:07:15.681Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "7f796cd0bea07d95689ea464a4e3205e78d93dee9822b550f587e3fdc5d2194a",
+          "textSha256": "cd5d707a2a40d9700c42bb0225ce51a483ae5d18240d55bd3f194ba051869b39"
+        },
+        {
+          "id": "d07-ha-meirin",
+          "url": "https://hagimeirin.jp/",
+          "finalUrl": "https://hagimeirin.jp/",
+          "fetchedAt": "2026-12-07T17:04:46.194Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "bfa9d15635c670198eb673dd069da604b6e06016ba88e3f9ad9d0fea769ed9b8",
+          "textSha256": "8b5d374f512d1ccad007dade9d44b9a4d1eee59990bc974935da8a8a2c4761d0"
+        },
+        {
+          "id": "d07-ha-museum-access",
+          "url": "https://hagimuseum.jp/access/",
+          "finalUrl": "https://hagimuseum.jp/access/",
+          "fetchedAt": "2026-12-07T17:05:31.191Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "8945d09a2e2d8d6450bfe1a12f9a8dc2227d3943bd1bbaabfc049f26063310dc",
+          "textSha256": "2d704a5e2ceadf88725264789e3dff663914b2673be3cdf5b0471dab1a9a9912"
+        },
+        {
+          "id": "d07-ha-museum-visit",
+          "url": "https://hagimuseum.jp/guidance/",
+          "finalUrl": "https://hagimuseum.jp/guidance/",
+          "fetchedAt": "2026-12-07T17:05:29.830Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "6a6596fcf4627b4bd685be7e0d8b8227299f95587aa5366bfd6d8a4be0dc0864",
+          "textSha256": "b640f530aa95fd88384490875355d6ec86186abf6576a559c6beed7ca74e7cba"
+        },
+        {
+          "id": "d07-ha-museum",
+          "url": "https://www.city.hagi.lg.jp/hagihaku/",
+          "finalUrl": "https://www.city.hagi.lg.jp/hagihaku/",
+          "fetchedAt": "2026-12-07T17:02:32.701Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "c0c0ca772615ebd8a9ea680df49d7362eb27881da0efe57c61a593368dd1ae62",
+          "textSha256": "376f493864155583199fb6ea5560f8ff14531ca55af6c51d902f82245c50438f"
+        },
+        {
+          "id": "d07-ha-newmuseum",
+          "url": "https://hagimuseum.jp/",
+          "finalUrl": "https://hagimuseum.jp/",
+          "fetchedAt": "2026-12-07T17:03:04.746Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "cf20261ae71e26e4c07ebf340fdefea8ebc81f2d783dedf366fa1295dc8615aa",
+          "textSha256": "64c969173ba59568375efa0f271097f6a090a04efa496419328c4d05cde1e058"
+        },
+        {
+          "id": "d07-ha-shoin-closure",
+          "url": "https://showin-jinja.or.jp/news/archives/78",
+          "finalUrl": "https://showin-jinja.or.jp/news/archives/78",
+          "fetchedAt": "2026-12-07T17:07:21.331Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "f374ce383b35a1ce6ba142cf748acfadb45219bad8ac7d6919ab492edd739bfe",
+          "textSha256": "7004b1405ef4cc4ef3ef0c42c2601b71b9dbbfabcfc1f13238551c5958bc9be7"
+        },
+        {
+          "id": "d07-ha-shoin-school",
+          "url": "https://showin-jinja.or.jp/about/syokasonjuku/",
+          "finalUrl": "https://showin-jinja.or.jp/about/syokasonjuku/",
+          "fetchedAt": "2026-12-07T17:07:20.896Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "5735bc52d1a589afa8d09c03e449af66640ef53fdda3e9ffb2371e219503da60",
+          "textSha256": "7ab0039263910680750641aa58f05ba0f5ab62bd5015a06b8ea4509fd52d9120"
+        },
+        {
+          "id": "d07-ha-shoin",
+          "url": "https://showin-jinja.or.jp/",
+          "finalUrl": "https://showin-jinja.or.jp/",
+          "fetchedAt": "2026-12-07T17:04:48.120Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "907e5fc0aa4cbd65e7b64c935c725438032bf67d777a252572a830a33b4ac6dc",
+          "textSha256": "55191ce6c36551709cf5fd23efc303866c7d19366a28b147505cd87d1cda2369"
+        },
+        {
+          "id": "d07-ha-spots",
+          "url": "https://www.hagishi.com/en/spots/",
+          "finalUrl": "https://www.hagishi.com/en/spots/",
+          "fetchedAt": "2026-12-07T17:03:39.625Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "9e294be95f730822d033482b168061265048a647b989d0640b2bde816ec0786c",
+          "textSha256": "0325e2e819e4e6e199bb0076f3cc4f90a6f0a8445de03b88e6ab51af203a31e7"
+        },
+        {
+          "id": "d07-ha-tourism",
+          "url": "https://www.hagishi.com/en/",
+          "finalUrl": "https://www.hagishi.com/en/",
+          "fetchedAt": "2026-12-07T17:02:31.752Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "346e0fa008bfd49cf478032a0040e7abe7438793ad07f76b14c32b56ccfbbb84",
+          "textSha256": "8c0c4e2fa4287320ac756dc723f4fd79aa9692c7612fe4035fe72c8b475be9aa"
+        },
+        {
+          "id": "d07-ha-town",
+          "url": "https://www.hagishi.com/en/locations/castle_town/",
+          "finalUrl": "https://www.hagishi.com/en/locations/castle_town/",
+          "fetchedAt": "2026-12-07T17:03:06.308Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "d28c081bc432518474aab8a926192f68ce7983207d3e35fb4e0d1d01f373a005",
+          "textSha256": "bd87e03a7d4a280f8ef2a10b32562907b4f8a7fbdd6316f47f541709f57d7cf4"
+        },
+        {
+          "id": "d07-ha-transport",
+          "url": "https://www.hagishi.com/en/transportation/",
+          "finalUrl": "https://www.hagishi.com/en/transportation/",
+          "fetchedAt": "2026-12-07T17:03:41.160Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "36e6b59e3f7f73f01cc0dd11a0a560adde8a3b081df615658e3998286e2e8242",
+          "textSha256": "fd0a8b05539136ade0d8675c7a1863a25be7d4a0cf5f767d286e62ff27e3f90e"
+        },
+        {
+          "id": "d07-tl-art-about",
+          "url": "https://www.culturatlaxcala.com.mx/mat/Acerca%20de.html",
+          "finalUrl": "https://www.culturatlaxcala.com.mx/mat/Acerca%20de.html",
+          "fetchedAt": "2026-12-07T17:12:36.440Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "e29822eaf431e7d3d6c063f05010a48ede4e501e3af1b47019d2a5110f500b7b",
+          "textSha256": "0f9d5a33e0aeabdebd1baffc91fca67c3b5849614d7b687c7b30bd9f2045d328"
+        },
+        {
+          "id": "d07-tl-art-collection",
+          "url": "https://www.culturatlaxcala.com.mx/mat/Coleccion.html",
+          "finalUrl": "https://www.culturatlaxcala.com.mx/mat/Coleccion.html",
+          "fetchedAt": "2026-12-07T17:12:36.672Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "74591b55ad3cccf323b785712dd0505b8ab5ca569bb944416e09ee53867c4b37",
+          "textSha256": "f61d00ceb23cdb9b73c2e993d7f9ae2b2580c9aa6a0ba828895ed66a96b1b912"
+        },
+        {
+          "id": "d07-tl-art-contact",
+          "url": "https://www.culturatlaxcala.com.mx/mat/Contacto.html",
+          "finalUrl": "https://www.culturatlaxcala.com.mx/mat/Contacto.html",
+          "fetchedAt": "2026-12-07T17:12:36.880Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "83d36021395355b55e9e7bf2c3a36cbdeeffa92d07767d0d247db84cb57654e1",
+          "textSha256": "970e93c577a55604acceacb58795aee4893ab2d79104713bfb7ff38b24a5c097"
+        },
+        {
+          "id": "d07-tl-art-data",
+          "url": "https://sic.cultura.gob.mx/datos.php?table=museo&estado_id=29&municipio_id=33&table_id=574",
+          "finalUrl": "https://sic.cultura.gob.mx/datos.php?table=museo&estado_id=29&municipio_id=33&table_id=574",
+          "fetchedAt": "2026-12-07T17:08:51.180Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "f50325d28158c98399e0f16edba228436ab099014465b4d98c6c43c0260a6772",
+          "textSha256": "ca65314191d0faa6bc5b3ea111fd15e4c285767a5a896cb277900f022d286584"
+        },
+        {
+          "id": "d07-tl-art-operator",
+          "url": "https://www.culturatlaxcala.com.mx/mat/",
+          "finalUrl": "https://www.culturatlaxcala.com.mx/mat/",
+          "fetchedAt": "2026-12-07T17:11:41.087Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "18f33ddc67ff7fa6fe2d24bf31a44e702b93f930c742dfc79c48c71845746646",
+          "textSha256": "73d6a40d23d10b32b90e116902c884725dbb1f1ac3a5971c0e7c1b60f4122673"
+        },
+        {
+          "id": "d07-tl-art-retry",
+          "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=574",
+          "finalUrl": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=574",
+          "fetchedAt": "2026-12-07T17:08:00.914Z",
+          "httpStatus": 503,
+          "success": false,
+          "error": null,
+          "contentSha256": "9deff96f9b5925fa5081257849ace321304b382d64cfb67d90a21a3c7cbf2925",
+          "textSha256": "690e6a1968c66d824b0ea8e6d1f93c3bbffc678228d8dae8654231dc69539601"
+        },
+        {
+          "id": "d07-tl-art",
+          "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=574",
+          "finalUrl": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=574",
+          "fetchedAt": "2026-12-07T17:05:27.702Z",
+          "httpStatus": 503,
+          "success": false,
+          "error": null,
+          "contentSha256": "9deff96f9b5925fa5081257849ace321304b382d64cfb67d90a21a3c7cbf2925",
+          "textSha256": "690e6a1968c66d824b0ea8e6d1f93c3bbffc678228d8dae8654231dc69539601"
+        },
+        {
+          "id": "d07-tl-cathedral",
+          "url": "https://sic.cultura.gob.mx/ficha.php?table=monumento_historico_pf&table_id=2262",
+          "finalUrl": "https://sic.cultura.gob.mx/ficha.php?table=monumento_historico_pf&table_id=2262",
+          "fetchedAt": "2026-12-07T17:08:47.900Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "816d37976546e2946b221bf0e339e8dc5618afacfd6efa4642167719d6f46242",
+          "textSha256": "0ef9167435101c75b0c05ebf607181c7b2fdbb337839666104984a5d20ce5aed"
+        },
+        {
+          "id": "d07-tl-city",
+          "url": "https://capital.tlaxcala.gob.mx/",
+          "finalUrl": null,
+          "fetchedAt": "2026-12-07T17:04:50.671Z",
+          "httpStatus": null,
+          "success": false,
+          "error": "fetch failed",
+          "contentSha256": null,
+          "textSha256": null
+        },
+        {
+          "id": "d07-tl-cultural-guide",
+          "url": "https://www.cultura.gob.mx/turismocultural/destino_mes/tlaxcala/",
+          "finalUrl": null,
+          "fetchedAt": "2026-12-07T17:08:04.080Z",
+          "httpStatus": null,
+          "success": false,
+          "error": "fetch failed",
+          "contentSha256": null,
+          "textSha256": null
+        },
+        {
+          "id": "d07-tl-culture-operator",
+          "url": "https://www.culturatlaxcala.com.mx/",
+          "finalUrl": "https://www.culturatlaxcala.com.mx/",
+          "fetchedAt": "2026-12-07T17:11:41.451Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "9f08b94c8ceffe07d146f092b5d7ea0f11ffd440e15e798693ca0a44b5f670fe",
+          "textSha256": "8984c24aeaef7678507972322b02f599c522e6675a234249712ab5c7ea41690e"
+        },
+        {
+          "id": "d07-tl-culture-state",
+          "url": "https://cultura.tlaxcala.gob.mx/",
+          "finalUrl": "https://cultura.tlaxcala.gob.mx/",
+          "fetchedAt": "2026-12-07T17:11:00.143Z",
+          "httpStatus": 503,
+          "success": false,
+          "error": null,
+          "contentSha256": "2f85832e31ca57711e6107af6b142363351ae516adb71c69afc643fac26be7f6",
+          "textSha256": "a88ce9eb604d1ad848886870ffa021bbcfbba1a5cfa1d7e56058099a765611bd"
+        },
+        {
+          "id": "d07-tl-discovery",
+          "url": "https://www.google.com/search?q=%22Tlaxcala%22+%22Palacio+de+Gobierno%22+sitio+oficial",
+          "finalUrl": "https://www.google.com/search?q=%22Tlaxcala%22+%22Palacio+de+Gobierno%22+sitio+oficial",
+          "fetchedAt": "2026-12-07T17:04:50.943Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "70766d0ca3cd66446bbd0215181157e544be69b07e9396268c92dc14e35799dd",
+          "textSha256": "291bf6168c5c026b282abaf164660692965614cea32e03d1263cf4f1aa670b0c"
+        },
+        {
+          "id": "d07-tl-federal-travel",
+          "url": "https://patrimonioculturalyturismo.cultura.gob.mx/destinos/tlaxcala/",
+          "finalUrl": null,
+          "fetchedAt": "2026-12-07T17:10:01.912Z",
+          "httpStatus": null,
+          "success": false,
+          "error": "fetch failed",
+          "contentSha256": null,
+          "textSha256": null
+        },
+        {
+          "id": "d07-tl-historic-list",
+          "url": "https://sic.cultura.gob.mx/lista.php?table=monumento_historico_pf&estado_id=29",
+          "finalUrl": "https://sic.cultura.gob.mx/lista.php?table=monumento_historico_pf&estado_id=29",
+          "fetchedAt": "2026-12-07T17:08:01.814Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "7f74318efebc5601400b93e949e7e3070fd4dd2321bc4d33e9d54a33c1a7258e",
+          "textSha256": "ce6e4e8038e68d6062a7062ee70edd716b68311766d8f8dce0721a07a8c22956"
+        },
+        {
+          "id": "d07-tl-inafed",
+          "url": "https://www.inafed.gob.mx/work/enciclopedia/EMM29tlaxcala/municipios/29033a.html",
+          "finalUrl": null,
+          "fetchedAt": "2026-12-07T17:10:01.715Z",
+          "httpStatus": null,
+          "success": false,
+          "error": "fetch failed",
+          "contentSha256": null,
+          "textSha256": null
+        },
+        {
+          "id": "d07-tl-inah-current",
+          "url": "https://www.inah.gob.mx/museos/227-museo-regional-de-tlaxcala",
+          "finalUrl": "https://www.inah.gob.mx/museos/227-museo-regional-de-tlaxcala",
+          "fetchedAt": "2026-12-07T17:08:49.452Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "ed740f2c6c915a5e40cc7b4857e530d4b165773190dffcb88f4063c3be485611",
+          "textSha256": "e88c092cdcc1b511bad59852eaf4351fb495e345008f0d00563dec30738ee4b1"
+        },
+        {
+          "id": "d07-tl-inah-search",
+          "url": "https://inah.gob.mx/component/finder/search?q=Ocotl%C3%A1n",
+          "finalUrl": "https://inah.gob.mx/component/finder/search?q=Ocotl%C3%A1n",
+          "fetchedAt": "2026-12-07T17:06:30.716Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "009a52e06c9f3d073fc352f7cfa0e163ecfb2663dce750663b02401e3e3f879c",
+          "textSha256": "389b4ca309f2262897be7bd7c0743e5cb82b7d339089ba05dec424f3bf53e7e2"
+        },
+        {
+          "id": "d07-tl-inah",
+          "url": "https://inah.gob.mx/museos/museo-regional-de-tlaxcala",
+          "finalUrl": "https://inah.gob.mx/museos/museo-regional-de-tlaxcala",
+          "fetchedAt": "2026-12-07T17:03:42.582Z",
+          "httpStatus": 404,
+          "success": false,
+          "error": null,
+          "contentSha256": "a0fedc15b36463181da1523f4285eca3a45d6dcf7576abc4f2002d56e9891e9e",
+          "textSha256": "9f4f5e38035863ca2e404a7b422ccc39d79b17213047ec6cf39101d7bb11d330"
+        },
+        {
+          "id": "d07-tl-monuments",
+          "url": "https://sic.cultura.gob.mx/lista.php?table=monumento_icahe&estado_id=29",
+          "finalUrl": "https://sic.cultura.gob.mx/lista.php?table=monumento_icahe&estado_id=29",
+          "fetchedAt": "2026-12-07T17:06:28.678Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "textSha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+        },
+        {
+          "id": "d07-tl-network",
+          "url": "https://www.culturatlaxcala.com.mx/index.php/infraestructura/red-de-museos/",
+          "finalUrl": "https://www.culturatlaxcala.com.mx/index.php/infraestructura/red-de-museos/",
+          "fetchedAt": "2026-12-07T17:12:09.210Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "fecf148a0d3c848c15c37deaf5d971e815d0753d341ae1986aa313aabac855f7",
+          "textSha256": "6f91c21e55b85bd602e2a299deac94124df3b4eb8f82807df40f52ba4eb84ee4"
+        },
+        {
+          "id": "d07-tl-ocotlan",
+          "url": "https://sic.cultura.gob.mx/ficha.php?table=monumento_historico_pf&table_id=2259",
+          "finalUrl": "https://sic.cultura.gob.mx/ficha.php?table=monumento_historico_pf&table_id=2259",
+          "fetchedAt": "2026-12-07T17:08:47.427Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "8f929c3918a044fe1d55817c64492425a75244e19d11bccce004a857fed3dd5c",
+          "textSha256": "83c9ceffba22672cada7d105d037cac4b5f14bd2088bff40d428549981067b51"
+        },
+        {
+          "id": "d07-tl-openmuseums",
+          "url": "https://sic.cultura.gob.mx/opendata/d/29_museo_directorio.json",
+          "finalUrl": "https://sic.cultura.gob.mx/opendata/d/29_museo_directorio.json",
+          "fetchedAt": "2026-12-07T17:10:54.785Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "d14647bcb4fa4dc3400c683d4bd082983c96fa8c7b5a005d902891619f26e308",
+          "textSha256": "dc251c915363cf0c9edf2e6c5912b54ec45b2d21400f85d119e644e4ab9bcf5a"
+        },
+        {
+          "id": "d07-tl-palace-discovery",
+          "url": "https://es.wikipedia.org/wiki/Palacio_de_Gobierno_de_Tlaxcala",
+          "finalUrl": "https://es.wikipedia.org/wiki/Palacio_de_Gobierno_de_Tlaxcala",
+          "fetchedAt": "2026-12-07T17:08:50.829Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "32e54f91873839d3b823f0d0a4e4cf9e40b042d5a467c6b5928f4d4f771b363f",
+          "textSha256": "e33d7e55ae721ed5126902797ecd0c6c60bde090d4a581ad8440dd7c6ff22619"
+        },
+        {
+          "id": "d07-tl-palace-inah",
+          "url": "https://www.inah.gob.mx/boletines/los-murales-de-desiderio-hernandez-xochitiotzin",
+          "finalUrl": "https://www.inah.gob.mx/boletines/los-murales-de-desiderio-hernandez-xochitiotzin",
+          "fetchedAt": "2026-12-07T17:10:04.248Z",
+          "httpStatus": 404,
+          "success": false,
+          "error": null,
+          "contentSha256": "09fa177d1a1889a082c31c28c0b4c2fbcc8baa740ac0370eab63c874a5e8704f",
+          "textSha256": "9f4f5e38035863ca2e404a7b422ccc39d79b17213047ec6cf39101d7bb11d330"
+        },
+        {
+          "id": "d07-tl-palace-state-search",
+          "url": "https://www.culturatlaxcala.com.mx/?s=Palacio+de+Gobierno",
+          "finalUrl": "https://www.culturatlaxcala.com.mx/?s=Palacio+de+Gobierno",
+          "fetchedAt": "2026-12-07T17:12:10.130Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "6af2dfebe06cac7569cc527a3295e6eeaa055c2a3d218acb546be4d724e88dd0",
+          "textSha256": "815b81f7a8cf5586e393fdb5e0e467380f9b3dbc8f8fe26daade83ac46565598"
+        },
+        {
+          "id": "d07-tl-places",
+          "url": "https://lugares.inah.gob.mx/es/node/4257",
+          "finalUrl": "https://lugares.inah.gob.mx/es/node/4257",
+          "fetchedAt": "2026-12-07T17:08:50.468Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "93f0379e3567cb86ee779efa8498d83b80fd67146d201780de126dd9109184d3",
+          "textSha256": "58b36449756850ec8d0e7cec9ad2933e006e837e5d94e459c59871c36c83b913"
+        },
+        {
+          "id": "d07-tl-regional",
+          "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=635",
+          "finalUrl": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=635",
+          "fetchedAt": "2026-12-07T17:05:24.408Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "748a9dfd4149e09420f7e98e000454a9ecc89746a6ecc6730e36de7ea5752d4b",
+          "textSha256": "ece15c286bbe6d630ce821ce1aabac4a4c99bec0395b3cf1ee7236edfaa479e3"
+        },
+        {
+          "id": "d07-tl-search-culture",
+          "url": "https://www.bing.com/search?q=site%3Asic.cultura.gob.mx+%22Museo+de+Arte+de+Tlaxcala%22",
+          "finalUrl": "https://www.bing.com/search?q=site%3Asic.cultura.gob.mx+%22Museo+de+Arte+de+Tlaxcala%22",
+          "fetchedAt": "2026-12-07T17:03:06.869Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "b96a0966f91c37b714e323d5d6036fa8a4e1af28e5778f12c83606b3354820bf",
+          "textSha256": "d5af30dd761ab435d60541824bd7df2d48e58d0dda8e8453aac158baa98e3925"
+        },
+        {
+          "id": "d07-tl-search-gov",
+          "url": "https://www.bing.com/search?q=site%3Atlaxcala.gob.mx+%22Palacio+de+Gobierno%22+%22Ocotl%C3%A1n%22",
+          "finalUrl": "https://www.bing.com/search?q=site%3Atlaxcala.gob.mx+%22Palacio+de+Gobierno%22+%22Ocotl%C3%A1n%22",
+          "fetchedAt": "2026-12-07T17:03:07.747Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "de60b98a08184f50a68cbf64e35616317c87202b3f319bfb28c6fcc2bdb88dc6",
+          "textSha256": "439a334db7828142e88a4a51d3c7e5ac4a8b65428ae34c222507668de43b8b25"
+        },
+        {
+          "id": "d07-tl-search-inah",
+          "url": "https://www.bing.com/search?q=site%3Ainah.gob.mx+%22Museo+Regional+de+Tlaxcala%22",
+          "finalUrl": "https://www.bing.com/search?q=site%3Ainah.gob.mx+%22Museo+Regional+de+Tlaxcala%22",
+          "fetchedAt": "2026-12-07T17:03:07.250Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "e5b007acceaab47ad19f8f64c27a49b705928cf8864c6e545c82bc8c8d2c9a71",
+          "textSha256": "3e141003c45e57d13126b1eabe0c0530d2ffb26132150d12cc30c6f2bd681e8b"
+        },
+        {
+          "id": "d07-tl-search",
+          "url": "https://www.bing.com/search?q=Tlaxcala+Museo+Arte+Palacio+Gobierno+sitio+oficial",
+          "finalUrl": "https://www.bing.com/search?q=Tlaxcala+Museo+Arte+Palacio+Gobierno+sitio+oficial",
+          "fetchedAt": "2026-12-07T17:02:34.188Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "a0797a0deadd9123dfd19e1be2b4157aacd65531088aab643175d45c942afdfe",
+          "textSha256": "b9c3e3b5bc42c2686b22218114e20b7f429c5b5028b73d3baffe7b0ea06233d6"
+        },
+        {
+          "id": "d07-tl-sectur-home",
+          "url": "https://sectur.tlaxcala.gob.mx/",
+          "finalUrl": null,
+          "fetchedAt": "2026-12-07T17:06:27.977Z",
+          "httpStatus": null,
+          "success": false,
+          "error": "fetch failed",
+          "contentSha256": null,
+          "textSha256": null
+        },
+        {
+          "id": "d07-tl-sectur",
+          "url": "https://www.gob.mx/sectur/articulos/tlaxcala-tlaxcala",
+          "finalUrl": "https://www.gob.mx/sectur/articulos/tlaxcala-tlaxcala",
+          "fetchedAt": "2026-12-07T17:04:48.480Z",
+          "httpStatus": 403,
+          "success": false,
+          "error": null,
+          "contentSha256": "5299630d847cf982b6ac8d958b017ea95a4fcb59a23d08eb65cf01579e324484",
+          "textSha256": "918f09254136aeedeb60d3a90297b04054e15269144c21a94a3ece8c3c541b7b"
+        },
+        {
+          "id": "d07-tl-si",
+          "url": "https://tlaxcalasi.com/",
+          "finalUrl": null,
+          "fetchedAt": "2026-12-07T17:06:28.053Z",
+          "httpStatus": null,
+          "success": false,
+          "error": "fetch failed",
+          "contentSha256": null,
+          "textSha256": null
+        },
+        {
+          "id": "d07-tl-siclist",
+          "url": "https://sic.cultura.gob.mx/lista.php?table=museo&estado_id=29",
+          "finalUrl": "https://sic.cultura.gob.mx/lista.php?table=museo&estado_id=29",
+          "fetchedAt": "2026-12-07T17:03:43.481Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "d9a18049fae8cf7b551e9d8f44aff5bd0e68ed2e98034b29750dbc663418eb84",
+          "textSha256": "d0b2e2ed478b643dd785d198c0ea83a58f775de439d92c747e89be2776ff75bc"
+        },
+        {
+          "id": "d07-tl-state",
+          "url": "https://www.tlaxcala.gob.mx/",
+          "finalUrl": "https://www.tlaxcala.gob.mx/",
+          "fetchedAt": "2026-12-07T17:08:11.535Z",
+          "httpStatus": 503,
+          "success": false,
+          "error": null,
+          "contentSha256": "2f85832e31ca57711e6107af6b142363351ae516adb71c69afc643fac26be7f6",
+          "textSha256": "a88ce9eb604d1ad848886870ffa021bbcfbba1a5cfa1d7e56058099a765611bd"
+        },
+        {
+          "id": "d07-tl-tourism",
+          "url": "https://visitatlaxcala.com/",
+          "finalUrl": "https://visitatlaxcala.com/",
+          "fetchedAt": "2026-12-07T17:02:33.704Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "textSha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+        },
+        {
+          "id": "d07-tl-unesco",
+          "url": "https://whc.unesco.org/en/list/702/",
+          "finalUrl": "https://whc.unesco.org/en/list/702/",
+          "fetchedAt": "2026-12-07T17:03:44.164Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentSha256": "a55cbd4ed6c458bc7b5d802191b7ae4b341d2b85fd06a89c023493405770fc70",
+          "textSha256": "ff88f047962c1c75bef2116bd00663a7ac872f068915ec38e02c474dc79bd2aa"
+        }
+      ],
+      "captureCount": 56,
+      "citedCount": 21,
+      "failedCount": 13,
+      "noFailedOrUnreadCaptureCited": true,
+      "limits": "Failed DNS/403/404/503 and empty or mismatched pages retained but not cited. Old SIC museum80pesos superseded by currentINAH85/155. MAT official link established through public federal open-data directory. Palace omitted due insufficient official coverage. Meirin dated holiday main hours used, inconsistent weekday labels in annex ignored. Old municipal Hagi page encoding unreadable, current operator site used. No search-demand or indexing measurement; no access restrictions bypassed."
+    }
+  },
+  "sourceAccessLimits": "Twenty-one readable official source documents cited. Failed HTTP responses and unused research candidates retained privately and not represented as consulted evidence. Individual photo grants and selected CC deeds read; no paid services or generated documentary images. Actual sequential image downloads and any source wait history recorded in setupHistory.",
+  "googleIndexationVerified": false,
+  "schedulerAttributionVerified": false,
+  "dailyScheduleTargetUnchanged": 2,
+  "notes": "Exactly two new originals after a complete same-day census of zero. Existing content, dates, assets, ads, Analytics/consent, design and daily schedule preserved. SEO preparation does not establish demand, Google indexing, rankings or advertising income."
+}

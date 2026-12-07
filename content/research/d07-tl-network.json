@@ -9,7 +9,7 @@
       "location": "State museum network and Museo de la Memoria"
     },
     {
-      "fact": "MemoryMuseumfocusTlaxcalacolonialhistorythrough18century,5permanentrooms,temporaryrooms,library,multipurposepatio.",
+      "fact": "MemoryMuseumfocusTlaxcalacolonialhistorythrough18century,5permanentrooms,temporaryrooms,bookshop,multipurposepatio.",
       "location": "State museum network and Museo de la Memoria"
     },
     {
@@ -40,5 +40,12 @@
   "reviewer": "Codex /root — official sections actually read",
   "reviewedAt": "2026-12-07T17:19:20.244704+00:00",
   "privateArchiveRetained": true,
-  "publicArchiveScope": "Checked facts and brief excerpt only; full response retained privately."
+  "publicArchiveScope": "Checked facts and brief excerpt only; full response retained privately.",
+  "evidenceCorrection": {
+    "correctedAt": "2026-12-07T17:56:20.375Z",
+    "reviewer": "Codex /root",
+    "reason": "The official Spanish source says Librería, meaning bookshop. Neither published article claims a library; this corrects an unused facilities detail in research metadata only.",
+    "rawCaptureUnchanged": true,
+    "publishedArticleTextChanged": false
+  }
 }

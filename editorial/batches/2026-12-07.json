@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-07",
+  "timeZone": "America/New_York",
+  "createdAt": "2026-12-07T17:05:59.501Z",
+  "status": "reserved-not-generated",
+  "topicIds": [
+    "tlaxcala",
+    "hagi"
+  ],
+  "requestedCount": 2,
+  "publishedCount": 0,
+  "errors": [],
+  "execution": {
+    "executionId": "5a020d66-d419-410c-8bf9-5af1c0ad051b",
+    "status": "active",
+    "heartbeatAt": "2026-12-07T17:05:59.538271+00:00",
+    "leaseUntil": "2026-12-07T23:05:59.538271+00:00"
+  },
+  "dailyCensus": {
+    "date": "2026-12-07",
+    "timeZone": "America/New_York",
+    "priorVerifiedUniqueOriginals": 0,
+    "authorizedTarget": 2,
+    "checkedAllBatchesAndManualReceipts": true
+  }
+}

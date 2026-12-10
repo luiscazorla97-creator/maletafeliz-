@@ -1,0 +1,50 @@
+{
+  "id": "d10-po-art-access",
+  "url": "https://www.portlandmuseum.org/visit/accessibility/",
+  "title": "Portland Museum of Art accessibility",
+  "requestedAt": "2026-12-10T17:06:04.554Z",
+  "facts": [
+    {
+      "fact": "Wheelchairs, rollators and canes available first-come; can call ahead forwheelchair. Seating and sensory inclusionresources described.",
+      "location": "Museum mobility services"
+    },
+    {
+      "fact": "Some exhibition labels availableSpanish and otherlanguages, not an all-gallery Spanish guidedtour promise.",
+      "location": "Museum mobility services"
+    },
+    {
+      "fact": "Parking prices on accessibility page differ from newer mainvisit page; not quoted. Public network access data redacted and not used.",
+      "location": "Museum mobility services"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-10T17:06:04.941Z",
+  "finalUrl": "https://www.portlandmuseum.org/visit/accessibility/",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "231434627429f794ae0961ede3de10123e74d294fa5b812f9cf6843c3f129bb7",
+  "contentSha256": "39d766cde2dbd6b970c4006bf823c4e6b8488881da1537f65035bdc2600688fe",
+  "textSha256": "de26265b14edd6cdd0bc0388832f240bd4edcdff160024787715721503ec68f2",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d10/captures/d10-po-art-access.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d10/captures/d10-po-art-access.txt",
+  "responseBytes": 386424,
+  "success": true,
+  "redactions": [
+    {
+      "kind": "public-shared-network-credential",
+      "count": 1,
+      "note": "No network access credential retained or used."
+    }
+  ],
+  "requestedUrl": "https://www.portlandmuseum.org/visit/accessibility/",
+  "urlNormalization": "Actual final response URL retained along with requested URL.",
+  "readExcerpt": {
+    "text": "Free Mobility Aid",
+    "location": "Museum mobility services"
+  },
+  "reviewer": "Codex /root — official sections actually read",
+  "reviewedAt": "2026-12-10T17:09:08.419264+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Checked facts and brief excerpt only; full sanitized response retained privately."
+}

@@ -1,0 +1,44 @@
+{
+  "id": "d10-po-art",
+  "url": "https://www.portlandmuseum.org/visit/",
+  "title": "Portland Museum of Art visitor information",
+  "requestedAt": "2026-12-10T17:00:15.931Z",
+  "facts": [
+    {
+      "fact": "PortlandMuseumofArt7CongressSquare,Maine; closedMonday. Tuesday–Sunday10–18,Fridayuntil20.",
+      "location": "Museum opening and admission"
+    },
+    {
+      "fact": "Ordinaryadult20USD; age21andunderfree; Friday16–20freepublicentry. Reservationsnotrequired forordinaryadmission.",
+      "location": "Museum opening and admission"
+    },
+    {
+      "fact": "ClosedNewYearsDay,Thanksgiving,ChristmasDay. Sculpture park and WinslowHomerStudio have own arrangements, no blanket all-sites admission assumed.",
+      "location": "Museum opening and admission"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-10T17:00:16.662Z",
+  "finalUrl": "https://www.portlandmuseum.org/visit/",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "7421991c6c36323c2655c955219e156668b4b61f4a3630d3ddd181a7b174a1fd",
+  "contentSha256": "7421991c6c36323c2655c955219e156668b4b61f4a3630d3ddd181a7b174a1fd",
+  "textSha256": "91a23d5d4d52cfc4b3ca250822521f08fde0942a0e95f5a88f26ec6a19ca428c",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d10/captures/d10-po-art.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d10/captures/d10-po-art.txt",
+  "responseBytes": 483223,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://www.portlandmuseum.org/visit",
+  "urlNormalization": "Actual final response URL retained along with requested URL.",
+  "readExcerpt": {
+    "text": "Adults\n$20",
+    "location": "Museum opening and admission"
+  },
+  "reviewer": "Codex /root — official sections actually read",
+  "reviewedAt": "2026-12-10T17:09:08.417171+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Checked facts and brief excerpt only; full sanitized response retained privately."
+}

@@ -271,3 +271,8 @@ Viterbo y Santa Fe, Nuevo México: dos originales y cuatro versiones completas, 
 ## Dos guías nuevas verificadas: 2026-12-07 — tanda diaria
 
 Tlaxcala y Hagi: dos originales y cuatro versiones completas, con 21 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 275 originales y 550 versiones. Ambos proyectos Cloudflare completaron `fc7d52e3a51eeba8d44eaaf7386f9973856d0959`. Sitemap: 1186 URLs. Guías completas en HTML: 550. CI: 1295 pruebas (1160 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-07-publication.json`.
+
+
+## Dos guías nuevas verificadas: 2026-12-10 — tanda diaria
+
+Spoleto y Portland, Maine: dos originales y cuatro versiones completas, con 16 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 277 originales y 554 versiones. Ambos proyectos Cloudflare completaron `5dfe8a7368e2d8b68af97a5fa9763c0a8a2b18a3`. Sitemap: 1194 URLs. Guías completas en HTML: 554. CI: 1303 pruebas (1168 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-10-publication.json`.

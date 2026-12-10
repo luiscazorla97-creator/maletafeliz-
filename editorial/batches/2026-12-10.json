@@ -2,19 +2,20 @@
   "id": "2026-12-10",
   "timeZone": "America/New_York",
   "createdAt": "2026-12-10T17:01:32.681Z",
-  "status": "reserved-not-generated",
+  "status": "published",
   "topicIds": [
     "spoleto",
     "portland-maine"
   ],
   "requestedCount": 2,
-  "publishedCount": 0,
+  "publishedCount": 2,
   "errors": [],
   "execution": {
     "executionId": "2bd87e11-7777-4c7f-ba72-ac84189e26d9",
-    "status": "active",
-    "heartbeatAt": "2026-12-10T17:01:32.723194+00:00",
-    "leaseUntil": "2026-12-10T23:01:32.723194+00:00"
+    "status": "completed-verified",
+    "heartbeatAt": "2026-12-10T17:45:16.955Z",
+    "leaseUntil": "2026-12-10T17:45:16.955Z",
+    "completedAt": "2026-12-10T17:45:16.955Z"
   },
   "dailyCensus": {
     "date": "2026-12-10",
@@ -22,5 +23,32 @@
     "priorVerifiedUniqueOriginals": 0,
     "authorizedTarget": 2,
     "checkedAllBatchesAndManualReceipts": true
-  }
+  },
+  "publishedTopicIds": [
+    "spoleto",
+    "portland-maine"
+  ],
+  "verifiedTopicCount": 2,
+  "localizedVersionsPublished": 4,
+  "documentaryPhotosPublished": 10,
+  "optimizedPhotoFiles": 50,
+  "citedSourceDocuments": 16,
+  "publishedCommit": "5dfe8a7368e2d8b68af97a5fa9763c0a8a2b18a3",
+  "publiclyVerifiedAt": "2026-12-10T17:45:16.955Z",
+  "firstPublicationNewYorkDate": "2026-12-10",
+  "publicVerification": "editorial/verification/2026-12-10-publication.json",
+  "publicUrls": {
+    "es": [
+      "https://maletafeliz.com/es/guias/que-ver-en-spoleto-5-lugares/",
+      "https://maletafeliz.com/es/guias/que-ver-en-portland-maine-5-lugares/"
+    ],
+    "en": [
+      "https://maletafeliz.com/en/guides/things-to-do-spoleto-5-places/",
+      "https://maletafeliz.com/en/guides/things-to-do-portland-maine-5-places/"
+    ]
+  },
+  "sameDayUniqueVerifiedTopics": [
+    "spoleto",
+    "portland-maine"
+  ]
 }

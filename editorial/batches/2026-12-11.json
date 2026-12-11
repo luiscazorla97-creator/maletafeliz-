@@ -2,19 +2,20 @@
   "id": "2026-12-11",
   "timeZone": "America/New_York",
   "createdAt": "2026-12-11T17:07:08.282Z",
-  "status": "reserved-not-generated",
+  "status": "published",
   "topicIds": [
     "xalapa",
     "ise"
   ],
   "requestedCount": 2,
-  "publishedCount": 0,
+  "publishedCount": 2,
   "errors": [],
   "execution": {
     "executionId": "4b053911-2694-4b2e-89b7-6ace17f8f4eb",
-    "status": "active",
-    "heartbeatAt": "2026-12-11T17:07:08.321443+00:00",
-    "leaseUntil": "2026-12-11T23:07:08.321443+00:00"
+    "status": "completed-verified",
+    "heartbeatAt": "2026-12-11T18:01:17.017Z",
+    "leaseUntil": "2026-12-11T18:01:17.017Z",
+    "completedAt": "2026-12-11T18:01:17.017Z"
   },
   "dailyCensus": {
     "date": "2026-12-11",
@@ -22,5 +23,32 @@
     "priorVerifiedUniqueOriginals": 0,
     "authorizedTarget": 2,
     "checkedAllBatchesAndManualReceipts": true
-  }
+  },
+  "publishedTopicIds": [
+    "xalapa",
+    "ise"
+  ],
+  "verifiedTopicCount": 2,
+  "localizedVersionsPublished": 4,
+  "documentaryPhotosPublished": 10,
+  "optimizedPhotoFiles": 50,
+  "citedSourceDocuments": 16,
+  "publishedCommit": "c48df8c146a6ad15ab6c71f0169a03ce2bc64fbf",
+  "publiclyVerifiedAt": "2026-12-11T18:01:17.017Z",
+  "firstPublicationNewYorkDate": "2026-12-11",
+  "publicVerification": "editorial/verification/2026-12-11-publication.json",
+  "publicUrls": {
+    "es": [
+      "https://maletafeliz.com/es/guias/que-ver-en-xalapa-5-lugares/",
+      "https://maletafeliz.com/es/guias/que-ver-en-ise-5-lugares/"
+    ],
+    "en": [
+      "https://maletafeliz.com/en/guides/things-to-do-xalapa-5-places/",
+      "https://maletafeliz.com/en/guides/things-to-do-ise-5-places/"
+    ]
+  },
+  "sameDayUniqueVerifiedTopics": [
+    "xalapa",
+    "ise"
+  ]
 }

@@ -276,3 +276,8 @@ Tlaxcala y Hagi: dos originales y cuatro versiones completas, con 21 fuentes ofi
 ## Dos guías nuevas verificadas: 2026-12-10 — tanda diaria
 
 Spoleto y Portland, Maine: dos originales y cuatro versiones completas, con 16 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 277 originales y 554 versiones. Ambos proyectos Cloudflare completaron `5dfe8a7368e2d8b68af97a5fa9763c0a8a2b18a3`. Sitemap: 1194 URLs. Guías completas en HTML: 554. CI: 1303 pruebas (1168 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-10-publication.json`.
+
+
+## Dos guías nuevas verificadas: 2026-12-11 — tanda diaria
+
+Xalapa y Ise: dos originales y cuatro versiones completas, con 16 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 279 originales y 558 versiones. Ambos proyectos Cloudflare completaron `c48df8c146a6ad15ab6c71f0169a03ce2bc64fbf`. Sitemap: 1202 URLs. Guías completas en HTML: 558. CI: 1311 pruebas (1176 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-11-publication.json`.

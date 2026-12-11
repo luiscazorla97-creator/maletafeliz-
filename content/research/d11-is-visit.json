@@ -1,0 +1,42 @@
+{
+  "id": "d11-is-visit",
+  "url": "https://www.isejingu.or.jp/visit/",
+  "title": "Ise Jingu official visitor information",
+  "requestedAt": "2026-12-11T17:10:26.941Z",
+  "facts": [
+    {
+      "fact": "Official visitor hours are October–December 05:00–17:00, January–April and September 05:00–18:00, May–August 05:00–19:00.",
+      "location": "Current official seasonal schedule and exceptions"
+    },
+    {
+      "fact": "The Japanese official page expressly warns that New Year hours can change. Maps include accessible routes, which does not establish that every path is step-free.",
+      "location": "Current official seasonal schedule and exceptions"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-11T17:10:27.642Z",
+  "finalUrl": "https://www.isejingu.or.jp/visit/",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "4156ae44abd41d09bb7c3a4fd0a8dffbcc41f96a907760e953ffc331b39dc1ba",
+  "contentSha256": "4156ae44abd41d09bb7c3a4fd0a8dffbcc41f96a907760e953ffc331b39dc1ba",
+  "textSha256": "4e29dc285309638db6e3b995e18ccc2c2f86d7d1abd5efb1f3d9d802d4f7cef0",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d11/captures/ise-visit.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d11/captures/ise-visit.txt",
+  "responseBytes": 27908,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://www.isejingu.or.jp/visit/",
+  "readExcerpt": {
+    "text": "尚、お正月中は時間の変更があります。最新情報をご覧ください。",
+    "location": "Current official seasonal schedule and exceptions"
+  },
+  "reviewer": "Codex /root — official sections actually read",
+  "reviewedAt": "2026-12-11T17:13:22.255283+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Verified facts and brief excerpt; sanitized full response retained privately.",
+  "evidenceCopyeditedAt": "2026-12-11T17:20:45.502272+00:00",
+  "evidenceCopyeditScope": "Readable factual notes, without changing response, HTTP, URL, hashes, actual-read status or quoted excerpt; prior draft retained privately.",
+  "priorDraftSha256": "7430a71a7b9504dc0ae4de82c4459c7c3ea7b1814c42793910c04e74e7b3bfe8"
+}

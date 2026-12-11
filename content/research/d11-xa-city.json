@@ -1,0 +1,51 @@
+{
+  "id": "d11-xa-city",
+  "url": "https://veracruz.mx/destino.php?Municipio=87",
+  "title": "Xalapa — portal turístico de Veracruz",
+  "requestedAt": "2026-12-11T17:07:40.384Z",
+  "facts": [
+    {
+      "fact": "Xalapa is the capital of Veracruz state, roughly 1,460 metres above sea level, with a temperate humid climate and uneven terrain. It is distinct from Veracruz port.",
+      "location": "City geography and park context"
+    },
+    {
+      "fact": "The state portal names Parque Juárez, the cathedral, Los Tecajetes and Paseo de Los Lagos. A climate description is not a forecast or visibility guarantee.",
+      "location": "City geography and park context"
+    },
+    {
+      "fact": "Mixed historical claims and old inventory statistics are not used; no university founding date, current park opening schedule or journey time is inferred.",
+      "location": "City geography and park context"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-11T17:07:41.093Z",
+  "finalUrl": "https://veracruz.mx/destino.php?Municipio=87",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "335e49ed839099e6cf9eabf9a37accf5027390509210085a8dd00f9603d39cb7",
+  "contentSha256": "2000581c558bca609aaa765d3d5e49fcfd2c9b83fdce1e1fec8592ac4a73c165",
+  "textSha256": "8387e018ae592f137de5f1479d0418ebcfa15241fa29d3f14191ab31fa48cddc",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d11/captures/xal-destination.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d11/captures/xal-destination.txt",
+  "responseBytes": 53399,
+  "success": true,
+  "redactions": [
+    {
+      "format": 1,
+      "count": 1
+    }
+  ],
+  "requestedUrl": "https://veracruz.mx/destino.php?Municipio=87",
+  "readExcerpt": {
+    "text": "El parque Juárez.",
+    "location": "City geography and park context"
+  },
+  "reviewer": "Codex /root — official sections actually read",
+  "reviewedAt": "2026-12-11T17:13:22.258304+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Verified facts and brief excerpt; sanitized full response retained privately.",
+  "evidenceCopyeditedAt": "2026-12-11T17:20:45.506543+00:00",
+  "evidenceCopyeditScope": "Readable factual notes, without changing response, HTTP, URL, hashes, actual-read status or quoted excerpt; prior draft retained privately.",
+  "priorDraftSha256": "c3c12934b4086e85d9cef9710e6996b432f33760c542eb4c0e5d303381916036"
+}

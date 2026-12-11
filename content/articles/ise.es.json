@@ -1,0 +1,259 @@
+{
+  "id": "ise",
+  "destinationId": "ise",
+  "locale": "es",
+  "intent": "ise-first-visit-five-history-and-culture-places",
+  "status": "published",
+  "title": "Qué ver en Ise: 5 lugares entre santuarios y barrios históricos",
+  "slug": "que-ver-en-ise-5-lugares",
+  "description": "Qué ver en Ise: Geku, Naiku, Oharai-machi, Meoto Iwa y Kawasaki, con horarios oficiales, ruta por sectores y consejos para visitar los santuarios.",
+  "keyword": "qué ver en Ise",
+  "relatedQueries": [
+    "lugares que visitar en Ise",
+    "Ise Jingu Geku y Naiku",
+    "Meoto Iwa cómo llegar"
+  ],
+  "coverImageId": "d11-is-futami-photo",
+  "relatedIds": [
+    "nagoya",
+    "kyoto"
+  ],
+  "sources": [
+    {
+      "id": "d11-is-about",
+      "url": "https://www.isejingu.or.jp/en/about/index.html",
+      "title": "Ise Jingu: Naiku and Geku",
+      "accessedAt": "2026-12-11T17:06:21.518Z",
+      "evidenceFile": "content/research/d11-is-about.json"
+    },
+    {
+      "id": "d11-is-access",
+      "url": "https://www.isejingu.or.jp/en/access/index.html",
+      "title": "Ise Jingu: access",
+      "accessedAt": "2026-12-11T17:06:22.076Z",
+      "evidenceFile": "content/research/d11-is-access.json"
+    },
+    {
+      "id": "d11-is-futami",
+      "url": "https://www.iseshima-kanko.jp/en/see-and-do/1292",
+      "title": "Futami Okitama Jinja — Ise-Shima Tourism",
+      "accessedAt": "2026-12-11T17:09:00.909Z",
+      "evidenceFile": "content/research/d11-is-futami.json"
+    },
+    {
+      "id": "d11-is-geku",
+      "url": "https://www.iseshima-kanko.jp/en/see-and-do/1229",
+      "title": "Ise Jingu Geku — Ise-Shima Tourism",
+      "accessedAt": "2026-12-11T17:09:00.094Z",
+      "evidenceFile": "content/research/d11-is-geku.json"
+    },
+    {
+      "id": "d11-is-kawasaki",
+      "url": "https://www.iseshima-kanko.jp/en/see-and-do/1468",
+      "title": "Townscape of Kawasaki — Ise-Shima Tourism",
+      "accessedAt": "2026-12-11T17:10:24.303Z",
+      "evidenceFile": "content/research/d11-is-kawasaki.json"
+    },
+    {
+      "id": "d11-is-merchant",
+      "url": "https://www.iseshima-kanko.jp/en/see-and-do/1257",
+      "title": "Ise Kawasaki Merchant Museum — Ise-Shima Tourism",
+      "accessedAt": "2026-12-11T17:10:25.649Z",
+      "evidenceFile": "content/research/d11-is-merchant.json"
+    },
+    {
+      "id": "d11-is-oharai",
+      "url": "https://www.iseshima-kanko.jp/en/see-and-do/2021",
+      "title": "Oharai-machi and Okage-yokocho — Ise-Shima Tourism",
+      "accessedAt": "2026-12-11T17:07:44.176Z",
+      "evidenceFile": "content/research/d11-is-oharai.json"
+    },
+    {
+      "id": "d11-is-okage",
+      "url": "https://okageyokocho.com/en_okage/",
+      "title": "Okage Yokocho official English",
+      "accessedAt": "2026-12-11T17:10:34.845Z",
+      "evidenceFile": "content/research/d11-is-okage.json"
+    },
+    {
+      "id": "d11-is-pray",
+      "url": "https://www.isejingu.or.jp/en/pray/index.html",
+      "title": "Ise Jingu: how to pray",
+      "accessedAt": "2026-12-11T17:10:26.940Z",
+      "evidenceFile": "content/research/d11-is-pray.json"
+    },
+    {
+      "id": "d11-is-visit",
+      "url": "https://www.isejingu.or.jp/visit/",
+      "title": "Ise Jingu official visitor information",
+      "accessedAt": "2026-12-11T17:10:27.642Z",
+      "evidenceFile": "content/research/d11-is-visit.json"
+    }
+  ],
+  "intro": [
+    "Ise combina santuarios activos, calles comerciales y una costa que merece su propio tramo del viaje. Para una primera visita, estos cinco lugares permiten conocer esas facetas sin repetir la misma experiencia: Geku, Naiku, el entorno de Oharai-machi y Okage Yokocho, Futami con Meoto Iwa y el barrio de Kawasaki con su museo de comerciantes.",
+    "La clave es organizar por sectores y distinguir los horarios de los recintos religiosos de los de tiendas y museos. Esta guía reúne fuentes de la administración de Jingu, del organismo turístico de Ise-Shima y del operador de Okage Yokocho, consultadas el 11 de diciembre de 2026. Los datos de transporte que no están verificados se dejan para la consulta del día; las fotos conservan su fecha de archivo."
+  ],
+  "quickFacts": [
+    {
+      "label": "Dónde",
+      "value": "Ise, prefectura de Mie, Japón."
+    },
+    {
+      "label": "Orden recomendado",
+      "value": "Geku antes de Naiku, según la administración de Jingu."
+    },
+    {
+      "label": "En diciembre",
+      "value": "Jingu publica horario ordinario 05:00–17:00; Año Nuevo puede tener excepciones."
+    },
+    {
+      "label": "Organización",
+      "value": "Santuarios y Oharai-machi juntos; costa y Kawasaki con margen propio."
+    }
+  ],
+  "sections": [
+    {
+      "id": "geku",
+      "kind": "place",
+      "heading": "1. Geku: empezar por el santuario exterior",
+      "paragraphs": [
+        "La administración de Ise Jingu recomienda visitar primero Geku y después Naiku. Es una indicación útil para organizar el día, no dos nombres para el mismo recinto. Geku, cuyo nombre formal es Toyo’uke-daijingu, está dedicado a Toyo’uke, deidad vinculada con la alimentación, la vestimenta y el refugio. Ese contexto permite leer el lugar como un santuario activo y no únicamente como una muestra de arquitectura de madera.",
+        "El organismo turístico regional sitúa el acceso aproximadamente a cinco minutos a pie de la estación Iseshi, servida por JR y Kintetsu. Una vez dentro, dedicá tiempo a los caminos arbolados y orientate con el plano antes de buscar cada edificio. La foto de esta guía muestra Kazenomiya, un santuario secundario dentro de Geku: no debe confundirse con el recinto principal.",
+        "Los patios del palacio principal no están abiertos al visitante. Acercarse para rendir respeto no implica entrar en todos los espacios que se ven detrás de las cercas. En octubre, noviembre y diciembre, el horario ordinario publicado de los recintos es de 05:00 a 17:00; durante Año Nuevo puede cambiar. Comprobá los avisos oficiales y las rutas accesibles que necesites, sin asumir que cualquier camino es equivalente."
+      ],
+      "sourceIds": [
+        "d11-is-about",
+        "d11-is-geku",
+        "d11-is-visit"
+      ],
+      "imageId": "d11-is-geku-photo"
+    },
+    {
+      "id": "naiku",
+      "kind": "place",
+      "heading": "2. Naiku: cruzar el puente Uji y comprender los límites de la visita",
+      "paragraphs": [
+        "Naiku, o Kotaijingu, está dedicado a Amaterasu-Omikami y forma con Geku el núcleo de Ise Jingu. La entrada por el puente Uji, sobre el río Isuzu, marca el paso hacia el recinto sagrado. Empezá por esa transición y por el entorno del río y el bosque antes de reducir la visita a la búsqueda de una fachada concreta.",
+        "Jingu no es un único edificio: la institución comprende 125 santuarios. Además, su tradición de reconstrucción periódica, llamada Shikinen Sengu, hace que conservar la forma arquitectónica no signifique mantener cada pieza de madera durante siglos. La fotografía de Naiku de abril de 2008 es un documento de archivo; no presenta aquel edificio como una comprobación visual de su estado actual.",
+        "Para enlazar Geku y Naiku, consultá el transporte del día. La página oficial de acceso enumera autobuses de conexión, además de las redes ferroviarias para llegar a Ise; no es necesario convertir todo el tramo entre recintos en una caminata. Guardá el nombre de tu parada de regreso y revisá la última conexión que te resulte útil. No publicamos una tarifa ni una frecuencia que no hayamos comprobado."
+      ],
+      "sourceIds": [
+        "d11-is-about",
+        "d11-is-access",
+        "d11-is-visit"
+      ],
+      "imageId": "d11-is-naiku-photo"
+    },
+    {
+      "id": "oharai",
+      "kind": "place",
+      "heading": "3. Oharai-machi y Okage Yokocho: una misma zona para pasear y comer",
+      "paragraphs": [
+        "Oharai-machi es la calle comercial frente a Naiku, con unos 800 metros de recorrido según la oficina turística. Dentro de ese entorno se encuentra Okage Yokocho. En esta selección forman una sola parada: separar la calle y su zona comercial como si fueran dos excursiones independientes exageraría el número de lugares sin ayudar a planificar.",
+        "El operador explica que Okage Yokocho abrió en 1993 y combina recreaciones y edificios tradicionales trasladados. Su aspecto remite a los periodos Edo y Meiji, pero no corresponde describir todo el conjunto como un barrio intacto de esas épocas. Podés mirar las fachadas, comparar los comercios y elegir dónde almorzar sin tratar la zona como un museo al aire libre que nunca cambió.",
+        "La entrada a Okage Yokocho es gratuita y el operador indica apertura diaria. De noviembre a febrero publica 09:30–17:00; agosto y septiembre, 09:30–18:00; el resto, 09:30–17:30. Esto importa si empezás temprano: que Naiku abra a las cinco no significa que las tiendas sirvan comida a esa hora. Las compras y experiencias se pagan aparte y cada negocio puede tener condiciones propias."
+      ],
+      "sourceIds": [
+        "d11-is-oharai",
+        "d11-is-okage"
+      ],
+      "imageId": "d11-is-oharai-photo"
+    },
+    {
+      "id": "futami",
+      "kind": "place",
+      "heading": "4. Futami Okitama Jinja y Meoto Iwa: reservar un tramo para la costa",
+      "paragraphs": [
+        "Las dos rocas Meoto Iwa, enlazadas por una cuerda sagrada, pertenecen al paisaje de Futami Okitama Jinja, en la zona costera de Ise. El santuario está relacionado con la tradición de purificación en las aguas de Futamiura previa a la visita a Jingu. Las figuras de ranas del recinto son otro detalle para observar sin limitar la parada a una sola fotografía de las rocas.",
+        "La ficha turística oficial indica acceso gratuito y un paseo aproximado de quince minutos desde la estación JR Futamiura. Prepará este trayecto como una salida separada del circuito Geku–Naiku; una foto de las rocas no muestra la distancia entre todos los puntos de la ciudad. Revisá los trenes o autobuses que puedas usar en tu fecha y dejá margen para volver.",
+        "La imagen del sol saliendo entre las rocas tiene una relación estacional: el organismo regional destaca especialmente el solsticio de verano. No es una alineación diaria ni una promesa para diciembre. Elegí la hora según las condiciones, la luz y el transporte real; si el mar o el tiempo complican el paseo, seguí las indicaciones del lugar. La fotografía de archivo tampoco garantiza el estado del oleaje."
+      ],
+      "sourceIds": [
+        "d11-is-futami"
+      ],
+      "imageId": "d11-is-futami-photo"
+    },
+    {
+      "id": "kawasaki",
+      "kind": "place",
+      "heading": "5. Kawasaki y el Shoninkan: conocer el pasado comercial de Ise",
+      "paragraphs": [
+        "El barrio de Kawasaki aporta una historia distinta a la de los recintos religiosos. Durante el periodo Edo se desarrolló como mercado mayorista que abastecía la ciudad y a sus visitantes, de ahí su apodo de «cocina de Ise». El organismo turístico describe antiguos almacenes reutilizados como comercios y cafés. Se trata del barrio de Ise, no de la ciudad de Kawasaki situada en otra región de Japón.",
+        "Para profundizar, el Ise Kawasaki Merchant Museum, también conocido como Ise Kawasaki Shoninkan, ocupa una antigua casa de mayoristas de sake de unos tres siglos de antigüedad. La ficha regional menciona jardín, salas tradicionales y maquinaria histórica para elaborar sidra. La foto de diciembre de 2020 muestra un interior del museo, no una panorámica de todo el barrio.",
+        "La oficina regional publica para el museo 09:30–17:00 y cierre los martes. Consultá las condiciones y la tarifa antes de ir: no se verificó un precio que podamos incorporar. Si el interior no está disponible, un paseo por las calles no equivale a una entrada al museo. La referencia turística sitúa Kawasaki a unos quince minutos a pie de Iseshi o Ujiyamada; usala como orientación, ajustándola a tu acceso y ritmo."
+      ],
+      "sourceIds": [
+        "d11-is-kawasaki",
+        "d11-is-merchant"
+      ],
+      "imageId": "d11-is-kawasaki-photo"
+    },
+    {
+      "id": "moverse",
+      "kind": "practical",
+      "heading": "Cómo llegar y repartir las visitas sin cruzar Ise varias veces",
+      "paragraphs": [
+        "Conviene pensar Ise como varios sectores. Geku se vincula con el entorno de Iseshi; Naiku y Oharai-machi forman otro bloque; Futami requiere su propia conexión hacia la costa. Kawasaki puede combinarse con una jornada que empiece o termine en el sector de las estaciones, pero su visita interior depende del horario del museo. Esta organización ayuda más que unir cinco marcadores con una línea y asumir que todo se hace seguido.",
+        "Las fuentes oficiales remiten a JR y Kintetsu para llegar y a servicios de autobús para moverse entre los santuarios. La página de Jingu enumera las líneas de enlace 51 y 55, pero verificá el recorrido vigente, el destino del vehículo y los horarios en la fecha de viaje. Una lista de operadores no demuestra que cualquier pase ferroviario incluya todos los trenes, reservas o autobuses que vas a usar.",
+        "Si estás recorriendo Japón, las guías relacionadas de Nagoya y Kioto ayudan a organizar etapas diferentes. No las tratamos como barrios de Ise ni prometemos un tren directo a cualquier hora. Elegí alojamiento y conexiones a partir de tu ruta completa, especialmente si querés visitar los santuarios temprano o quedarte junto a la costa hasta más tarde."
+      ],
+      "sourceIds": [
+        "d11-is-access",
+        "d11-is-geku",
+        "d11-is-futami",
+        "d11-is-kawasaki"
+      ]
+    },
+    {
+      "id": "respeto",
+      "kind": "practical",
+      "heading": "Horarios, respeto al lugar y presupuesto",
+      "paragraphs": [
+        "La administración publica para Jingu 05:00–18:00 en enero, febrero, marzo, abril y septiembre, y 05:00–19:00 de mayo a agosto. De octubre a diciembre, el cierre ordinario es a las 17:00. El sitio japonés advierte cambios durante Año Nuevo: no extrapoles el calendario normal a una visita festiva sin consultar los avisos más recientes.",
+        "Si elegís participar en la oración, la explicación oficial indica dos reverencias, dos palmadas y una reverencia final. En la purificación, el cazo no debe tocar directamente la boca. La norma fotográfica es especialmente importante: no se permiten fotos en el área de oración. Comer, beber o fumar queda limitado a las zonas designadas. Observar con respeto también es una forma válida de acercarse a un santuario activo.",
+        "Para el presupuesto, distinguí paseos, transporte y servicios. Las fuentes consultadas confirman gratuidad en Okage Yokocho y Futami Okitama Jinja; comidas, compras y conexiones van aparte. El museo de Kawasaki requiere consultar sus propias condiciones. Revisá también mapas y accesos si necesitás evitar escalones o terrenos irregulares: la existencia de rutas adaptadas no convierte automáticamente cualquier recorrido elegido en accesible."
+      ],
+      "sourceIds": [
+        "d11-is-pray",
+        "d11-is-visit",
+        "d11-is-okage",
+        "d11-is-futami"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Primera jornada: empezá en Geku, siguiendo la recomendación de Jingu, y dejá tiempo para recorrer sus caminos. Después trasladate a Naiku y cruzá el puente Uji sin apurar el tramo de aproximación. Organizá la comida y las compras en Oharai-machi y Okage Yokocho cuando sus negocios estén abiertos, manteniendo separado ese horario del de los santuarios.",
+    "Segunda jornada: visitá Kawasaki y, si te interesa y está abierto, el Shoninkan. Prepará después una conexión a Futami para recorrer el entorno del santuario y contemplar Meoto Iwa con luz suficiente. Si el museo cierra el día que elegiste, cambiá el orden o limitate al barrio, sin confundir paseo exterior con visita interior.",
+    "Con un solo día, priorizá Geku, Naiku y Oharai-machi. Sumá la costa únicamente si tus conexiones permiten una visita tranquila y un regreso comprobado. Es preferible dejar Kawasaki o Futami para otra ocasión a reducir las cinco paradas a fotografías apresuradas; durante fechas festivas, revisá también los avisos de horarios y circulación."
+  ],
+  "faq": [
+    {
+      "question": "¿Geku y Naiku son el mismo lugar?",
+      "answer": "No. Son recintos distintos dentro de Jingu, dedicados a deidades diferentes. La administración recomienda empezar por Geku y continuar hacia Naiku. Prepará el traslado entre ambos en vez de asumir que todos sus edificios comparten una misma entrada."
+    },
+    {
+      "question": "¿A qué hora abre Ise Jingu en diciembre?",
+      "answer": "El horario ordinario oficial de octubre a diciembre es de 05:00 a 17:00. El operador advierte que durante Año Nuevo puede haber cambios. Consultá los avisos actuales si tu visita coincide con ese periodo."
+    },
+    {
+      "question": "¿Okage Yokocho abre igual de temprano?",
+      "answer": "No. El operador publica 09:30–17:00 de noviembre a febrero. Podés visitar antes el santuario, pero no contar con tiendas y restaurantes abiertos a las cinco. La entrada a la zona comercial es gratuita; los consumos son aparte."
+    },
+    {
+      "question": "¿Siempre se ve el amanecer entre las rocas Meoto Iwa?",
+      "answer": "No. La posición del sol cambia a lo largo del año y la ficha oficial destaca la alineación del solsticio de verano. No tomes una fotografía de ese fenómeno como garantía para diciembre ni para cualquier otro día."
+    },
+    {
+      "question": "¿Se puede fotografiar todo el santuario?",
+      "answer": "No. Jingu prohíbe fotografías en el área de oración y sus patios principales no están abiertos al público. Atendé las señales y al personal. Las imágenes documentales de esta guía no habilitan accesos ni nuevas sesiones fotográficas."
+    },
+    {
+      "question": "¿Vale la pena Kawasaki si el museo está cerrado?",
+      "answer": "El barrio conserva una historia comercial que puede interesarte por sí misma, pero es una experiencia distinta de entrar al Shoninkan. La ficha regional publica cierre del museo los martes; confirmá sus condiciones si el interior es tu motivo principal."
+    }
+  ],
+  "conclusion": "Ise se entiende mejor separando oración, paseo comercial, patrimonio mercantil y costa. Elegí el ritmo que permita respetar los recintos y disfrutar cada sector, comprobá conexiones y avisos festivos y no hagas depender el viaje de una sola fotografía o alineación solar.",
+  "publishedAt": "2026-12-11T17:21:40.287Z",
+  "updatedAt": "2026-12-11T17:21:40.287Z"
+}

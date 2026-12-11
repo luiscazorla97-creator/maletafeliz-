@@ -1,0 +1,223 @@
+{
+  "id": "xalapa",
+  "destinationId": "xalapa",
+  "locale": "es",
+  "intent": "xalapa-first-visit-five-history-and-culture-places",
+  "status": "published",
+  "title": "Qué ver en Xalapa: 5 lugares entre museos, parques y el centro",
+  "slug": "que-ver-en-xalapa-5-lugares",
+  "description": "Qué ver en Xalapa: MAX, Parque Juárez, catedral, Los Tecajetes y Los Lagos, con ruta, entradas verificadas y consejos para organizar la visita.",
+  "keyword": "qué ver en Xalapa",
+  "relatedQueries": [
+    "lugares turísticos de Xalapa",
+    "Museo de Antropología de Xalapa horario",
+    "Xalapa parques y centro histórico"
+  ],
+  "coverImageId": "d11-xa-cathedral-photo",
+  "relatedIds": [
+    "veracruz",
+    "puebla"
+  ],
+  "sources": [
+    {
+      "id": "d11-xa-cathedral",
+      "url": "https://veracruz.mx/atractivo.php?idnota=1023",
+      "title": "Catedral metropolitana de Xalapa — Veracruz tourism",
+      "accessedAt": "2026-12-11T17:09:03.448Z",
+      "evidenceFile": "content/research/d11-xa-cathedral.json"
+    },
+    {
+      "id": "d11-xa-city",
+      "url": "https://veracruz.mx/destino.php?Municipio=87",
+      "title": "Xalapa — portal turístico de Veracruz",
+      "accessedAt": "2026-12-11T17:07:41.093Z",
+      "evidenceFile": "content/research/d11-xa-city.json"
+    },
+    {
+      "id": "d11-xa-history",
+      "url": "https://www.uv.mx/max/coleccion/historia-del-max/",
+      "title": "Historia del Museo de Antropología de Xalapa — UV",
+      "accessedAt": "2026-12-11T17:12:17.824Z",
+      "evidenceFile": "content/research/d11-xa-history.json"
+    },
+    {
+      "id": "d11-xa-lagos",
+      "url": "https://veracruz.mx/atractivo.php?idnota=1026",
+      "title": "Los Lagos — Veracruz tourism",
+      "accessedAt": "2026-12-11T17:09:03.756Z",
+      "evidenceFile": "content/research/d11-xa-lagos.json"
+    },
+    {
+      "id": "d11-xa-museum",
+      "url": "https://www.uv.mx/max/",
+      "title": "Museo de Antropología de Xalapa — Universidad Veracruzana",
+      "accessedAt": "2026-12-11T17:05:27.774Z",
+      "evidenceFile": "content/research/d11-xa-museum.json"
+    },
+    {
+      "id": "d11-xa-tecajetes",
+      "url": "https://veracruz.mx/atractivo.php?idnota=1417",
+      "title": "Parque Los Tecajetes — Veracruz tourism",
+      "accessedAt": "2026-12-11T17:09:04.099Z",
+      "evidenceFile": "content/research/d11-xa-tecajetes.json"
+    }
+  ],
+  "intro": [
+    "Xalapa se disfruta mejor cuando combinás arqueología, ciudad y vegetación. Para una primera visita, estos cinco lugares dan una estructura clara: el Museo de Antropología de Xalapa, Parque Juárez, la Catedral Metropolitana, Los Tecajetes y el Paseo de Los Lagos. La selección propone experiencias diferentes sin presentar cada esquina como un imprescindible ni atribuirle una popularidad que no medimos.",
+    "Esta es una guía de la capital del estado de Veracruz, no de la ciudad portuaria. Te ayuda a decidir qué reservar primero en la agenda, qué paseos agrupar y qué datos conviene confirmar antes de salir. Las fuentes oficiales y universitarias se consultaron el 11 de diciembre de 2026; las fotografías incluyen su fecha de archivo para distinguir el lugar documentado de sus condiciones actuales."
+  ],
+  "quickFacts": [
+    {
+      "label": "Dónde",
+      "value": "Xalapa, capital del estado de Veracruz, México."
+    },
+    {
+      "label": "Prioridad cultural",
+      "value": "MAX: martes a domingo, 09:00–17:00 según su web."
+    },
+    {
+      "label": "Ruta flexible",
+      "value": "Centro histórico más museo y uno o dos paseos verdes."
+    },
+    {
+      "label": "Equipaje útil",
+      "value": "Calzado con agarre, capa de lluvia y abrigo ligero según el pronóstico."
+    }
+  ],
+  "sections": [
+    {
+      "id": "max",
+      "kind": "place",
+      "heading": "1. Museo de Antropología de Xalapa: entender Veracruz antes de recorrerlo",
+      "paragraphs": [
+        "El Museo de Antropología de Xalapa, conocido como MAX, es la visita que conviene fijar primero en la agenda. Pertenece a la Universidad Veracruzana y se encuentra en la avenida Xalapa, fuera del pequeño circuito de la catedral y el Parque Juárez. Reservale una parte amplia de la mañana: entrar sólo para fotografiar una cabeza olmeca deja afuera buena parte de lo que explica el museo.",
+        "La distribución de la colección ayuda a leer el territorio veracruzano. El recorrido pasa de los vestigios olmecas del sur a las culturas del centro y termina con la colección huasteca del norte. En lugar de tratar todo como una única civilización, compará materiales, formas y funciones a medida que avanzás por las salas y los patios. Es una manera concreta de preparar una futura visita arqueológica sin confundir el museo con un yacimiento.",
+        "La web del MAX publica apertura de martes a domingo, de 09:00 a 17:00, y entrada general de 70 MXN. Estudiantes, maestros e INAPAM tienen tarifa publicada de 30 MXN; confirmá la acreditación aplicable. La audioguía en español o inglés cuesta otros 60 MXN. Son datos consultados el 11 de diciembre de 2026: revisá avisos especiales antes de salir y consultá por separado cualquier visita guiada."
+      ],
+      "sourceIds": [
+        "d11-xa-museum",
+        "d11-xa-history"
+      ],
+      "imageId": "d11-xa-museum-photo"
+    },
+    {
+      "id": "juarez",
+      "kind": "place",
+      "heading": "2. Parque Juárez: una pausa para orientarse en el centro",
+      "paragraphs": [
+        "El Parque Juárez permite cambiar las salas del museo por la vida cotidiana del centro histórico. El portal turístico de Veracruz lo incluye entre los espacios destacados de Xalapa. Acercate con un plan sencillo: caminar sin apuro, ubicar los accesos que te sirven y hacer una pausa antes de continuar hacia la catedral. No hace falta convertir cada parada en una actividad con entrada y horario.",
+        "Fijate en los árboles y los monumentos, además de usar el parque como lugar de paso. La fotografía documental de esta guía muestra el busto de Juan de la Luz Enríquez entre la vegetación; no es un retrato de Benito Juárez, pese al nombre del parque. Identificar lo que estás mirando aporta más a la visita que acumular fotos sin contexto.",
+        "Organizá este tramo junto con la catedral para evitar viajes repetidos al centro. Xalapa tiene relieve irregular, de modo que una distancia corta en el mapa no equivale necesariamente a un paseo llano. Si viajás con cochecito o necesitás una ruta sin escalones, revisá el acceso concreto que vas a usar antes de comprometer todo el recorrido."
+      ],
+      "sourceIds": [
+        "d11-xa-city"
+      ],
+      "imageId": "d11-xa-juarez-photo"
+    },
+    {
+      "id": "cathedral",
+      "kind": "place",
+      "heading": "3. Catedral Metropolitana: mirar una arquitectura que cambió con la ciudad",
+      "paragraphs": [
+        "La Catedral Metropolitana, dedicada a la Purísima Concepción, está en la esquina de Enríquez y Revolución y es sede de la Arquidiócesis de Xalapa. Es una buena parada para observar el centro sin sumar otro traslado largo. Empezá por su exterior y compará el volumen de la fachada con la torre: el portal oficial destaca que el templo ha tenido un solo campanario.",
+        "La historia del edificio incluye numerosas modificaciones y elementos barrocos conservados. Por eso conviene leerlo como una construcción transformada a lo largo del tiempo y no como un bloque intacto de una sola época. La foto de mayo de 2026 permite reconocer la fachada y la escalinata, pero una imagen de archivo no confirma obras, accesos ni actividades del día de tu visita.",
+        "El interior es un espacio religioso en uso. Si está accesible y la actividad lo permite, entrá con discreción; si hay una celebración, priorizá el respeto a quienes participan. No se ha confirmado aquí un horario turístico independiente ni una tarifa de visita, así que el itinerario funciona también limitándote al exterior. Consultá las indicaciones locales antes de hacer fotografías dentro."
+      ],
+      "sourceIds": [
+        "d11-xa-cathedral"
+      ],
+      "imageId": "d11-xa-cathedral-photo"
+    },
+    {
+      "id": "tecajetes",
+      "kind": "place",
+      "heading": "4. Los Tecajetes: un parque dentro de una barranca",
+      "paragraphs": [
+        "Los Tecajetes ofrece un paisaje distinto al del parque central. El portal de turismo explica que está construido en la barranca del mismo nombre y relaciona su denominación náhuatl con un «cajete de piedra». La combinación de vegetación, senderos y agua le da sentido a la visita: no es solamente otra plaza con árboles para completar una lista.",
+        "Entre los elementos que describe la ficha oficial hay juegos infantiles y un estanque con peces. Podés organizar un paseo atento al trazado del parque y a cómo cambia el nivel del terreno, dejando margen para descansar. Si vas en familia, mirá primero las condiciones reales de las instalaciones y acordá un punto de encuentro; la existencia de una zona de juegos no certifica que cada aparato esté disponible.",
+        "Llevá calzado con agarre y ajustá el paseo si llueve. El carácter de barranca hace especialmente importante revisar pendientes, superficies y accesos cuando hay necesidades de movilidad. No contamos con un horario o tarifa actuales comprobados para publicar: consultalos localmente y elegí un tramo con luz. La fotografía de 2011 documenta el lugar, no el estado presente de cada sendero."
+      ],
+      "sourceIds": [
+        "d11-xa-tecajetes",
+        "d11-xa-city"
+      ],
+      "imageId": "d11-xa-tecajetes-photo"
+    },
+    {
+      "id": "lagos",
+      "kind": "place",
+      "heading": "5. Paseo de Los Lagos: cerrar la ruta junto al agua",
+      "paragraphs": [
+        "El Paseo de Los Lagos es un conjunto de tres lagos artificiales rodeados de jardines, andadores y una zona arbolada. La ficha de Veracruz lo sitúa junto a la zona universitaria, el Estadio Olímpico de Xalapa y el Centro Cultural Los Lagos. Esa relación con la ciudad universitaria permite entenderlo como un paseo urbano, no como una excursión a un lago remoto.",
+        "La propuesta es recorrer las orillas por los pasos habilitados y observar cómo cambian las perspectivas del agua y las construcciones. Si te queda poca energía, elegí un sector en vez de intentar rodear todo el conjunto. Este lugar complementa Los Tecajetes: allí domina la barranca y aquí el recorrido abierto junto a los lagos. No hace falta repetir el mismo tipo de paseo para que ambas visitas tengan sentido.",
+        "No planifiques baño, alquiler de embarcaciones o un espectáculo a una hora concreta a partir de esta guía: no hemos verificado esos servicios. Tampoco damos por vigente un programa de talleres de fin de semana. Para terminar con calma, elegí un horario con luz, verificá el camino de regreso y mantenete en los espacios destinados al paseo."
+      ],
+      "sourceIds": [
+        "d11-xa-lagos"
+      ],
+      "imageId": "d11-xa-lagos-photo"
+    },
+    {
+      "id": "organizar",
+      "kind": "practical",
+      "heading": "Cómo organizar la visita: centro, museo y espacios verdes",
+      "paragraphs": [
+        "La respuesta rápida a qué ver en Xalapa es combinar el MAX con el centro histórico y elegir al menos un paseo verde. Para una sola jornada, priorizá el museo, Parque Juárez y la catedral; añadí Los Tecajetes o Los Lagos según el tiempo y tus intereses. Para desarrollar los cinco lugares con pausas, repartirlos en dos jornadas deja un ritmo más cómodo sin convertir cada día en una carrera.",
+        "No traces una única caminata larga suponiendo que todo queda al lado. El museo está en su propio sector y los parques requieren decidir accesos y enlaces. Consultá un mapa actualizado y el transporte disponible el día del viaje; esta guía no fija recorridos de autobús, tarifas de taxi ni tiempos de tránsito que no se hayan comprobado. Guardá los nombres y direcciones antes de salir, especialmente si dependés de conectividad móvil.",
+        "Si llegás un lunes, reorganizá el plan alrededor del centro y los paseos que encuentres habilitados: el horario ordinario publicado del MAX empieza el martes. Para una estancia más amplia podés continuar con las guías de Veracruz y Puebla enlazadas al final. Son otros destinos, con traslados que hay que preparar por separado, no paradas caminables de esta ruta."
+      ],
+      "sourceIds": [
+        "d11-xa-city",
+        "d11-xa-museum"
+      ]
+    },
+    {
+      "id": "clima",
+      "kind": "practical",
+      "heading": "Clima, equipaje y presupuesto sin sorpresas",
+      "paragraphs": [
+        "Xalapa es la capital del estado de Veracruz y el portal oficial la sitúa aproximadamente a 1.460 metros de altitud, con clima templado húmedo. No prepares la misma mochila que para una jornada de playa en el puerto de Veracruz. Revisá el pronóstico para las fechas concretas, llevá una capa para la lluvia y ropa que puedas combinar según cambie la temperatura.",
+        "Los días húmedos no invalidan el viaje: sirven para dar más espacio al museo y menos a los recorridos exteriores. Con tiempo seco podés repartir mejor las pausas en los parques. Evitá depender de una vista lejana o de un cielo despejado para que la visita valga la pena; una descripción general del clima no garantiza visibilidad ni ausencia de lluvia.",
+        "Como referencia comprobada, una entrada general del MAX más una audioguía suma 130 MXN por persona: 70 más 60. Es una cuenta orientativa de esos dos conceptos, no un pase urbano. Sumá aparte comida, transportes y cualquier servicio adicional. No asignamos precios ni gratuidad a otros lugares cuando su ficha consultada no confirma las condiciones actuales."
+      ],
+      "sourceIds": [
+        "d11-xa-city",
+        "d11-xa-museum"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Primera jornada: empezá por el MAX en uno de sus días ordinarios de apertura. Leé la colección por regiones y dejá tiempo para los patios antes de trasladarte al centro. Después de comer, combiná Parque Juárez y el exterior de la catedral. Si te interesa entrar al templo, adaptá ese momento a las actividades religiosas y a las indicaciones del lugar.",
+    "Segunda jornada: dedicá un tramo de la mañana a Los Tecajetes, con descansos según el relieve y el tiempo. Dejá el Paseo de Los Lagos para otro momento con luz, sin imponer una caminata continua entre ambos. Una parada para comer y un traslado organizado pueden aportar más al día que añadir visitas a último momento.",
+    "Si sólo disponés de un día, reducí la ruta en lugar de recortar todas las visitas a unos minutos. Conservá el museo y el centro, y elegí un único parque. Si hay lluvia persistente, extendé el tramo cultural y dejá los paseos exteriores para una oportunidad más favorable; revisá también cierres o avisos especiales antes de tomar el transporte."
+  ],
+  "faq": [
+    {
+      "question": "¿Xalapa y Veracruz son la misma ciudad?",
+      "answer": "No. Xalapa es la capital del estado y está en el interior; Veracruz es otra ciudad, en la costa. Esta guía se concentra en Xalapa. Para combinar ambas, prepará alojamiento y transporte como etapas diferentes."
+    },
+    {
+      "question": "¿Cuál es la visita principal si tengo pocas horas?",
+      "answer": "Si te interesa la historia prehispánica, priorizá el MAX y consultá primero su día de apertura. Si sólo podés quedarte en el centro, combiná Parque Juárez y el exterior de la catedral sin prometer una visita interior fuera de su actividad real."
+    },
+    {
+      "question": "¿Cuánto cuesta entrar al MAX?",
+      "answer": "La web universitaria publica entrada general de 70 MXN, tarifa de 30 MXN para estudiantes, maestros e INAPAM y audioguía de 60 MXN aparte. Confirmá acreditaciones, avisos y condiciones de grupos antes de comprar o reservar."
+    },
+    {
+      "question": "¿Se puede visitar el MAX un lunes?",
+      "answer": "El horario ordinario consultado es de martes a domingo, de 09:00 a 17:00. No planifiques una entrada el lunes sin confirmación específica del museo; las horas de oficina no equivalen a apertura de salas."
+    },
+    {
+      "question": "¿Cuál de los dos paseos verdes elijo?",
+      "answer": "Los Tecajetes permite recorrer un entorno de barranca con vegetación y estanques; Los Lagos ofrece un conjunto de tres lagos y andadores. Elegí según accesos, tiempo y movilidad, sin asumir que todos los senderos tienen las mismas condiciones."
+    },
+    {
+      "question": "¿Hace falta coche para seguir la guía?",
+      "answer": "No planteamos el coche como requisito para cada visita, pero tampoco todo queda en un mismo paseo. Agrupá el centro, consultá transporte actualizado para el museo y los parques y evitá fijar tiempos de traslado sin revisar el tráfico del día."
+    }
+  ],
+  "conclusion": "Xalapa ofrece una primera visita equilibrada cuando el museo aporta contexto y los paseos permiten conocer el ritmo de la ciudad. Elegí el recorrido que puedas disfrutar con tiempo, verificá la apertura del MAX y dejá margen para el clima y el relieve.",
+  "publishedAt": "2026-12-11T17:21:40.287Z",
+  "updatedAt": "2026-12-11T17:21:40.287Z"
+}

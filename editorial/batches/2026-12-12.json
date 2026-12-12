@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-12",
+  "timeZone": "America/New_York",
+  "createdAt": "2026-12-12T17:07:36.479Z",
+  "status": "reserved-not-generated",
+  "topicIds": [
+    "modena",
+    "richmond-virginia"
+  ],
+  "requestedCount": 2,
+  "publishedCount": 0,
+  "errors": [],
+  "execution": {
+    "executionId": "3c86f805-ddd0-4ef3-a4f8-ffb720928d9a",
+    "status": "active",
+    "heartbeatAt": "2026-12-12T17:07:36.512992+00:00",
+    "leaseUntil": "2026-12-12T23:07:36.512992+00:00"
+  },
+  "dailyCensus": {
+    "date": "2026-12-12",
+    "timeZone": "America/New_York",
+    "priorVerifiedUniqueOriginals": 0,
+    "authorizedTarget": 2,
+    "checkedAllBatchesAndManualReceipts": true
+  }
+}

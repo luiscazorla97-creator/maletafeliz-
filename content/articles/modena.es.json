@@ -1,0 +1,243 @@
+{
+  "id": "modena",
+  "destinationId": "modena",
+  "locale": "es",
+  "intent": "modena-first-visit-five-history-and-culture-places",
+  "status": "published",
+  "title": "Qué ver en Módena: 5 lugares entre el Duomo y Ferrari",
+  "slug": "que-ver-en-modena-5-lugares",
+  "description": "Qué ver en Módena: Duomo, Ghirlandina, Galleria Estense, Palazzo Ducale y Museo Enzo Ferrari, con reservas, entradas y una ruta práctica.",
+  "keyword": "qué ver en Módena",
+  "relatedQueries": [
+    "lugares turísticos de Módena",
+    "Ghirlandina reservar entrada",
+    "Museo Enzo Ferrari Módena o Maranello"
+  ],
+  "coverImageId": "d12-mo-duomo-photo",
+  "relatedIds": [
+    "bologna",
+    "parma",
+    "ferrara"
+  ],
+  "sources": [
+    {
+      "id": "d12-mo-cathedral",
+      "url": "https://www.visitmodena.it/en/discover-modena/art-and-culture/churches-and-religious-buildings/modena/the-cathedral",
+      "title": "Modena Cathedral — official tourism",
+      "accessedAt": "2026-12-12T17:11:07.686Z",
+      "evidenceFile": "content/research/d12-mo-cathedral.json"
+    },
+    {
+      "id": "d12-mo-ferrari-tickets",
+      "url": "https://www.ferrari.com/en-EN/museums/ferrari-museums-visit-tickets-packages",
+      "title": "Ferrari Museums official tickets and visiting information",
+      "accessedAt": "2026-12-12T17:09:57.697Z",
+      "evidenceFile": "content/research/d12-mo-ferrari-tickets.json"
+    },
+    {
+      "id": "d12-mo-ferrari",
+      "url": "https://www.ferrari.com/en-EN/museums/enzo-ferrari-modena",
+      "title": "Museo Enzo Ferrari Modena official",
+      "accessedAt": "2026-12-12T17:05:46.215Z",
+      "evidenceFile": "content/research/d12-mo-ferrari.json"
+    },
+    {
+      "id": "d12-mo-gallery",
+      "url": "https://gallerie-estensi.beniculturali.it/galleria-estense-modena/",
+      "title": "Galleria Estense Modena official",
+      "accessedAt": "2026-12-12T17:06:52.539Z",
+      "evidenceFile": "content/research/d12-mo-gallery.json"
+    },
+    {
+      "id": "d12-mo-palace",
+      "url": "https://www.visitmodena.it/en/discover-modena/art-and-culture/historic-buildings-and-castles/ducal-palace-military-academy",
+      "title": "Modena Ducal Palace — official tourism",
+      "accessedAt": "2026-12-12T17:10:37.420Z",
+      "evidenceFile": "content/research/d12-mo-palace.json"
+    },
+    {
+      "id": "d12-mo-tower",
+      "url": "https://www.visitmodena.it/en/activities/book-your-admission-hour-to-the-torre-ghirlandina",
+      "title": "Torre Ghirlandina admission booking",
+      "accessedAt": "2026-12-12T17:06:47.893Z",
+      "evidenceFile": "content/research/d12-mo-tower.json"
+    },
+    {
+      "id": "d12-mo-transport",
+      "url": "https://www.visitmodena.it/en/plan-the-trip/getting-around-modena",
+      "title": "Getting around Modena — official tourism",
+      "accessedAt": "2026-12-12T17:09:57.006Z",
+      "evidenceFile": "content/research/d12-mo-transport.json"
+    },
+    {
+      "id": "d12-mo-unesco",
+      "url": "https://www.visitmodena.it/en/discover-modena/art-and-culture/modena-unesco-site",
+      "title": "Modena UNESCO site — official tourism",
+      "accessedAt": "2026-12-12T17:09:55.522Z",
+      "evidenceFile": "content/research/d12-mo-unesco.json"
+    }
+  ],
+  "intro": [
+    "Módena permite reunir arquitectura románica, patrimonio de los Este y cultura del automóvil en una misma visita. Para una primera aproximación, estos cinco lugares aportan perspectivas diferentes: el Duomo, la Ghirlandina, la Galleria Estense, el Palazzo Ducale y el Museo Enzo Ferrari. La clave para disfrutarlos es distinguir lo que se recorre libremente de lo que necesita una hora reservada.",
+    "Esta guía se concentra en la ciudad de Módena, en Emilia-Romaña. Las fuentes de turismo y de los propios museos se consultaron el 12 de diciembre de 2026. Encontrarás datos para elegir entradas, ordenar las visitas y evitar confusiones entre edificios o museos con nombres parecidos. Las fotografías son documentales y conservan sus fechas de archivo."
+  ],
+  "quickFacts": [
+    {
+      "label": "Dónde",
+      "value": "Módena, Emilia-Romaña, Italia."
+    },
+    {
+      "label": "Reserva principal",
+      "value": "Ghirlandina: turno anticipado obligatorio."
+    },
+    {
+      "label": "Para caminar",
+      "value": "Duomo, torre, plazas y museos del casco histórico, con un bloque separado para Ferrari."
+    },
+    {
+      "label": "Visita de fin de semana",
+      "value": "Interior del Palazzo Ducale mediante visita guiada reservada."
+    }
+  ],
+  "sections": [
+    {
+      "id": "duomo",
+      "kind": "place",
+      "heading": "1. Duomo de Módena: leer la ciudad en la piedra",
+      "paragraphs": [
+        "La primera piedra del Duomo se colocó el 9 de junio de 1099. La arquitectura de Lanfranco y la escultura de Wiligelmo explican buena parte de su interés: detenete en la fachada para reconocer cómo los relieves del Génesis convierten la piedra en una narración. La escala del rosetón y del portal se entiende mejor observando el conjunto antes de acercarse a los detalles.",
+        "La catedral forma parte, junto con la Ghirlandina y Piazza Grande, del conjunto inscrito como Patrimonio Mundial en 1997. Rodear el exterior permite comparar los accesos: la Porta dei Principi mira hacia la plaza y la Porta della Pescheria está del lado de la torre. En el interior, la disposición del presbiterio elevado y la cripta añade otra lectura del edificio. Es un templo activo y las celebraciones tienen prioridad sobre las visitas.",
+        "La entrada general es gratuita. La ficha turística publica visitas de martes a sábado de 10:00 a 17:00; los lunes, de 10:00 a 12:30 y de 15:30 a 17:00; los domingos, de 13:30 a 16:30. La ruta específica del presbiterio y la sacristía cuesta 3 euros, cierra los lunes y no es accesible para personas con dificultades motoras. Consultá avisos religiosos o especiales antes de organizar una entrada interior."
+      ],
+      "sourceIds": [
+        "d12-mo-cathedral",
+        "d12-mo-unesco"
+      ],
+      "imageId": "d12-mo-duomo-photo"
+    },
+    {
+      "id": "tower",
+      "kind": "place",
+      "heading": "2. Ghirlandina: una subida con reserva y unos 200 escalones",
+      "paragraphs": [
+        "La Ghirlandina es la torre que acompaña al Duomo, pero subir requiere una organización propia. La visita llega hasta la Sala dei Torresani, no hasta el punto más alto de la construcción. Además del panorama, fijate en la relación entre torre, catedral y plaza: mirar el conjunto desde otra altura ayuda a comprender su papel dentro de la ciudad medieval.",
+        "La reserva anticipada es obligatoria, con un máximo publicado de 25 personas por turno. La entrada ordinaria cuesta 6 euros. La web permite reservar cantidad de plazas y horario sin pagar por internet; el pago se realiza en la taquilla el día de la visita. Esperá la confirmación del turno y no interpretes un simple pedido de información como una reserva aceptada.",
+        "Hay aproximadamente 200 escalones y no es una opción accesible para sillas de ruedas o personas con dificultades para caminar. Los menores de 18 años deben ir acompañados. De octubre a marzo, la apertura general es de 09:30 a 18:00, con turnos concretos de admisión; de abril a septiembre se amplía hasta las 19:00. Cierra en Navidad y la mañana del 1 de enero. Elegí el turno antes de encajar las otras visitas del día."
+      ],
+      "sourceIds": [
+        "d12-mo-tower",
+        "d12-mo-unesco"
+      ],
+      "imageId": "d12-mo-tower-photo"
+    },
+    {
+      "id": "gallery",
+      "kind": "place",
+      "heading": "3. Galleria Estense: el arte de una corte en el Palazzo dei Musei",
+      "paragraphs": [
+        "La Galleria Estense ocupa la cuarta planta del Palazzo dei Musei, en Largo Porta Sant’Agostino. La colección reunida por los Este permite cambiar la arquitectura de las plazas por pintura, escultura y objetos de una corte. Entre las obras que destaca el museo están el retrato de Francesco I d’Este de Velázquez y el busto del mismo duque realizado por Bernini: comparar ambos medios ofrece una manera concreta de mirar la representación del poder.",
+        "La entrada ordinaria publicada es de 8 euros. La galería abre de martes a domingo; la apertura indicada de martes a sábado es a las 08:30, y domingos y festivos se publica 10:00–18:00. Comprobá el cierre del día y dejá margen: el último acceso es media hora antes de cerrar. La información consultada confirma cierre el 25 de diciembre y el 1 de enero de 2027.",
+        "Para acceso sin barreras, el museo indica una entrada en Viale Vittorio Veneto 5 y ascensor hasta la cuarta planta, con apoyo del personal. La foto de esta guía muestra el edificio exterior que alberga la colección. Si comparás entradas, prestá atención al nombre completo: el combinado de Galleria Estense y Palazzo Ducale de Sassuolo se refiere a otra localidad, no al palacio de la Academia Militar de Módena."
+      ],
+      "sourceIds": [
+        "d12-mo-gallery"
+      ],
+      "imageId": "d12-mo-gallery-photo"
+    },
+    {
+      "id": "palace",
+      "kind": "place",
+      "heading": "4. Palazzo Ducale y Piazza Roma: de residencia de los Este a academia militar",
+      "paragraphs": [
+        "El Palazzo Ducale cambia la escala de la visita. Su construcción comenzó en 1634, con diseño de Bartolomeo Avanzini, y fue residencia de la corte de los Este durante más de dos siglos. Desde Piazza Roma podés observar la fachada barroca, sus cuerpos elevados y la distribución de ventanas y estatuas. La fotografía de septiembre de 2022 documenta también un reflejo en la plaza, sin garantizar las mismas condiciones durante tu viaje.",
+        "Actualmente es sede de la Academia Militar. El paseo exterior y la visita interior son experiencias diferentes: para entrar, la oficina turística organiza recorridos guiados los sábados y domingos, con reserva previa. El itinerario anunciado incluye dependencias históricas y el museo de la Academia, pero no supone acceso libre a toda una institución en funcionamiento.",
+        "La tarifa ordinaria publicada es de 10 euros. La mayoría de los recorridos se hacen en italiano; las opciones en inglés dependen de solicitud, disponibilidad y un mínimo de participantes. Confirmá idioma y plaza antes de construir el fin de semana alrededor de esta visita. Si no conseguís turno, la observación exterior de Piazza Roma permite mantener la parada sin prometer una entrada que no tenés."
+      ],
+      "sourceIds": [
+        "d12-mo-palace"
+      ],
+      "imageId": "d12-mo-palace-photo"
+    },
+    {
+      "id": "ferrari",
+      "kind": "place",
+      "heading": "5. Museo Enzo Ferrari: reservar un bloque para el patrimonio del motor",
+      "paragraphs": [
+        "El Museo Enzo Ferrari de esta guía está en Módena, en Via Paolo Ferrari 85. Reúne la casa donde nació Enzo Ferrari en 1898 y un pabellón contemporáneo de cubierta amarilla, vinculado al estudio Future Systems y a Jan Kaplický. El museo abrió en 2012. El interés está tanto en el relato biográfico y los vehículos como en el contraste arquitectónico entre la casa y el espacio expositivo.",
+        "La selección de automóviles y exposiciones puede cambiar. En lugar de depender de un modelo concreto, prepará una visita al conjunto y consultá la muestra vigente si hay un vehículo que sea imprescindible para vos. El operador publica que el museo es accesible y dispone de sillas de ruedas plegables. La imagen de archivo elegida muestra su acceso exterior; no pretende documentar la exposición actual.",
+        "Al comprar, seleccioná el museo de Módena y tu fecha. La página oficial indica último acceso a las 17:15 de noviembre a marzo y a las 18:15 de abril a octubre: son horas de última entrada, no el cierre del museo. El museo Ferrari de Maranello es otro destino. Si elegís un combinado, ambas visitas deben hacerse dentro de 48 horas; comprobá por separado traslados y condiciones, sin dar por incluido un transporte."
+      ],
+      "sourceIds": [
+        "d12-mo-ferrari",
+        "d12-mo-ferrari-tickets"
+      ],
+      "imageId": "d12-mo-ferrari-photo"
+    },
+    {
+      "id": "route",
+      "kind": "practical",
+      "heading": "Cómo unir el centro y los museos",
+      "paragraphs": [
+        "Para organizar qué ver en Módena, fijá primero las visitas con turno: la Ghirlandina y, si te interesa, el interior del Palazzo Ducale. Después podés ordenar el Duomo, la Galleria Estense y las pausas según los horarios religiosos y de museo. El centro histórico se presta al recorrido a pie; el mapa oficial Metrominuto ayuda a comparar distancias sin convertir todo en una estimación improvisada.",
+        "El Museo Enzo Ferrari merece su propio bloque fuera del pequeño circuito Duomo–torre. Consultá el plano antes de decidir si encaja mejor al llegar, al salir o en una jornada aparte. Las guías relacionadas de Bolonia, Parma y Ferrara permiten ampliar una ruta por Emilia-Romaña, pero cada ciudad necesita su correspondiente traslado y tiempo de visita.",
+        "Si llegás en coche, revisá las zonas de tráfico limitado y los estacionamientos autorizados antes de entrar en el casco histórico. Para autobuses urbanos, la oficina turística remite a SETA. Una regla útil del pago sin contacto es que una misma tarjeta o dispositivo no permite comprar a la vez billetes para varias personas: organizá el pago del grupo y verificá las condiciones del trayecto que realmente vas a hacer."
+      ],
+      "sourceIds": [
+        "d12-mo-transport",
+        "d12-mo-unesco",
+        "d12-mo-ferrari-tickets"
+      ]
+    },
+    {
+      "id": "budget",
+      "kind": "practical",
+      "heading": "Entradas, accesibilidad y qué reservar antes",
+      "paragraphs": [
+        "Un ejemplo de presupuesto para el centro es sumar Ghirlandina y Galleria Estense: 6 más 8 euros, es decir, 14 euros por adulto a tarifa ordinaria. Si añadís la ruta de presbiterio y sacristía del Duomo, otros 3 euros llevan esos tres conceptos a 17. Es una suma de entradas concretas, no un pase urbano; quedarán aparte Ferrari, una posible visita al Palazzo Ducale y otros gastos.",
+        "La elección de interiores cambia según tus necesidades. La subida de la torre exige escalones; la galería dispone de un recorrido con ascensor y acceso indicado para movilidad reducida; el museo Ferrari informa de accesibilidad. No hace falta mantener todas las actividades de la lista si una de ellas no se adapta a tu viaje. Elegir una visita con tiempo suele dar mejor resultado que forzar tres accesos seguidos.",
+        "Para viajes de diciembre, comprobá especialmente Navidad y Año Nuevo. La torre y la galería publican cierres concretos; las visitas a una iglesia pueden verse afectadas por celebraciones, y el palacio depende de turnos guiados. En Ferrari, usá el calendario del museo y las condiciones del billete seleccionado, sin tomar el horario del restaurante o del otro museo como referencia del acceso que compraste."
+      ],
+      "sourceIds": [
+        "d12-mo-tower",
+        "d12-mo-gallery",
+        "d12-mo-cathedral",
+        "d12-mo-palace",
+        "d12-mo-ferrari-tickets"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Primera jornada: empezá por el Duomo en un horario admitido para turistas y combiná el paseo con tu turno confirmado de Ghirlandina. Dejá una pausa para comer antes de continuar a la Galleria Estense o Piazza Roma. Si tenés reserva para el interior del Palazzo Ducale, ajustá el resto alrededor de ese compromiso en vez de intentar improvisarlo sobre la marcha.",
+    "Segunda jornada: dedicá un bloque amplio al Museo Enzo Ferrari. Releé el nombre del museo, la fecha y el último acceso de tu billete antes de salir. Después podés recuperar con calma alguno de los edificios del centro que haya quedado pendiente; si es lunes, recordá que la galería tiene apertura ordinaria de martes a domingo.",
+    "Con una única jornada, elegí una prioridad cultural o de motor. Duomo y torre pueden formar el núcleo del centro, añadiendo la galería si te interesa el arte. Si Ferrari es el motivo principal, reservá primero su bloque y reducí los otros interiores. Las fachadas y plazas permiten completar el paseo sin convertir cada parada en otra entrada con horario."
+  ],
+  "faq": [
+    {
+      "question": "¿Es necesario reservar para subir a la Ghirlandina?",
+      "answer": "Sí. La ficha oficial exige turno anticipado y publica un máximo de 25 personas por franja. La reserva online no requiere pago por internet; la entrada ordinaria de 6 euros se paga en la taquilla el día de la visita."
+    },
+    {
+      "question": "¿La torre tiene ascensor?",
+      "answer": "La información de visita indica aproximadamente 200 escalones y que el recorrido no es accesible para sillas de ruedas o personas con dificultades para caminar. La visita alcanza la Sala dei Torresani, no la punta de la torre."
+    },
+    {
+      "question": "¿Entrar al Duomo es gratuito?",
+      "answer": "La entrada general es gratuita, pero el itinerario específico del presbiterio y la sacristía cuesta 3 euros y tiene condiciones propias. Las visitas turísticas no están permitidas durante celebraciones religiosas y su horario difiere del de apertura para el culto."
+    },
+    {
+      "question": "¿Puedo entrar libremente al Palazzo Ducale?",
+      "answer": "No. Es sede de la Academia Militar y el interior se visita en recorridos guiados de fin de semana con reserva. El exterior desde Piazza Roma puede observarse como parte del paseo urbano. Confirmá el idioma si necesitás una visita en inglés."
+    },
+    {
+      "question": "¿El museo Ferrari de Módena está en Maranello?",
+      "answer": "No. El Museo Enzo Ferrari está en Via Paolo Ferrari 85, Módena. El museo de Maranello es otro establecimiento. El billete combinado exige visitar ambos dentro de 48 horas; revisá por separado el transporte y la fecha elegida."
+    },
+    {
+      "question": "¿La Galleria Estense y el Palazzo Ducale comparten entrada?",
+      "answer": "La galería anuncia un combinado con el Palazzo Ducale de Sassuolo, que es otro edificio en otra localidad. No lo confundas con el Palazzo Ducale de Módena, cuya visita gestiona la oficina turística como recorrido de la Academia Militar."
+    }
+  ],
+  "conclusion": "Módena se aprovecha mejor cuando las reservas sirven de estructura y las plazas conectan el recorrido. Elegí los interiores que más te interesen, comprobá cada nombre y horario y dejá espacio para mirar los detalles de la ciudad entre una visita y la siguiente.",
+  "publishedAt": "2026-12-12T17:29:23.592Z",
+  "updatedAt": "2026-12-12T17:29:23.592Z"
+}

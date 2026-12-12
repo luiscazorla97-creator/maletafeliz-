@@ -1,0 +1,51 @@
+{
+  "id": "d12-mo-transport",
+  "url": "https://www.visitmodena.it/en/plan-the-trip/getting-around-modena",
+  "title": "Getting around Modena — official tourism",
+  "requestedAt": "2026-12-12T17:09:55.540Z",
+  "facts": [
+    {
+      "fact": "Official guidance recommends walking in the centre, using Metrominuto maps, SETA urban buses and rail connections; check ZTL restrictions and parking.",
+      "location": "Walking, traffic restrictions and city transport"
+    },
+    {
+      "fact": "Contactless onboard purchase is for one person per card/device, not simultaneous group tickets. Revalidate on changing buses within applicable validity rules.",
+      "location": "Walking, traffic restrictions and city transport"
+    },
+    {
+      "fact": "Tourism page publishes urban Modena EUR 1.50 single and EUR 4.50 cap after three purchases; no claim those urban fares cover Maranello intercity travel.",
+      "location": "Walking, traffic restrictions and city transport"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-12T17:09:57.006Z",
+  "finalUrl": "https://www.visitmodena.it/en/plan-the-trip/getting-around-modena",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=utf-8",
+  "retryAfter": null,
+  "responseContentSha256": "2f796b6aa4cdd5e5002b04a8ebd658e10e3277ce2c08db26456a4d42aabdcedd",
+  "contentSha256": "afec82a79ea34f55444bccaf80a511fec42dc90739c4f6c129b0e2b07bb7a3ec",
+  "textSha256": "2d7464a68028ee17f72248a66d8c8965784833b2d6790bb03205fce6c1721a7d",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d12/captures/mo-getting-around.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d12/captures/mo-getting-around.txt",
+  "responseBytes": 918027,
+  "success": true,
+  "redactions": [
+    {
+      "format": 1,
+      "count": 1
+    }
+  ],
+  "requestedUrl": "https://www.visitmodena.it/en/plan-the-trip/getting-around-modena",
+  "readExcerpt": {
+    "text": "It is not possible to purchase multiple tickets at the same time with the same payment card.",
+    "location": "Walking, traffic restrictions and city transport"
+  },
+  "reviewer": "Codex /root — selected official sections actually read",
+  "reviewedAt": "2026-12-12T17:17:56.520347+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Checked facts and short excerpt; full sanitized response retained privately.",
+  "evidenceCopyeditedAt": "2026-12-12T17:26:50.526860+00:00",
+  "priorDraftSha256": "f397dc4aa3b276d12ac6001cc584547449b2de11b4bba266fadacea9dc69dd88",
+  "evidenceCopyeditScope": "Readable checked notes; response, URL, date, HTTP, hashes, quote and actual-read evidence unchanged. Prior draft retained privately."
+}

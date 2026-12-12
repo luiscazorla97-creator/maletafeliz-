@@ -1,0 +1,46 @@
+{
+  "id": "d12-mo-ferrari-tickets",
+  "url": "https://www.ferrari.com/en-EN/museums/ferrari-museums-visit-tickets-packages",
+  "title": "Ferrari Museums official tickets and visiting information",
+  "requestedAt": "2026-12-12T17:09:57.015Z",
+  "facts": [
+    {
+      "fact": "Modena museum address: Via Paolo Ferrari 85. Maranello museum address: Via Alfredo Dino Ferrari 43, a different town. Combined admission requires both visits within 48 hours. No included transfer promised.",
+      "location": "Correct museum, ticket conditions and transfers"
+    },
+    {
+      "fact": "Last admission 17:15 November–March and 18:15 April–October; these are not closing times. Date/open-ticket conditions and online fees apply.",
+      "location": "Correct museum, ticket conditions and transfers"
+    },
+    {
+      "fact": "Baseline EUR 27 low/EUR 32 high-season prices occur within a regional-rail discount offer. No specific booking-date Ferrari price asserted in the article. Shuttle services are listed without a verified current fare or frequency.",
+      "location": "Correct museum, ticket conditions and transfers"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-12T17:09:57.697Z",
+  "finalUrl": "https://www.ferrari.com/en-EN/museums/ferrari-museums-visit-tickets-packages",
+  "httpStatus": 200,
+  "contentType": "text/html;charset=utf-8",
+  "retryAfter": null,
+  "responseContentSha256": "89cd7f660f6a9e30071f8000e0f410b666f634224d7f2f07a13a5800bcf94d70",
+  "contentSha256": "89cd7f660f6a9e30071f8000e0f410b666f634224d7f2f07a13a5800bcf94d70",
+  "textSha256": "581d00089dfb341ee62789833019540cdab029bad15bcd3744c8854f1f0c12d7",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d12/captures/mo-ferrari-tickets.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d12/captures/mo-ferrari-tickets.txt",
+  "responseBytes": 172801,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://www.ferrari.com/en-EN/museums/ferrari-museums-visit-tickets-packages",
+  "readExcerpt": {
+    "text": "within the same 48-hour period.",
+    "location": "Correct museum, ticket conditions and transfers"
+  },
+  "reviewer": "Codex /root — selected official sections actually read",
+  "reviewedAt": "2026-12-12T17:17:56.518630+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Checked facts and short excerpt; full sanitized response retained privately.",
+  "evidenceCopyeditedAt": "2026-12-12T17:26:50.526447+00:00",
+  "priorDraftSha256": "5427802fc85c7f94ded1a59c080ee35162a2527909932c148a4d9d7135393ade",
+  "evidenceCopyeditScope": "Readable checked notes; response, URL, date, HTTP, hashes, quote and actual-read evidence unchanged. Prior draft retained privately."
+}

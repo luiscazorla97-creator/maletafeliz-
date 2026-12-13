@@ -2,19 +2,20 @@
   "id": "2026-12-13",
   "timeZone": "America/New_York",
   "createdAt": "2026-12-13T17:03:45.392Z",
-  "status": "reserved-not-generated",
+  "status": "published",
   "topicIds": [
     "monterrey",
     "kagoshima"
   ],
   "requestedCount": 2,
-  "publishedCount": 0,
+  "publishedCount": 2,
   "errors": [],
   "execution": {
     "executionId": "490625b8-04c6-4678-b3fa-0f459d8761d4",
-    "status": "active",
-    "heartbeatAt": "2026-12-13T17:03:45.431286+00:00",
-    "leaseUntil": "2026-12-13T23:03:45.431286+00:00"
+    "status": "completed-verified",
+    "heartbeatAt": "2026-12-13T17:53:25.566Z",
+    "leaseUntil": "2026-12-13T17:53:25.566Z",
+    "completedAt": "2026-12-13T17:53:25.566Z"
   },
   "dailyCensus": {
     "date": "2026-12-13",
@@ -22,5 +23,32 @@
     "priorVerifiedUniqueOriginals": 0,
     "authorizedTarget": 2,
     "checkedAllBatchesAndManualReceipts": true
-  }
+  },
+  "publishedTopicIds": [
+    "monterrey",
+    "kagoshima"
+  ],
+  "verifiedTopicCount": 2,
+  "localizedVersionsPublished": 4,
+  "documentaryPhotosPublished": 10,
+  "optimizedPhotoFiles": 50,
+  "citedSourceDocuments": 16,
+  "publishedCommit": "21890e727d27fa4d0c1a6f248219f3cea509564b",
+  "publiclyVerifiedAt": "2026-12-13T17:53:25.566Z",
+  "firstPublicationNewYorkDate": "2026-12-13",
+  "publicVerification": "editorial/verification/2026-12-13-publication.json",
+  "publicUrls": {
+    "es": [
+      "https://maletafeliz.com/es/guias/que-ver-en-monterrey-5-lugares/",
+      "https://maletafeliz.com/es/guias/que-ver-en-kagoshima-5-lugares/"
+    ],
+    "en": [
+      "https://maletafeliz.com/en/guides/things-to-do-monterrey-5-places/",
+      "https://maletafeliz.com/en/guides/things-to-do-kagoshima-5-places/"
+    ]
+  },
+  "sameDayUniqueVerifiedTopics": [
+    "monterrey",
+    "kagoshima"
+  ]
 }

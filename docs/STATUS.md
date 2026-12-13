@@ -556,3 +556,8 @@ Xalapa y Ise: dos originales y cuatro versiones completas, con 16 fuentes oficia
 ## Dos guías nuevas verificadas: 2026-12-12 — tanda diaria
 
 Módena y Richmond, Virginia: dos originales y cuatro versiones completas, con 16 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 281 originales y 562 versiones. Ambos proyectos Cloudflare completaron `b0fe6f11b051f26531d3099dcfb08a9658ac8d8f`. Sitemap: 1210 URLs. Guías completas en HTML: 562. CI: 1319 pruebas (1184 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-12-publication.json`.
+
+
+## Dos guías nuevas verificadas: 2026-12-13 — tanda diaria
+
+Monterrey y Kagoshima: dos originales y cuatro versiones completas, con 16 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 283 originales y 566 versiones. Ambos proyectos Cloudflare completaron `21890e727d27fa4d0c1a6f248219f3cea509564b`. Sitemap: 1218 URLs. Guías completas en HTML: 566. CI: 1327 pruebas (1192 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-13-publication.json`.

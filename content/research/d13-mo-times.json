@@ -1,0 +1,43 @@
+{
+  "id": "d13-mo-times",
+  "url": "https://www.3museos.com/horarios-y-tarifas/",
+  "title": "Tres Museos hours and tariffs",
+  "requestedAt": "2026-12-13T17:03:05.951Z",
+  "facts": [
+    {
+      "fact": "Tres Museos publishes Tuesday–Saturday 10:00–18:00, Sunday 10:00–20:00, closed Monday; ticket sales stop 15 minutes before closing.",
+      "location": "Museums: opening, tickets and eligibility"
+    },
+    {
+      "fact": "Ordinary admission is 60 Mexican pesos and covers Museo de Historia Mexicana and Museo del Noreste on the same day. Sundays are free. Listed concessions require their stated identification; no universal free Wednesday rule is inferred.",
+      "location": "Museums: opening, tickets and eligibility"
+    },
+    {
+      "fact": "Museo del Palacio has free entry under the same Tuesday–Sunday schedule. Parking and its courtesy conditions are separate from museum admission.",
+      "location": "Museums: opening, tickets and eligibility"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-13T17:03:07.295Z",
+  "finalUrl": "https://www.3museos.com/horarios-y-tarifas/",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "10c37255e2b508ed31a326b4d10617e0bfa135393e2dc505d2ef1e60ab0a838e",
+  "contentSha256": "10c37255e2b508ed31a326b4d10617e0bfa135393e2dc505d2ef1e60ab0a838e",
+  "textSha256": "34cdfdebe8e6385cdda9c6a024c1bde9646379e44eb325e3524451cee74e789b",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d13/captures/d13-mo-times.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d13/captures/d13-mo-times.txt",
+  "responseBytes": 39295,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://www.3museos.com/horarios-y-tarifas/",
+  "readExcerpt": {
+    "text": "Venta de entradas hasta 15 minutos antes del cierre.",
+    "location": "Museums: opening, tickets and eligibility"
+  },
+  "reviewer": "Codex /root — selected official sections actually read",
+  "reviewedAt": "2026-12-13T17:09:10.269108+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Checked facts and short excerpt; complete sanitized response retained privately."
+}

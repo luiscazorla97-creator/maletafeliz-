@@ -1,0 +1,43 @@
+{
+  "id": "d13-ka-cityview",
+  "url": "https://www.kagoshima-yokanavi.jp/en/transportation/10409",
+  "title": "Kagoshima City View buses official",
+  "requestedAt": "2026-12-13T17:02:36.604Z",
+  "facts": [
+    {
+      "fact": "Kagoshima City View links major urban attractions. Published ordinary service has nineteen departures approximately every thirty minutes, 08:30–17:30; traffic and revised timetable may affect travel.",
+      "location": "Municipal loop bus and terminal rule"
+    },
+    {
+      "fact": "Kagoshima-Chuo is the final stop. Continuing after reaching that terminal requires paying again; the guide does not treat a single fare as unlimited circuits.",
+      "location": "Municipal loop bus and terminal rule"
+    },
+    {
+      "fact": "City one-day pass covers municipal City View buses, city trams and city buses. CUTE adds Sakurajima Ferry; tourist information centres sell passes. No private bus or attraction admission is presumed included.",
+      "location": "Municipal loop bus and terminal rule"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-13T17:02:37.333Z",
+  "finalUrl": "https://www.kagoshima-yokanavi.jp/en/transportation/10409",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "1cbaab8b415d1996a62c47b9a473135d7acba3258e2d26081284f40f4d904c7c",
+  "contentSha256": "1cbaab8b415d1996a62c47b9a473135d7acba3258e2d26081284f40f4d904c7c",
+  "textSha256": "6cf61a8b9bd9ae614d49772e125869cb5dce4e461525f8c2b3a78b9e901ee9ba",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d13/captures/d13-ka-cityview.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d13/captures/d13-ka-cityview.txt",
+  "responseBytes": 94563,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://www.kagoshima-yokanavi.jp/en/transportation/10409",
+  "readExcerpt": {
+    "text": "Please note: Kagoshima-Chuo Station is the final stop.",
+    "location": "Municipal loop bus and terminal rule"
+  },
+  "reviewer": "Codex /root — selected official sections actually read",
+  "reviewedAt": "2026-12-13T17:09:10.277416+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Checked facts and short excerpt; complete sanitized response retained privately."
+}

@@ -2,19 +2,20 @@
   "id": "2026-12-14",
   "timeZone": "America/New_York",
   "createdAt": "2026-12-14T17:05:37.482Z",
-  "status": "reserved-not-generated",
+  "status": "published",
   "topicIds": [
     "treviso",
     "raleigh"
   ],
   "requestedCount": 2,
-  "publishedCount": 0,
+  "publishedCount": 2,
   "errors": [],
   "execution": {
     "executionId": "d9a270f6-eb1c-496c-bd5c-c4de2ae9f2b2",
-    "status": "active",
-    "heartbeatAt": "2026-12-14T17:05:37.520748+00:00",
-    "leaseUntil": "2026-12-14T23:05:37.520748+00:00"
+    "status": "completed-verified",
+    "heartbeatAt": "2026-12-14T17:59:11.896Z",
+    "leaseUntil": "2026-12-14T17:59:11.896Z",
+    "completedAt": "2026-12-14T17:59:11.896Z"
   },
   "dailyCensus": {
     "date": "2026-12-14",
@@ -22,5 +23,32 @@
     "priorVerifiedUniqueOriginals": 0,
     "authorizedTarget": 2,
     "checkedAllBatchesAndManualReceipts": true
-  }
+  },
+  "publishedTopicIds": [
+    "treviso",
+    "raleigh"
+  ],
+  "verifiedTopicCount": 2,
+  "localizedVersionsPublished": 4,
+  "documentaryPhotosPublished": 10,
+  "optimizedPhotoFiles": 50,
+  "citedSourceDocuments": 16,
+  "publishedCommit": "55a3f104410063417562c273412b53d4c51215bc",
+  "publiclyVerifiedAt": "2026-12-14T17:59:11.896Z",
+  "firstPublicationNewYorkDate": "2026-12-14",
+  "publicVerification": "editorial/verification/2026-12-14-publication.json",
+  "publicUrls": {
+    "es": [
+      "https://maletafeliz.com/es/guias/que-ver-en-treviso-5-lugares/",
+      "https://maletafeliz.com/es/guias/que-ver-en-raleigh-5-lugares/"
+    ],
+    "en": [
+      "https://maletafeliz.com/en/guides/things-to-do-treviso-5-places/",
+      "https://maletafeliz.com/en/guides/things-to-do-raleigh-5-places/"
+    ]
+  },
+  "sameDayUniqueVerifiedTopics": [
+    "treviso",
+    "raleigh"
+  ]
 }

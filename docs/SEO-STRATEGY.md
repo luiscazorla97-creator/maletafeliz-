@@ -291,3 +291,8 @@ Módena y Richmond, Virginia: dos originales y cuatro versiones completas, con 1
 ## Dos guías nuevas verificadas: 2026-12-13 — tanda diaria
 
 Monterrey y Kagoshima: dos originales y cuatro versiones completas, con 16 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 283 originales y 566 versiones. Ambos proyectos Cloudflare completaron `21890e727d27fa4d0c1a6f248219f3cea509564b`. Sitemap: 1218 URLs. Guías completas en HTML: 566. CI: 1327 pruebas (1192 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-13-publication.json`.
+
+
+## Dos guías nuevas verificadas: 2026-12-14 — tanda diaria
+
+Treviso y Raleigh: dos originales y cuatro versiones completas, con 16 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 285 originales y 570 versiones. Ambos proyectos Cloudflare completaron `55a3f104410063417562c273412b53d4c51215bc`. Sitemap: 1226 URLs. Guías completas en HTML: 570. CI: 1335 pruebas (1200 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-14-publication.json`.

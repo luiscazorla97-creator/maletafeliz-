@@ -1,0 +1,39 @@
+{
+  "id": "d14-ra-pullen-alert",
+  "url": "https://raleighnc.gov/status-alerts/dec-14-holiday-express-update",
+  "title": "Pullen Park dated Holiday Express alert",
+  "requestedAt": "2026-12-14T17:01:39.325Z",
+  "facts": [
+    {
+      "fact": "Requested December 10 alert redirects to the current December 14 Holiday Express update. The December 14 event is postponed to Sunday December 20 because of weather.",
+      "location": "City weather alert actually updated December 14, 2026"
+    },
+    {
+      "fact": "Existing ticket transfer/refund conditions concern that event; they do not prove all park grounds closed or spare tickets available. Ordinary 2-dollar rides are not substituted for event tickets.",
+      "location": "City weather alert actually updated December 14, 2026"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-14T17:01:39.811Z",
+  "finalUrl": "https://raleighnc.gov/status-alerts/dec-14-holiday-express-update",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=utf-8",
+  "retryAfter": null,
+  "responseContentSha256": "85eebe563341de627c1d6b9a9f132de4e37a385bab9043173617488420359c93",
+  "contentSha256": "85eebe563341de627c1d6b9a9f132de4e37a385bab9043173617488420359c93",
+  "textSha256": "57a7308d85502363ef4171edbee553cb291ba25a7b1d76be93a5051b9fcd4a53",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d14/captures/d14-ra-pullen-alert.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d14/captures/d14-ra-pullen-alert.txt",
+  "responseBytes": 64034,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://raleighnc.gov/status-alerts/dec-10-holiday-express-update",
+  "readExcerpt": {
+    "text": "postponed to Sunday, Dec. 20.",
+    "location": "City weather alert actually updated December 14, 2026"
+  },
+  "reviewer": "Codex /root — selected official sections actually read",
+  "reviewedAt": "2026-12-14T17:19:57.881038+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Checked facts and short excerpt; complete sanitized response retained privately."
+}

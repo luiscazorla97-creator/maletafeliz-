@@ -1,0 +1,242 @@
+{
+  "id": "raleigh",
+  "destinationId": "raleigh",
+  "locale": "es",
+  "intent": "raleigh-first-visit-five-history-and-culture-places",
+  "status": "published",
+  "title": "Qué ver en Raleigh: 5 lugares entre museos, jardines e historia",
+  "slug": "que-ver-en-raleigh-5-lugares",
+  "description": "Qué ver en Raleigh: cinco visitas entre ciencia, arte, jardines e historia, con horarios, entradas, alertas actuales y una ruta organizada por zonas.",
+  "keyword": "qué ver en Raleigh",
+  "relatedQueries": [
+    "Raleigh lugares que visitar",
+    "museos gratis Raleigh",
+    "Raleigh parques y jardines"
+  ],
+  "coverImageId": "d14-ra-pullen-photo",
+  "relatedIds": [
+    "richmond-virginia",
+    "charleston",
+    "savannah"
+  ],
+  "sources": [
+    {
+      "id": "d14-ra-arboretum-visit",
+      "url": "https://jcra.ncsu.edu/visit/visitor-information.php",
+      "title": "JC Raulston Arboretum visitor information",
+      "accessedAt": "2026-12-14T17:01:40.689Z",
+      "evidenceFile": "content/research/d14-ra-arboretum-visit.json"
+    },
+    {
+      "id": "d14-ra-art-park",
+      "url": "https://ncartmuseum.org/plan-your-visit/museum-park/",
+      "title": "NC art museum park official",
+      "accessedAt": "2026-12-14T17:00:32.555Z",
+      "evidenceFile": "content/research/d14-ra-art-park.json"
+    },
+    {
+      "id": "d14-ra-art-visit",
+      "url": "https://ncartmuseum.org/plan-your-visit/",
+      "title": "NC art museum plan a visit",
+      "accessedAt": "2026-12-14T17:00:32.255Z",
+      "evidenceFile": "content/research/d14-ra-art-visit.json"
+    },
+    {
+      "id": "d14-ra-mordecai",
+      "url": "https://raleighnc.gov/parks-and-recreation/places/mordecai-historic-park",
+      "title": "Mordecai Historic Park municipal official",
+      "accessedAt": "2026-12-14T16:58:41.627Z",
+      "evidenceFile": "content/research/d14-ra-mordecai.json"
+    },
+    {
+      "id": "d14-ra-pullen-alert",
+      "url": "https://raleighnc.gov/status-alerts/dec-14-holiday-express-update",
+      "title": "Pullen Park dated Holiday Express alert",
+      "accessedAt": "2026-12-14T17:01:39.811Z",
+      "evidenceFile": "content/research/d14-ra-pullen-alert.json"
+    },
+    {
+      "id": "d14-ra-pullen-amusements",
+      "url": "https://raleighnc.gov/parks-and-recreation/places/pullen-park-amusements",
+      "title": "Pullen Park rides municipal schedule",
+      "accessedAt": "2026-12-14T17:02:45.930Z",
+      "evidenceFile": "content/research/d14-ra-pullen-amusements.json"
+    },
+    {
+      "id": "d14-ra-pullen",
+      "url": "https://raleighnc.gov/parks-and-recreation/places/pullen-park",
+      "title": "Pullen Park municipal official",
+      "accessedAt": "2026-12-14T16:58:40.537Z",
+      "evidenceFile": "content/research/d14-ra-pullen.json"
+    },
+    {
+      "id": "d14-ra-science-visit",
+      "url": "https://www.naturalsciences.org/plan-your-visit-hours-and-admission",
+      "title": "NC science museum hours and admission",
+      "accessedAt": "2026-12-14T17:00:31.810Z",
+      "evidenceFile": "content/research/d14-ra-science-visit.json"
+    }
+  ],
+  "intro": [
+    "Raleigh ofrece una primera visita variada si combinás el centro con sus espacios culturales y verdes. Esta guía selecciona cinco lugares: el Museo de Ciencias Naturales de Carolina del Norte, el Museo de Arte de Carolina del Norte, Pullen Park, JC Raulston Arboretum y Mordecai Historic Park. Cada uno responde a una necesidad distinta, desde un plan de interior hasta una visita guiada sobre la historia de una antigua plantación.",
+    "La clave es organizarse por zonas y calendarios, porque estas cinco paradas no forman una caminata continua por el centro. La información se revisó el 14 de diciembre de 2026: hay cierres festivos, una suspensión prolongada de los botes de Pullen y un aplazamiento de Holiday Express. Las fotografías son documentales de archivo, no una promesa de flores, exposiciones o atracciones en funcionamiento hoy."
+  ],
+  "quickFacts": [
+    {
+      "label": "Organización",
+      "value": "Centro, zona universitaria, campus de arte y parque histórico requieren traslados."
+    },
+    {
+      "label": "Acceso gratuito",
+      "value": "Entrada general al museo de ciencias, colección permanente del museo de arte y arboreto; extras separados."
+    },
+    {
+      "label": "Días a revisar",
+      "value": "Ciencias cierra habitualmente el lunes; galerías de arte, lunes y martes."
+    },
+    {
+      "label": "Visita de pago",
+      "value": "Interiores de Mordecai mediante visita guiada; atracciones de Pullen con su propio billete."
+    }
+  ],
+  "sections": [
+    {
+      "id": "science",
+      "kind": "place",
+      "heading": "1. Museo de Ciencias Naturales: empezar por Carolina del Norte",
+      "paragraphs": [
+        "El North Carolina Museum of Natural Sciences del centro de Raleigh permite conocer hábitats, fósiles, minerales y preguntas de investigación sin convertir la jornada en una sucesión de pantallas. La entrada general es gratuita. Para una primera visita, elegí un hilo conductor, como los animales y ambientes del estado, y relacioná las vitrinas y explicaciones con él en lugar de recorrer plantas con prisa.",
+        "La información institucional distingue el campus Downtown Raleigh de otras sedes, como Whiteville. También separa el horario del edificio de los de laboratorios y salas concretas. Que una instalación aparezca en el directorio no garantiza acceso a ella durante toda la jornada. Conviene leer el plano al llegar y acordar un punto de encuentro si el grupo quiere dividirse entre diferentes intereses.",
+        "El horario general publicado para Raleigh es de martes a domingo, de 10:00 a 17:00. Cierra el 24 y 25 de diciembre de 2026 y el 1 de enero de 2027. La sala de mariposas Living Conservatory permanece cerrada hasta verano de 2027; Prairie Ridge también está cerrado por obras hasta 2027. No los uses como motivo principal para reservar una visita actual. La referencia de dirección del centro es 11 West Jones Street."
+      ],
+      "sourceIds": [
+        "d14-ra-science-visit"
+      ],
+      "imageId": "d14-ra-science-photo"
+    },
+    {
+      "id": "art",
+      "kind": "place",
+      "heading": "2. Museo de Arte: colecciones y un parque con horario propio",
+      "paragraphs": [
+        "El North Carolina Museum of Art de Raleigh, en 2110 Blue Ridge Road, permite combinar salas con un paseo exterior. La People’s Collection en los edificios East y West y el Museum Park tienen acceso gratuito. Esto no significa que todas las exposiciones especiales, programas o actividades estén incluidas. Revisá el nombre del producto antes de comprar una entrada adicional y evitá confundir este campus con NCMA Salem.",
+        "Las galerías abren de miércoles a domingo, de 10:00 a 17:00, con cierres festivos como Navidad y Año Nuevo. El parque, en cambio, abre diariamente desde el amanecer hasta el anochecer, incluidos festivos. Esa diferencia permite organizar una visita exterior cuando no hay salas abiertas, pero no convierte el parque en una alternativa nocturna ni garantiza acceso al interior de los edificios.",
+        "El parque ofrece senderos e instalaciones al aire libre. Para un paseo corto y de superficie más uniforme, la institución describe una opción pavimentada de aproximadamente un cuarto de milla del All Access Eco Trail. No extrapoles esa accesibilidad a todos los caminos. Comprobá avisos de recorrido; algunas noticias antiguas de obras siguen visibles en la web, pero sus fechas de 2022 y 2025 no prueban un cierre actual."
+      ],
+      "sourceIds": [
+        "d14-ra-art-visit",
+        "d14-ra-art-park"
+      ],
+      "imageId": "d14-ra-art-photo"
+    },
+    {
+      "id": "pullen",
+      "kind": "place",
+      "heading": "3. Pullen Park: paseo, juegos y atracciones por separado",
+      "paragraphs": [
+        "Pullen Park, en 520 Ashe Avenue, combina zonas de paseo y juegos con atracciones históricas. El parque abrió en 1887 y permite introducir una pausa al aire libre entre visitas de interior. La entrada de esta selección no depende de subir a una atracción: primero evaluá el tiempo, el clima y la energía del grupo, y después decidí si querés añadir una actividad de pago.",
+        "Los terrenos y servicios publican horario diario de 7:00 a 21:00, pero los juegos mecánicos tienen horarios propios. Las atracciones ordinarias cuestan 2 dólares estadounidenses por persona, con condiciones específicas para bebés y acompañantes según estatura. El carrusel Dentzel de 1911 y el tren no deben darse por operativos hasta las nueve de la noche; sus horarios varían y el tren deja de funcionar cerca del anochecer.",
+        "Los botes a pedal no están disponibles por las obras en Lake Howell hasta primavera de 2027. Además, el aviso municipal del 14 de diciembre aplazó el Holiday Express previsto ese día al domingo 20 de diciembre por el tiempo. Eso afecta al evento citado, no demuestra un cierre de todo el parque. Una entrada ordinaria de 2 dólares no sustituye la del evento y este cambio no acredita disponibilidad de nuevas entradas."
+      ],
+      "sourceIds": [
+        "d14-ra-pullen",
+        "d14-ra-pullen-amusements",
+        "d14-ra-pullen-alert"
+      ],
+      "imageId": "d14-ra-pullen-photo"
+    },
+    {
+      "id": "arboretum",
+      "kind": "place",
+      "heading": "4. JC Raulston Arboretum: observar un jardín vivo",
+      "paragraphs": [
+        "JC Raulston Arboretum, en 4415 Beryl Road, es un jardín y laboratorio vivo de horticultura de NC State University. Su interés no consiste en encontrar siempre la misma imagen floral: las plantas cambian según la estación, las colecciones y el mantenimiento. Observá formas, combinaciones de follaje y diferencias entre zonas, usando las etiquetas para entender qué estás viendo y no solo como fondo de una fotografía.",
+        "La entrada es gratuita durante todo el año. Entre octubre y marzo, el horario publicado es de 9:00 a 16:30 de lunes a viernes y de 9:00 a 17:00 los fines de semana. Los eventos o cierres excepcionales pueden modificarlo. El aparcamiento gratuito tiene plazas limitadas; no equivale a una reserva. Si querés enlazarlo con el museo de arte, calculá el traslado por separado y conservá margen antes del cierre del jardín.",
+        "La mayoría de los caminos son accesibles, aunque las superficies sin pavimentar dependen del tiempo. Los préstamos de silla de ruedas están sujetos a disponibilidad. Seguí los senderos, no recojas plantas y dejá bicicletas y patinetes fuera de los recorridos del jardín. Se admiten animales de servicio, pero no mascotas ni animales de apoyo emocional como acceso ordinario. Una fotografía de octubre no garantiza floración en diciembre."
+      ],
+      "sourceIds": [
+        "d14-ra-arboretum-visit"
+      ],
+      "imageId": "d14-ra-arboretum-photo"
+    },
+    {
+      "id": "mordecai",
+      "kind": "place",
+      "heading": "5. Mordecai Historic Park: una historia que requiere contexto",
+      "paragraphs": [
+        "Mordecai Historic Park conserva una casa histórica, otras construcciones y una interpretación que incluye a las familias Lane y Mordecai y a las personas afroamericanas esclavizadas y liberadas. Presentarlo solo como una casa bonita dejaría fuera parte de su significado. La visita ayuda a preguntar quién habitaba, mantenía y trabajaba esta antigua plantación y cómo se relacionaban esas vidas.",
+        "La casa tiene origen en torno a 1785 y ampliaciones posteriores; el recinto incluye edificios trasladados, como la casa natal de Andrew Johnson. La dirección del parque es 1 Mimosa Street, mientras que la compra de visitas se organiza en el centro de visitantes de 1101 Wake Forest Road. No confundas ambas referencias al preparar el punto de llegada. Las exposiciones del centro de visitantes son gratuitas.",
+        "Los interiores solo se visitan con guía, en un recorrido de aproximadamente una hora. La tarifa publicada es de 8 dólares para adultos, 5 para jóvenes y gratuidad para menores de siete años. Las visitas se ofrecen de martes a sábado en la franja de 10:00 a 16:00 y los domingos de 13:00 a 16:00, con última salida a las 15:00; los lunes no hay visitas. Los grupos escolares pueden alterar las salidas públicas: confirmá disponibilidad, no un horario supuesto."
+      ],
+      "sourceIds": [
+        "d14-ra-mordecai"
+      ],
+      "imageId": "d14-ra-mordecai-photo"
+    },
+    {
+      "id": "zones",
+      "kind": "practical",
+      "heading": "Cómo repartir las cinco visitas sin perder tiempo en traslados",
+      "paragraphs": [
+        "El museo de ciencias funciona como punto de partida en el centro; Mordecai es otra parada histórica con un horario guiado que conviene fijar primero si te interesa entrar. Pullen y el arboreto se organizan mejor como un bloque hacia el entorno universitario, mientras que el museo de arte en Blue Ridge Road exige su propio desplazamiento. No presentamos todo el circuito como un paseo compacto ni damos por disponible aparcamiento inmediato.",
+        "El museo de arte indica aparcamiento gratuito y referencia el servicio GoRaleigh 27L, pero esta investigación no acredita una tarifa o frecuencia concreta de autobuses. Consultá el planificador vigente para el día elegido y revisá la última conexión. Si llegás con equipaje, el museo de arte advierte que no guarda maletas; resolvé esa necesidad antes de convertirlo en la primera parada tras tu llegada."
+      ],
+      "sourceIds": [
+        "d14-ra-science-visit",
+        "d14-ra-mordecai",
+        "d14-ra-pullen",
+        "d14-ra-arboretum-visit",
+        "d14-ra-art-visit"
+      ]
+    },
+    {
+      "id": "budget",
+      "kind": "practical",
+      "heading": "Presupuesto, accesibilidad y cambios de temporada",
+      "paragraphs": [
+        "Podés construir un día de bajo coste con las entradas generales gratuitas, pero separá siempre comidas, transporte, exposiciones especiales y atracciones. En Pullen, comprar varios billetes ordinarios no equivale a comprar Holiday Express. En Mordecai, pasear por el exterior y entrar a los edificios son experiencias diferentes. Los horarios de los terrenos se describen como de amanecer a anochecer; no uses una tabla irregular de la web para planear un paseo nocturno.",
+        "La accesibilidad también requiere mirar cada lugar: el arboreto distingue superficies, el museo de arte describe un recorrido corto accesible y Mordecai conserva escalones y zonas históricas con límites. Una rampa en el centro de visitantes no certifica todos los interiores. Las guías relacionadas de Richmond, Charleston y Savannah sirven para otras etapas del viaje, con desplazamientos y alojamiento propios, sin presentarlas como extensiones a pie de esta ruta."
+      ],
+      "sourceIds": [
+        "d14-ra-art-park",
+        "d14-ra-arboretum-visit",
+        "d14-ra-mordecai",
+        "d14-ra-pullen-amusements"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Primera jornada: elegí un día con el museo de ciencias abierto y empezá por sus colecciones. Después de comer, sumá Mordecai si confirmaste una salida guiada; si no, evitá llegar esperando que un edificio histórico permita acceso libre.",
+    "Segunda jornada: reservá las galerías del museo de arte para miércoles a domingo y combiná una selección de salas con un paseo exterior según la luz y el clima. El parque tiene un calendario distinto, pero no sustituye las colecciones si ese era tu objetivo.",
+    "Tramo flexible: organizá Pullen y el arboreto cuando te convenga una pausa verde. En invierno el jardín cierra temprano y las atracciones tienen condiciones propias. Si solo disponés de un día, seleccioná dos o tres lugares y conservá tiempo para los traslados."
+  ],
+  "faq": [
+    {
+      "question": "¿Qué hacer gratis en Raleigh?",
+      "answer": "La entrada general al museo de ciencias, la People’s Collection y Museum Park del museo de arte y el arboreto son gratuitos. Las exposiciones especiales, actividades, transporte y comidas pueden tener coste. En Mordecai, las exposiciones del centro de visitantes y las visitas guiadas no tienen el mismo régimen."
+    },
+    {
+      "question": "¿Se pueden recorrer estos cinco lugares caminando?",
+      "answer": "No conviene planificarlos como una caminata continua. Están distribuidos entre el centro, zonas universitarias, Blue Ridge Road y el parque histórico. Elegí bloques geográficos y consultá el transporte concreto según tu alojamiento y la fecha."
+    },
+    {
+      "question": "¿Están disponibles los botes de Pullen Park?",
+      "answer": "La página municipal indica que no están disponibles hasta primavera de 2027 por obras en Lake Howell. Revisá la actualización antes de viajar; la presencia de fotos antiguas con botes no demuestra que funcionen actualmente."
+    },
+    {
+      "question": "¿Abren los museos el lunes?",
+      "answer": "El museo de ciencias cierra habitualmente el lunes y las galerías de arte el lunes y el martes. El parque del museo de arte mantiene su calendario exterior de amanecer a anochecer. No confundas un recinto abierto con todas sus instalaciones abiertas."
+    },
+    {
+      "question": "¿Hay que reservar para visitar Mordecai por dentro?",
+      "answer": "Los interiores requieren visita guiada y disponibilidad de salida. El parque advierte que los grupos escolares pueden interrumpir las visitas públicas. Consultá el horario específico antes de desplazarte y tené clara la ubicación del centro de visitantes donde se organiza la entrada."
+    },
+    {
+      "question": "¿Qué cambia durante Navidad y Año Nuevo?",
+      "answer": "Hay cierres anunciados del museo de ciencias el 24 y 25 de diciembre de 2026 y el 1 de enero de 2027; las galerías de arte también cierran Navidad y Año Nuevo. Los eventos tienen entradas y avisos propios. Holiday Express del 14 de diciembre fue aplazado al 20, sin que eso garantice nuevas entradas disponibles."
+    }
+  ],
+  "conclusion": "Raleigh permite alternar ciencia, arte, jardines y una lectura crítica de la historia sin depender de una atracción única. Elegí primero los interiores que te interesan, fijá sus horarios y después añadí los espacios exteriores. Esa selección evita desplazamientos innecesarios y deja margen para disfrutar cada lugar con sus condiciones reales de acceso.",
+  "publishedAt": "2026-12-14T17:28:31.218Z",
+  "updatedAt": "2026-12-14T17:28:31.218Z"
+}

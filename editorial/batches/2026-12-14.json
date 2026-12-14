@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-14",
+  "timeZone": "America/New_York",
+  "createdAt": "2026-12-14T17:05:37.482Z",
+  "status": "reserved-not-generated",
+  "topicIds": [
+    "treviso",
+    "raleigh"
+  ],
+  "requestedCount": 2,
+  "publishedCount": 0,
+  "errors": [],
+  "execution": {
+    "executionId": "d9a270f6-eb1c-496c-bd5c-c4de2ae9f2b2",
+    "status": "active",
+    "heartbeatAt": "2026-12-14T17:05:37.520748+00:00",
+    "leaseUntil": "2026-12-14T23:05:37.520748+00:00"
+  },
+  "dailyCensus": {
+    "date": "2026-12-14",
+    "timeZone": "America/New_York",
+    "priorVerifiedUniqueOriginals": 0,
+    "authorizedTarget": 2,
+    "checkedAllBatchesAndManualReceipts": true
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "id": "toyama",
+  "destinationId": "toyama",
+  "locale": "es",
+  "intent": "toyama-first-visit-five-history-and-culture-places",
+  "status": "published",
+  "title": "Qué ver en Toyama: 5 lugares entre arte, canales y un puerto histórico",
+  "slug": "que-ver-en-toyama-5-lugares",
+  "description": "Qué ver en Toyama: cinco lugares entre vidrio, castillo, canales y el puerto de Iwase, con entradas, tranvías y cierres de invierno contrastados.",
+  "keyword": "qué ver en Toyama",
+  "relatedQueries": [
+    "Toyama lugares que visitar",
+    "Toyama museos horarios",
+    "Iwase tranvía Toyama"
+  ],
+  "coverImageId": "d15-to-kansui-photo",
+  "relatedIds": [
+    "kanazawa",
+    "takayama",
+    "nagoya"
+  ],
+  "sources": [
+    {
+      "id": "d15-to-art-rooftop",
+      "url": "https://tad-toyama.jp/en/facility/rooftop",
+      "title": "Onomatopoeia Rooftop winter access",
+      "accessedAt": "2026-12-15T17:04:48.393Z",
+      "evidenceFile": "content/research/d15-to-art-rooftop.json"
+    },
+    {
+      "id": "d15-to-art-visit",
+      "url": "https://tad-toyama.jp/en/visitor/general",
+      "title": "Art and Design Museum visiting information",
+      "accessedAt": "2026-12-15T17:04:47.333Z",
+      "evidenceFile": "content/research/d15-to-art-visit.json"
+    },
+    {
+      "id": "d15-to-castle-jp",
+      "url": "https://www.toyamashi-kankoukyoukai.jp/spot/toyamajou/",
+      "title": "Toyama Castle and Local History Museum official Japanese page",
+      "accessedAt": "2026-12-15T17:05:40.790Z",
+      "evidenceFile": "content/research/d15-to-castle-jp.json"
+    },
+    {
+      "id": "d15-to-glass-about",
+      "url": "https://toyama-glass-art-museum.jp/en/about/",
+      "title": "Glass museum identity and architecture",
+      "accessedAt": "2026-12-15T17:02:04.582Z",
+      "evidenceFile": "content/research/d15-to-glass-about.json"
+    },
+    {
+      "id": "d15-to-glass-visitor",
+      "url": "https://toyama-glass-art-museum.jp/en/visitor/",
+      "title": "Glass museum tickets, hours and access",
+      "accessedAt": "2026-12-15T17:02:57.499Z",
+      "evidenceFile": "content/research/d15-to-glass-visitor.json"
+    },
+    {
+      "id": "d15-to-holidays-jp",
+      "url": "https://www.toyamashi-kankoukyoukai.jp/news/newyear-2026-2027/",
+      "title": "Japanese official year-end notice",
+      "accessedAt": "2026-12-15T17:03:00.321Z",
+      "evidenceFile": "content/research/d15-to-holidays-jp.json"
+    },
+    {
+      "id": "d15-to-iwase-walk",
+      "url": "https://www.toyamashi-kankoukyoukai.jp/en/model-course/iwase-area-walking-tour/",
+      "title": "Iwase historic port walking route",
+      "accessedAt": "2026-12-15T17:02:22.409Z",
+      "evidenceFile": "content/research/d15-to-iwase-walk.json"
+    },
+    {
+      "id": "d15-to-kansui-walk",
+      "url": "https://www.toyamashi-kankoukyoukai.jp/en/model-course/model-course-toyama-station-kansuipark-walk/",
+      "title": "Kansui Park walking route",
+      "accessedAt": "2026-12-15T17:02:17.108Z",
+      "evidenceFile": "content/research/d15-to-kansui-walk.json"
+    },
+    {
+      "id": "d15-to-transport",
+      "url": "https://www.toyamashi-kankoukyoukai.jp/en/access/",
+      "title": "Toyama transport overview",
+      "accessedAt": "2026-12-15T17:04:54.629Z",
+      "evidenceFile": "content/research/d15-to-transport.json"
+    }
+  ],
+  "intro": [
+    "Toyama permite organizar una primera visita alrededor de tres ambientes: el centro con su castillo y el arte en vidrio, el agua de Kansui y el antiguo puerto de Iwase. Esta guía selecciona cinco lugares: Museo de Arte en Vidrio, parque del castillo, Kansui Park, Museo Prefectural de Arte y Diseño e Iwase. La idea es conectar visitas con sentido, sin añadir una excursión de montaña a una ruta urbana que ya ofrece suficiente variedad.",
+    "La información se comprobó el 15 de diciembre de 2026 y obliga a mirar el calendario. El interior del castillo tiene un cierre del 7 al 18 de diciembre; la terraza del museo de arte está cerrada en invierno y los recintos tienen pausas diferentes a fin de año. Encontrar abierto el parque, una biblioteca o la calle no significa que todas las colecciones del mismo entorno puedan visitarse. Distinguimos esos accesos para que puedas elegir bien las fechas."
+  ],
+  "quickFacts": [
+    {
+      "label": "Organización",
+      "value": "Centro urbano, zona norte de la estación y puerto de Iwase."
+    },
+    {
+      "label": "Transporte",
+      "value": "Caminatas por bloques y tranvía hacia el puerto; verificar el horario vigente."
+    },
+    {
+      "label": "Entradas ordinarias",
+      "value": "Vidrio 200 JPY, colección de Arte y Diseño 350 JPY, museo del castillo 210 JPY cuando abre; extras distintos."
+    },
+    {
+      "label": "Invierno",
+      "value": "Confirmar cierres de interiores, luz disponible y estado de los senderos."
+    }
+  ],
+  "sections": [
+    {
+      "id": "glass",
+      "kind": "place",
+      "heading": "1. Museo de Arte en Vidrio: mirar el material de otra manera",
+      "paragraphs": [
+        "El Toyama Glass Art Museum, en 5-1 Nishicho, permite acercarse a una identidad local que combina formación, producción y creación artística en vidrio. El museo abrió en 2015. Su explicación institucional invita a superar la imagen del vidrio únicamente como material transparente y frágil: observá colores, superficies y formas, y pensá qué cambia cuando la obra deja de parecer un objeto de uso cotidiano.",
+        "El edificio TOYAMA KIRARI reúne servicios distintos. Para el museo, la entrada ordinaria de adulto o universitario figura a 200 yenes e incluye la exposición de colección y Glass Art Garden; las exposiciones especiales tienen precios propios. La existencia de biblioteca, café o tienda no implica que esos consumos ni todos los programas estén incluidos. Una fotografía del edificio tampoco promete una instalación artística concreta en exposición.",
+        "La franja general de la exposición permanente es de 9:30 a 18:00, con último acceso treinta minutos antes. Cierra el primer y tercer miércoles y durante las fiestas de fin de año, además de posibles cambios de montaje. Desde la estación, el museo indica el tranvía circular hasta Grand Plaza Mae y un corto paseo, o la línea hacia Minami-Toyama hasta Nishicho. No dispone de aparcamiento privado para visitantes; prepará esa necesidad por separado."
+      ],
+      "sourceIds": [
+        "d15-to-glass-visitor",
+        "d15-to-glass-about"
+      ],
+      "imageId": "d15-to-glass-photo"
+    },
+    {
+      "id": "castle",
+      "kind": "place",
+      "heading": "2. Parque del castillo: separar el exterior del museo de historia",
+      "paragraphs": [
+        "El entorno del castillo ofrece otra lectura de Toyama mediante fosos, muros de piedra y una silueta reconocible dentro del paisaje urbano. El torreón actual fue reconstruido en 1954; no se presenta aquí como una fortaleza medieval conservada intacta. La historia del lugar se relaciona con diferentes señores y con la familia Maeda, mientras que la forma actual también cuenta una historia de reconstrucción de la ciudad.",
+        "El interior alberga el Museo de Historia Local, pero el aviso oficial señala cierre del 7 al 18 de diciembre de 2026 y del 28 de diciembre al 4 de enero de 2027. Durante esas fechas, organizá esta parada como observación exterior del parque, respetando los avisos de acceso que encuentres. No llegues esperando ver las colecciones por haber visto una foto del torreón o un horario ordinario en otra página.",
+        "Fuera de los cierres, el museo publica 9:00–17:00, último acceso 16:30 y tarifa ordinaria de adulto de 210 yenes, con posibles cambios para muestras especiales. La dirección es Honmaru 1-62. La parada Kokusai-Kaigijo-Mae de la línea circular sirve de referencia cercana; el paseo desde la estación es otra opción según el clima. Un jardín nevado o mojado puede requerir más tiempo que el sugerido por un mapa."
+      ],
+      "sourceIds": [
+        "d15-to-castle-jp",
+        "d15-to-holidays-jp"
+      ],
+      "imageId": "d15-to-castle-photo"
+    },
+    {
+      "id": "kansui",
+      "kind": "place",
+      "heading": "3. Kansui Park: el canal y la pausa junto a la estación",
+      "paragraphs": [
+        "Fugan Canal Kansui Park se extiende junto al canal al norte de la estación. La ruta de la asociación turística propone llegar desde la salida norte en una caminata orientativa de unos nueve minutos. Es una referencia para ubicarlo, no una duración garantizada con equipaje, lluvia o nieve. El parque aporta una pausa entre visitas de interior sin obligarte a consumir en un local.",
+        "El puente Tenmon organiza muchas de las vistas sobre el agua y los paseos. Cambiá de orilla y observá las relaciones entre puente, canal y edificios; con condiciones despejadas puede verse la cordillera de Tateyama. La foto de archivo tomada en febrero muestra un momento concreto, no garantiza nieve ni montañas visibles durante tu estancia. En invierno conviene ajustar la caminata a la luz y a las condiciones de la superficie.",
+        "La ruta oficial relaciona el parque con el Museo Prefectural de Arte y Diseño cercano. Podés combinarlos sin asumir que las salas y las zonas exteriores tienen el mismo calendario. No presentamos un crucero por el canal como parte asegurada del recorrido: si te interesa navegar, tendrás que comprobar fechas, salidas y billetes de ese servicio concreto. Para esta selección, el atractivo es el paseo a pie junto al agua."
+      ],
+      "sourceIds": [
+        "d15-to-kansui-walk"
+      ],
+      "imageId": "d15-to-kansui-photo"
+    },
+    {
+      "id": "art",
+      "kind": "place",
+      "heading": "4. Museo Prefectural de Arte y Diseño: colecciones y acceso por zonas",
+      "paragraphs": [
+        "El Toyama Prefectural Museum of Art and Design, conocido como TAD, está en 3-20 Kibamachi, junto al área de Kansui. Su enfoque permite conectar arte y diseño, desde imágenes hasta objetos de la vida cotidiana. Elegí las salas que complementen el museo de vidrio, en vez de tratar los dos recintos como experiencias intercambiables. Las exposiciones y las selecciones de colección cambian; no se garantiza una obra individual en sala.",
+        "La colección ordinaria de adulto figura a 350 yenes. Las entradas a exposiciones especiales tienen sus propios precios e incluyen la colección; algunas zonas de circulación del edificio son gratuitas, lo que no convierte todas las salas en espacios de acceso libre. El museo publica apertura de 9:30 a 18:00, última entrada 17:30 y cierre habitual el miércoles, con excepciones de festivos y cierres adicionales por montaje.",
+        "Onomatopoeia Rooftop, diseñado con juegos inspirados en sonidos por Taku Satoh, cierra del 1 de diciembre al 15 de marzo. No es un plan infantil disponible en esta visita invernal. El aviso turístico de 2026–2027 añade cierre del museo del 29 de diciembre al 8 de enero. Revisá ambas condiciones por separado: un horario largo de terraza publicado para otras estaciones no abre la azotea durante el cierre de invierno."
+      ],
+      "sourceIds": [
+        "d15-to-art-visit",
+        "d15-to-art-rooftop",
+        "d15-to-holidays-jp"
+      ],
+      "imageId": "d15-to-art-photo"
+    },
+    {
+      "id": "iwase",
+      "kind": "place",
+      "heading": "5. Iwase: un puerto histórico para recorrer sin prisa",
+      "paragraphs": [
+        "Iwase muestra otra escala de Toyama. La asociación turística explica su desarrollo ligado a las rutas comerciales de los barcos Kitamae-bune, con almacenes y casas de agentes marítimos. Un paseo atento permite mirar las fachadas, la relación con el puerto y las adaptaciones de antiguos edificios. No se necesita convertir el recorrido en una lista de compras o degustaciones para entender esa herencia.",
+        "La línea de tranvía Toyama Port Line conecta la estación con Iwasehama; Higashi-Iwase puede servir para organizar otro punto de entrada o salida. Las duraciones orientativas de la ruta turística rondan veintitrés a veinticinco minutos en tranvía, pero comprobá el servicio de tu día. Dejá tiempo para explorar a pie y volver, en lugar de sumar el puerto como una parada de pocos minutos entre dos museos del centro.",
+        "El aviso vigente informa que la residencia Mori permanece cerrada hasta terminar las obras de refuerzo vinculadas al terremoto. La fotografía documenta su exterior; no recomienda entrar ni atribuye una fecha de reapertura. La casa Baba y los comercios tienen condiciones propias, con cierres de fin de año. En esas fechas, distinguí el paseo por calles públicas de la posibilidad real de visitar interiores, comer o comprar en cada establecimiento."
+      ],
+      "sourceIds": [
+        "d15-to-iwase-walk",
+        "d15-to-holidays-jp"
+      ],
+      "imageId": "d15-to-iwase-photo"
+    },
+    {
+      "id": "calendar",
+      "kind": "practical",
+      "heading": "Calendario de invierno: los cierres que cambian el recorrido",
+      "paragraphs": [
+        "Para finales de diciembre de 2026 y principios de enero de 2027, el aviso de la asociación turística sitúa el cierre del museo del castillo del 28 de diciembre al 4 de enero, el del museo de vidrio del 29 de diciembre al 3 de enero y el del museo prefectural del 29 de diciembre al 8 de enero. Son fechas distintas. Antes de fijar una jornada de interiores, compará los tres calendarios y cualquier aviso nuevo del recinto.",
+        "El mismo aviso distingue la apertura especial de la biblioteca de TOYAMA KIRARI los días 2 y 3 de enero del cierre del museo de vidrio en esas fechas. No uses la apertura de un servicio como confirmación de otro. En Iwase, la casa Baba cierra del 28 de diciembre al 4 de enero y muchos negocios descansan durante el cambio de año; la calle y las fachadas ofrecen una experiencia diferente de una visita a las casas históricas."
+      ],
+      "sourceIds": [
+        "d15-to-holidays-jp",
+        "d15-to-glass-visitor",
+        "d15-to-art-visit",
+        "d15-to-castle-jp"
+      ]
+    },
+    {
+      "id": "transport",
+      "kind": "practical",
+      "heading": "Cómo enlazar las zonas y preparar la llegada",
+      "paragraphs": [
+        "Organizá un bloque en el centro para castillo y museo de vidrio, otro al norte de la estación para Kansui y TAD, y un tercero para Iwase. El tranvía ayuda con el puerto, pero no damos una tarifa o un abono sin haber comprobado su alcance. Mirá el destino de la línea antes de subir y dejá margen para posibles cambios de horario durante las fiestas. Caminar todo el circuito como una única vuelta compacta no es la propuesta de esta guía.",
+        "Toyama está conectada con Tokio y Kanazawa por el Hokuriku Shinkansen. La información oficial también muestra conexiones desde Nagoya y Osaka que dependen del servicio y de los transbordos; no todo tren es directo. Las guías relacionadas de Kanazawa, Takayama y Nagoya sirven para otras etapas. Separá esos desplazamientos de la jornada local, y revisá accesos, equipaje y condiciones de invierno según tus necesidades antes de sumar una salida más."
+      ],
+      "sourceIds": [
+        "d15-to-transport",
+        "d15-to-glass-visitor",
+        "d15-to-iwase-walk",
+        "d15-to-art-visit"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Bloque del centro: elegí un día con el museo de vidrio abierto, confirmá sus exposiciones y combiná la visita con el entorno del castillo. Si el museo de historia está cerrado, dejá el objetivo en el exterior y no le asignes una entrada que no podrás utilizar.",
+    "Bloque junto al canal: recorré Kansui desde el norte de la estación y añadí las salas que te interesen del museo prefectural cuando abra. Durante el cierre invernal de la terraza, conservá el plan en colecciones y paseo exterior según las condiciones.",
+    "Bloque del puerto: dedicá otra franja a Iwase con ida y regreso en tranvía. Comprobá primero las casas o negocios que te interesen. Si solo tenés un día, seleccioná dos bloques compatibles en lugar de intentar pasar por los cinco lugares sin tiempo para disfrutarlos."
+  ],
+  "faq": [
+    {
+      "question": "¿Cuántos días hacen falta para Toyama?",
+      "answer": "Dos jornadas permiten combinar centro, canal y puerto con tiempo para museos. Con un día, elegí dos bloques según los horarios de apertura. La duración cambia si querés entrar en colecciones o si preferís un recorrido centrado en exteriores."
+    },
+    {
+      "question": "¿El museo del castillo está abierto en diciembre?",
+      "answer": "El aviso consultado cierra el interior del 7 al 18 de diciembre de 2026 y del 28 de diciembre al 4 de enero de 2027. El paseo por el entorno del castillo debe diferenciarse de esa visita interior; revisá los avisos locales de acceso al parque."
+    },
+    {
+      "question": "¿La terraza Onomatopoeia abre en invierno?",
+      "answer": "No: la información del museo indica cierre del 1 de diciembre al 15 de marzo. Los horarios generales de la azotea corresponden a su temporada operativa y no anulan ese cierre. El museo interior tiene un calendario propio."
+    },
+    {
+      "question": "¿Se puede entrar a la casa Mori en Iwase?",
+      "answer": "El aviso oficial indica que permanece cerrada hasta finalizar las obras de refuerzo sísmico. Esta guía no da una reapertura. Su foto exterior ilustra el patrimonio del distrito, mientras que otras casas y comercios deben consultarse individualmente."
+    },
+    {
+      "question": "¿Qué incluyen los 200 yenes del museo de vidrio?",
+      "answer": "La entrada permanente publicada para adulto o universitario incluye la exposición de colección y Glass Art Garden. No implica acceso gratuito a cualquier exposición especial ni consumos en los otros servicios del edificio. Comprobá cierres y cambios de montaje."
+    },
+    {
+      "question": "¿Se garantiza ver Tateyama desde la ciudad?",
+      "answer": "No. La cordillera aparece en las descripciones y en fotografías tomadas con condiciones concretas, pero la visibilidad depende del tiempo. Organizá el viaje para disfrutar también los paseos y colecciones que no necesitan una panorámica despejada."
+    }
+  ],
+  "conclusion": "Toyama funciona bien cuando el calendario define los interiores y el resto se distribuye entre centro, canal y puerto. Elegí qué colecciones querés conocer, comprobá los cierres y usá el tranvía para dar a Iwase su propio tiempo. Esa organización permite disfrutar cinco lugares distintos sin confundir espacios abiertos con servicios que pueden estar cerrados.",
+  "publishedAt": "2026-12-15T17:18:05.527Z",
+  "updatedAt": "2026-12-15T17:18:05.527Z"
+}

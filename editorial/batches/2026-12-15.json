@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-15",
+  "timeZone": "America/New_York",
+  "createdAt": "2026-12-15T17:03:31.777Z",
+  "status": "reserved-not-generated",
+  "topicIds": [
+    "orizaba",
+    "toyama"
+  ],
+  "requestedCount": 2,
+  "publishedCount": 0,
+  "errors": [],
+  "execution": {
+    "executionId": "cb86d9a5-a8b3-49d9-addb-2a8eebb1f995",
+    "status": "active",
+    "heartbeatAt": "2026-12-15T17:03:31.847147+00:00",
+    "leaseUntil": "2026-12-15T23:03:31.847147+00:00"
+  },
+  "dailyCensus": {
+    "date": "2026-12-15",
+    "timeZone": "America/New_York",
+    "priorVerifiedUniqueOriginals": 0,
+    "authorizedTarget": 2,
+    "checkedAllBatchesAndManualReceipts": true
+  }
+}

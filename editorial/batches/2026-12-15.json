@@ -2,19 +2,20 @@
   "id": "2026-12-15",
   "timeZone": "America/New_York",
   "createdAt": "2026-12-15T17:03:31.777Z",
-  "status": "reserved-not-generated",
+  "status": "published",
   "topicIds": [
     "orizaba",
     "toyama"
   ],
   "requestedCount": 2,
-  "publishedCount": 0,
+  "publishedCount": 2,
   "errors": [],
   "execution": {
     "executionId": "cb86d9a5-a8b3-49d9-addb-2a8eebb1f995",
-    "status": "active",
-    "heartbeatAt": "2026-12-15T17:03:31.847147+00:00",
-    "leaseUntil": "2026-12-15T23:03:31.847147+00:00"
+    "status": "completed-verified",
+    "heartbeatAt": "2026-12-15T17:49:40.541Z",
+    "leaseUntil": "2026-12-15T17:49:40.541Z",
+    "completedAt": "2026-12-15T17:49:40.541Z"
   },
   "dailyCensus": {
     "date": "2026-12-15",
@@ -22,5 +23,32 @@
     "priorVerifiedUniqueOriginals": 0,
     "authorizedTarget": 2,
     "checkedAllBatchesAndManualReceipts": true
-  }
+  },
+  "publishedTopicIds": [
+    "orizaba",
+    "toyama"
+  ],
+  "verifiedTopicCount": 2,
+  "localizedVersionsPublished": 4,
+  "documentaryPhotosPublished": 10,
+  "optimizedPhotoFiles": 50,
+  "citedSourceDocuments": 16,
+  "publishedCommit": "dca174ac710ee55f205ab912dc806822e1b3c7b7",
+  "publiclyVerifiedAt": "2026-12-15T17:49:40.541Z",
+  "firstPublicationNewYorkDate": "2026-12-15",
+  "publicVerification": "editorial/verification/2026-12-15-publication.json",
+  "publicUrls": {
+    "es": [
+      "https://maletafeliz.com/es/guias/que-ver-en-orizaba-5-lugares/",
+      "https://maletafeliz.com/es/guias/que-ver-en-toyama-5-lugares/"
+    ],
+    "en": [
+      "https://maletafeliz.com/en/guides/things-to-do-orizaba-5-places/",
+      "https://maletafeliz.com/en/guides/things-to-do-toyama-5-places/"
+    ]
+  },
+  "sameDayUniqueVerifiedTopics": [
+    "orizaba",
+    "toyama"
+  ]
 }

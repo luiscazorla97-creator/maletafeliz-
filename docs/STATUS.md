@@ -566,3 +566,8 @@ Monterrey y Kagoshima: dos originales y cuatro versiones completas, con 16 fuent
 ## Dos guías nuevas verificadas: 2026-12-14 — tanda diaria
 
 Treviso y Raleigh: dos originales y cuatro versiones completas, con 16 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 285 originales y 570 versiones. Ambos proyectos Cloudflare completaron `55a3f104410063417562c273412b53d4c51215bc`. Sitemap: 1226 URLs. Guías completas en HTML: 570. CI: 1335 pruebas (1200 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-14-publication.json`.
+
+
+## Dos guías nuevas verificadas: 2026-12-15 — tanda diaria
+
+Orizaba y Toyama: dos originales y cuatro versiones completas, con 16 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 287 originales y 574 versiones. Ambos proyectos Cloudflare completaron `dca174ac710ee55f205ab912dc806822e1b3c7b7`. Sitemap: 1234 URLs. Guías completas en HTML: 574. CI: 1343 pruebas (1208 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-15-publication.json`.

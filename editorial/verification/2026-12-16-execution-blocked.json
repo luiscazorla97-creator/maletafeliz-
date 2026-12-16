@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "status": "blocked",
+  "recordedAt": "2026-12-16T17:06:43Z",
+  "publicationDay": "2026-12-16",
+  "timeZone": "America/New_York",
+  "automationId": "6ae8d9c1082481918ec7989b20373d6d",
+  "authorizedOriginals": 2,
+  "newOriginalsPublished": 0,
+  "newLocalizationsPublished": 0,
+  "priorSameDayUniqueVerifiedOriginals": 0,
+  "reservationCreated": false,
+  "articleDraftsApproved": false,
+  "publicationInventoryChanged": false,
+  "scheduleChanged": false,
+  "designOrAdvertisingChanged": false,
+  "repository": "luiscazorla97-creator/maletafeliz-",
+  "remoteHeadBeforeIncidentRecord": "ab0f5cc08f5d6b803f68bdc45d4f8fd5763224db",
+  "lastVerifiedPublication": {
+    "day": "2026-12-15",
+    "sourceCommit": "dca174ac710ee55f205ab912dc806822e1b3c7b7",
+    "verification": "editorial/verification/2026-12-15-publication.json"
+  },
+  "initialChecks": {
+    "checkedDay": "2026-12-16",
+    "githubReadAndWriteConfirmed": true,
+    "cloudflareProjectsHttpStatus": {
+      "maletafeliz-web": 200,
+      "maletafeliz-www": 200
+    },
+    "publicSitemapHttpStatus": 200,
+    "publicSitemapUrls": 1234,
+    "publishedOriginals": 287,
+    "localizedVersions": 574,
+    "planEntries": 288,
+    "photoRecords": 1252,
+    "citedSourceRecords": 1640,
+    "scannedBatchAndVerificationFiles": 235,
+    "foreignActiveLeases": 0,
+    "trackedFilesHashed": 11692
+  },
+  "failure": {
+    "kind": "cloud-executor-unavailable",
+    "environmentId": "ccarenv_b64_Y2NhcmVudl82ZmI4YTdiYjBmODQ4MTkxOTJlODcyN2M0NGVjODhjYg",
+    "observations": [
+      "Command creation failed: exec-server transport disconnected; recovery timed out.",
+      "The chat marked the selected environment unavailable.",
+      "A subsequent read-only command returned: No execution environment is selected for this turn.",
+      "The management status separately reported running/connected without a failure; that did not restore executable access.",
+      "Diagnostic metadata listed no retained captures. No raw diagnostic logs or credentials were requested."
+    ],
+    "rootCauseConfirmed": false,
+    "affectedCapabilities": [
+      "repository file operations in the cloud executor",
+      "documentary image download/optimization/visual review",
+      "npm run build:release and repository checks",
+      "authenticated Cloudflare deployment and public verification from the configured runtime"
+    ],
+    "githubConnectorStillReadable": true
+  },
+  "research": {
+    "status": "partial-unapproved",
+    "candidateTopics": [
+      "Cremona",
+      "Tucson"
+    ],
+    "topicsAddedToPlan": false,
+    "rawArchivesWrittenBeforeDisconnect": "/workspace/artifacts/maletafeliz-daily-two-d16/captures/",
+    "archivesReadableAfterDisconnect": false,
+    "completedEditorialEvidence": false,
+    "preliminaryHttpObservations": [
+      {
+        "url": "https://www.turismocremona.it/en/",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://www.museodelviolino.org/en/",
+        "finalUrl": "https://museodelviolino.org/en/",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://www.cattedraledicremona.it/",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://musei.comune.cremona.it/",
+        "finalUrl": "https://musei.comune.cremona.it/it",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://www.desertmuseum.org/visit/",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://www.nps.gov/sagu/planyourvisit/index.htm",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://sanxaviermission.org/",
+        "httpStatus": 202,
+        "usableAsReadEditorialEvidence": false
+      },
+      {
+        "url": "https://www.tucsonmuseumofart.org/visit/",
+        "httpStatus": 404,
+        "usableAsReadEditorialEvidence": false
+      },
+      {
+        "url": "https://tucsonpresidio.com/",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://www.visittucson.org/",
+        "httpStatus": 200
+      }
+    ],
+    "limits": "Preliminary responses and partial text/link inspection only. No completed research, document hashes exported from the disconnected workspace, photo licensing, manuscripts, content approvals or new public URLs claimed."
+  },
+  "resumeRequirements": [
+    "Restore executable access to the configured cloud workspace.",
+    "Synchronize main without discarding work and recheck all same-day batches and manual receipts.",
+    "Inspect preserved partial captures and current source availability; select valid topics and add them to the plan before native reservation.",
+    "Complete research, individual image licences, two original ES/EN guides, final-hash reviews, required builds/tests, both matching Cloudflare deployments and public verification before recording publication."
+  ],
+  "googleIndexationVerified": false,
+  "unattendedPublicationVerified": false,
+  "credentialValuesStored": false,
+  "paidServicesUsed": false,
+  "thirdPartyMessagesSent": false
+}

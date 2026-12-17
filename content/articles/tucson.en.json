@@ -1,0 +1,252 @@
+{
+  "id": "tucson",
+  "destinationId": "tucson",
+  "locale": "en",
+  "intent": "tucson-first-visit-five-history-and-culture-places",
+  "status": "published",
+  "title": "5 places to visit in Tucson: saguaros, art and history",
+  "slug": "things-to-do-tucson-5-places",
+  "description": "Plan five places in Tucson: Saguaro, the Desert Museum, San Xavier, Tucson Museum of Art and the Presidio, with tickets, closures and routes.",
+  "keyword": "things to do in Tucson",
+  "relatedQueries": [
+    "places to visit in Tucson",
+    "Saguaro National Park west district",
+    "Tucson desert and museums"
+  ],
+  "coverImageId": "d17-tu-desert-photo",
+  "relatedIds": [
+    "santa-fe-new-mexico",
+    "san-diego",
+    "las-vegas"
+  ],
+  "sources": [
+    {
+      "id": "d17-tu-art-admission",
+      "url": "https://www.tucsonmuseumofart.org/admissions/",
+      "title": "Tucson Museum of Art admissions",
+      "accessedAt": "2026-12-17T17:04:33.215Z",
+      "evidenceFile": "content/research/d17-tu-art-admission.json"
+    },
+    {
+      "id": "d17-tu-attractions",
+      "url": "https://www.visittucson.org/blog/post/12-must-see-attractions/",
+      "title": "Official Tucson attraction guide",
+      "accessedAt": "2026-12-17T17:04:35.911Z",
+      "evidenceFile": "content/research/d17-tu-attractions.json"
+    },
+    {
+      "id": "d17-tu-conditions",
+      "url": "https://www.nps.gov/sagu/planyourvisit/conditions.htm",
+      "title": "Park current conditions",
+      "accessedAt": "2026-12-17T17:05:42.188Z",
+      "evidenceFile": "content/research/d17-tu-conditions.json"
+    },
+    {
+      "id": "d17-tu-desert",
+      "url": "https://www.desertmuseum.org/visit/",
+      "title": "Arizona-Sonora Desert Museum",
+      "accessedAt": "2026-12-17T17:04:30.851Z",
+      "evidenceFile": "content/research/d17-tu-desert.json"
+    },
+    {
+      "id": "d17-tu-hiking-real",
+      "url": "https://www.nps.gov/sagu/planyourvisit/hiking-safety-information.htm",
+      "title": "Hiking safety",
+      "accessedAt": "2026-12-17T17:06:06.124Z",
+      "evidenceFile": "content/research/d17-tu-hiking-real.json"
+    },
+    {
+      "id": "d17-tu-patronato",
+      "url": "https://patronatosanxavier.org/",
+      "title": "Patronato San Xavier conservation and visits",
+      "accessedAt": "2026-12-17T17:06:06.570Z",
+      "evidenceFile": "content/research/d17-tu-patronato.json"
+    },
+    {
+      "id": "d17-tu-presidio-visit",
+      "url": "https://tucsonpresidio.com/visit-tucson-presidio-museum/",
+      "title": "Presidio visiting hours and admission",
+      "accessedAt": "2026-12-17T17:04:34.525Z",
+      "evidenceFile": "content/research/d17-tu-presidio-visit.json"
+    },
+    {
+      "id": "d17-tu-presidio",
+      "url": "https://tucsonpresidio.com/",
+      "title": "Tucson Presidio",
+      "accessedAt": "2026-12-17T17:04:31.755Z",
+      "evidenceFile": "content/research/d17-tu-presidio.json"
+    },
+    {
+      "id": "d17-tu-saguaro-fees",
+      "url": "https://www.nps.gov/sagu/planyourvisit/fees.htm",
+      "title": "Saguaro fees and passes",
+      "accessedAt": "2026-12-17T17:04:34.784Z",
+      "evidenceFile": "content/research/d17-tu-saguaro-fees.json"
+    },
+    {
+      "id": "d17-tu-saguaro",
+      "url": "https://www.nps.gov/sagu/planyourvisit/index.htm",
+      "title": "Saguaro National Park visitor planning",
+      "accessedAt": "2026-12-17T17:04:31.216Z",
+      "evidenceFile": "content/research/d17-tu-saguaro.json"
+    }
+  ],
+  "intro": [
+    "Tucson is not a collection of attractions you can comfortably link on foot. For a first visit, combine the historic centre with the Sonoran Desert landscape and give Mission San Xavier del Bac a separate travel block. This guide covers five distinct places: Saguaro National Park, Arizona-Sonora Desert Museum, San Xavier, Tucson Museum of Art and Presidio San Agustín del Tucson Museum. Together they offer cactus habitat, natural interpretation, religious heritage, art and urban memory.",
+    "The route works best when you group the park and Desert Museum to the west, with the two central museums on another day or time block. A long hike is not necessary for a meaningful visit, but a plan for heat, transport and opening times is. Prices and notices below come from official information read on December 17, 2026. Around Christmas, specific closures matter more than a generic list of places that assumes every door will be open."
+  ],
+  "quickFacts": [
+    {
+      "label": "Route structure",
+      "value": "Western desert, historic centre and mission separately"
+    },
+    {
+      "label": "Recommended park district",
+      "value": "Tucson Mountain District, west"
+    },
+    {
+      "label": "Weather planning",
+      "value": "Match outdoor activities to actual conditions"
+    },
+    {
+      "label": "Tickets",
+      "value": "Park, Desert Museum and central museums are separate products"
+    }
+  ],
+  "sections": [
+    {
+      "id": "saguaro",
+      "kind": "place",
+      "heading": "1. Saguaro National Park: choose a district before setting out",
+      "paragraphs": [
+        "The park name can be misleading when planning a city visit: it has two districts on opposite sides of Tucson. Tucson Mountain District is west and Rincon Mountain District east. The National Park Service places them about 30 miles apart, with an indicative driving time of 45–60 minutes. This route uses the west because it combines better with the Desert Museum. Its stands of saguaros let you observe the cactus in its own landscape rather than simply as a decorative feature beside a city road.",
+        "Start at Red Hills Visitor Center for maps, notices and an activity suited to your available time and ability. Published centre hours are 9am–5pm from October to May and 8am–4pm from June to September; they are not universal opening times for every park road and trail. A standard private-vehicle pass costs $25, covers the occupants and lasts seven days in both districts. Payment is cashless. Do not plan to drive Golden Gate Road between the Sendero Esperanza trailhead and Picture Rocks Road: NPS reports that section permanently closed to vehicles."
+      ],
+      "sourceIds": [
+        "d17-tu-saguaro",
+        "d17-tu-saguaro-fees",
+        "d17-tu-conditions"
+      ],
+      "imageId": "d17-tu-saguaro-photo"
+    },
+    {
+      "id": "desert",
+      "kind": "place",
+      "heading": "2. Arizona-Sonora Desert Museum: interpret the landscape",
+      "paragraphs": [
+        "At 2021 North Kinney Road, the Arizona-Sonora Desert Museum combines nature and interpretation on Tucson’s western side. It makes a useful partner to Saguaro by encouraging observation and identification rather than a succession of unexplained viewpoints. Its zoo and botanical-garden character also means you should not expect an entirely indoor, air-conditioned visit. Plan water, clothing and breaks around the day’s actual weather.",
+        "The operator recommends at least two hours and advertises opening 365 days a year. October–May hours are 8:30am–5pm daily. Summer hours differ and some Saturdays have evening programming, so do not apply the winter timetable to a July trip. Published general admission for ages 13–64 is $29.95; ages 3–12 pay $24.95, and children aged two and under enter free. Eligibility-based discounts require documentation. The Arizona/Sonora resident discount does not apply from December 24 through January 3. Museum admission does not include the national park entrance fee."
+      ],
+      "sourceIds": [
+        "d17-tu-desert",
+        "d17-tu-attractions"
+      ],
+      "imageId": "d17-tu-desert-photo"
+    },
+    {
+      "id": "mission",
+      "kind": "place",
+      "heading": "3. San Xavier del Bac: a mission within a living community",
+      "paragraphs": [
+        "San Xavier del Bac is in Wa:k, part of the Tohono O’odham Nation. Patronato San Xavier, which supports conservation and interpretation, identifies it as a National Historic Landmark. Visit Tucson includes it among the area’s historical attractions, but the mission is not a colonial stage set detached from the people who use it. Respect for the religious setting and community gives the visit more meaning than a search for an unobstructed facade photograph.",
+        "Patronato’s public docent tours are donation-based and their times vary by season. We do not give a fixed church opening or Mass time because these were not verified with the parish. Patronato’s homepage also contains differing references to facade scaffolding and conservation work; an archive photograph cannot guarantee a clear exterior on your date. Check visitor access and the programme before travelling. Special group and school tours are listed as temporarily suspended. The Christmas concerts held December 8–9, 2026 have already passed and are not an attraction available throughout the month."
+      ],
+      "sourceIds": [
+        "d17-tu-patronato",
+        "d17-tu-attractions"
+      ],
+      "imageId": "d17-tu-mission-photo"
+    },
+    {
+      "id": "art",
+      "kind": "place",
+      "heading": "4. Tucson Museum of Art: a cultural stop in the centre",
+      "paragraphs": [
+        "Tucson Museum of Art and Historic Block is at 140 North Main Avenue. Its programme includes areas such as art of the American West, Latin American art, Indigenous art and contemporary work, while the actual objects on view depend on exhibitions and rotations. For a visitor, it provides a change of perspective after the desert: a chance to consider how a region is represented and whose stories are told. Focus on selected galleries rather than assuming that any particular collection work is always displayed.",
+        "Published opening is Wednesday–Sunday, 10am–5pm; Monday and Tuesday are closed. Standard admission is $15, with concessions and free categories depending on age or identification. The website says under 17, which should not be read as including every 17-year-old. The first Friday of each month is pay-what-you-wish during regular hours. Public docent tours are advertised at 11:30am Wednesday–Sunday and included with admission; groups and specific requirements may need separate arrangements. Combine the museum with the Presidio as a central block without assuming a joint ticket or shared guided tour."
+      ],
+      "sourceIds": [
+        "d17-tu-art-admission",
+        "d17-tu-attractions"
+      ],
+      "imageId": "d17-tu-art-photo"
+    },
+    {
+      "id": "presidio",
+      "kind": "place",
+      "heading": "5. Presidio San Agustín del Tucson: understand the reconstruction",
+      "paragraphs": [
+        "The Presidio Museum, at 196 North Court Avenue, recreates the Spanish fort built in 1775. That distinction matters: it is not presented as an intact original eighteenth-century enclosure. Entry through an 1860s Sonoran row house and the remains of a much older pit house broaden the story beyond the fort. The spaces and interpretation let you compare ways of living and different periods in the history of Tucson’s inhabitants.",
+        "From October through April, published hours are Tuesday–Sunday, 10am–4pm, with final admission at 3:30pm. Standard adult admission is $9; ages 6–13 pay $6 and ages 0–5 enter free. May, June and late summer have different schedules, and the museum closes July 1–August 26. Upcoming holiday closures are December 24–25 and January 1. Walking tours, demonstrations and special activities have their own calendar. An advertised city walking tour on a particular morning does not establish that the museum itself opens that day, nor that every visit includes a demonstration."
+      ],
+      "sourceIds": [
+        "d17-tu-presidio",
+        "d17-tu-presidio-visit"
+      ],
+      "imageId": "d17-tu-presidio-photo"
+    },
+    {
+      "id": "moverse",
+      "kind": "practical",
+      "heading": "Group the places and plan the return journeys",
+      "paragraphs": [
+        "Think in three zones: centre, western desert and mission. Tucson Museum of Art and the Presidio form the urban sightseeing block; Saguaro west and the Desert Museum justify another outing. Arrange a separate journey to San Xavier after checking access. A vehicle can simplify these combinations. If using hired transport, check the return journey from the outlying visits too. We do not assume a direct public-transport connection between every entrance or provide an unverified transfer fare.",
+        "Avoiding a cross-city trip between the park’s districts saves a part of the day that is easy to underestimate. Seven-day admission allows you to spread Saguaro out; it does not oblige you to visit both sides. Wednesday–Sunday gives the best ordinary overlap for the central museums. On Tuesday the Presidio may open while the art museum is closed, and holiday exceptions override ordinary patterns. Choose accommodation according to the zone you want to revisit rather than an apparently short distance on a map."
+      ],
+      "sourceIds": [
+        "d17-tu-saguaro",
+        "d17-tu-saguaro-fees",
+        "d17-tu-art-admission",
+        "d17-tu-presidio-visit",
+        "d17-tu-patronato"
+      ]
+    },
+    {
+      "id": "seguridad",
+      "kind": "practical",
+      "heading": "Water, heat and budget decisions before walking",
+      "paragraphs": [
+        "NPS advises avoiding summer hiking during the hottest hours, 10am–4pm. Even winter visitors need water, sun protection, suitable footwear and a map; visitor centres can advise on appropriate routes. Do not select a hike from a photograph without checking its length, conditions and suitability for your abilities. During storms, avoid washes and canyons, and never attempt to drive through a flooded road. Cacti have spines and wildlife should be observed from a distance without touching or feeding it.",
+        "For an indicative budget, an adult paying standard admission at the Desert Museum, art museum and Presidio would total $53.95; a private-vehicle Saguaro pass adds $25 for the occupants. Food, fuel, transfers, purchases and donations are additional. This is not a universal per-person price: ages, passes and eligibility change the calculation. On a tighter budget, choose visits selectively and check the art museum’s first-Friday pay-what-you-wish option rather than assuming permanent free entry. Recheck prices when planning your date."
+      ],
+      "sourceIds": [
+        "d17-tu-hiking-real",
+        "d17-tu-conditions",
+        "d17-tu-saguaro-fees",
+        "d17-tu-desert",
+        "d17-tu-art-admission",
+        "d17-tu-presidio-visit"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Central block: choose Wednesday–Sunday and split Tucson Museum of Art and the Presidio between morning and afternoon, respecting the latter’s 3:30pm final entry. Check the timing of any guided activity before setting the order and leave a break for food instead of compressing two substantial visits.",
+    "Western block: check Saguaro conditions first. Depending on season and heat, begin with a suitable short activity in the west district and continue to the Desert Museum, or reverse the order. Do not add a long hike to both visits out of obligation, and do not use the section of Golden Gate Road closed to vehicles.",
+    "Additional block: give San Xavier another outing if the programme and access fit. A complete five-place route can be spread over several days. With only one day, choose the centre or the desert rather than assuming you can see all five with useful time at each."
+  ],
+  "faq": [
+    {
+      "question": "Which Saguaro district fits this route?",
+      "answer": "The west, Tucson Mountain District, because it groups better with the Desert Museum. The eastern district offers another experience and is separated by the city. Standard admission lasts seven days in both districts, so you can return without squeezing both into one outing."
+    },
+    {
+      "question": "Is the Desert Museum included in park admission?",
+      "answer": "No. Arizona-Sonora Desert Museum and Saguaro National Park have separate tickets and charges. Check what each product covers. Geographic proximity does not create shared admission, and confusing the two can leave a gap in your trip budget."
+    },
+    {
+      "question": "Can I visit Tucson in summer?",
+      "answer": "A summer visit needs more adjustment for heat: hours change and NPS recommends avoiding hikes from 10am to 4pm. Prioritise activities suitable for the actual conditions and indoor museums where appropriate. An early departure alone is not a guarantee of safety."
+    },
+    {
+      "question": "Are all five places open at Christmas?",
+      "answer": "No. The Presidio closes December 24–25 and January 1. The Desert Museum advertises year-round opening, but that does not open other museums or confirm tours at San Xavier. Each institution has its own calendar, which should be checked again before travelling."
+    },
+    {
+      "question": "Is the Presidio the original fort from 1775?",
+      "answer": "The museum describes itself as a re-creation of the Spanish fort built in 1775. It also interprets other periods through a nineteenth-century Sonoran house and earlier remains. Understanding that distinction makes the visit more useful and avoids assigning the same age to every wall."
+    }
+  ],
+  "conclusion": "Tucson rewards a visit that treats the desert as more than a road between museums and heritage as inseparable from living communities. Organise these five places by zone, choose realistic hours and let actual conditions set the pace outdoors. To extend a Southwestern trip, compare our Santa Fe, San Diego and Las Vegas guides without treating those cities as nearby excursions from one another.",
+  "publishedAt": "2026-12-17T17:31:05.983Z",
+  "updatedAt": "2026-12-17T17:31:05.983Z"
+}

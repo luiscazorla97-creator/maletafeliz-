@@ -1,0 +1,39 @@
+{
+  "id": "d17-tu-hiking-real",
+  "url": "https://www.nps.gov/sagu/planyourvisit/hiking-safety-information.htm",
+  "title": "Hiking safety",
+  "requestedAt": "2026-12-17T17:06:05.886Z",
+  "facts": [
+    {
+      "fact": "NPS cautions about heat, hydration, sun protection, footwear, maps and spiny plants; avoid summer hiking 10:00–16:00. Winter still requires water.",
+      "location": "General safety guidance"
+    },
+    {
+      "fact": "Do not drive through flooded roads or enter washes/canyons during nearby or upstream storms. Consult rangers and plan for actual conditions. Article omits medical first-aid instructions and blanket safety guarantees.",
+      "location": "General safety guidance"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-17T17:06:06.124Z",
+  "finalUrl": "https://www.nps.gov/sagu/planyourvisit/hiking-safety-information.htm",
+  "httpStatus": 200,
+  "contentType": "text/html;charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "e15e61bf4cf04439bc10f91fed10d542b868812b8372729bc8f092dd88bbd3af",
+  "contentSha256": "e15e61bf4cf04439bc10f91fed10d542b868812b8372729bc8f092dd88bbd3af",
+  "textSha256": "23f909cfc11478729c1b879b0efc2971933daccffdcccdc83f1a960c9b9204ad",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d17/captures/d17-tu-hiking-real.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d17/captures/d17-tu-hiking-real.txt",
+  "responseBytes": 45018,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://www.nps.gov/sagu/planyourvisit/hiking-safety-information.htm",
+  "readExcerpt": {
+    "text": "avoid the intense heat during the hours of 10 am - 4 pm.",
+    "location": "General safety guidance"
+  },
+  "reviewer": "Codex /root — relevant official sections actually read",
+  "reviewedAt": "2026-12-17T17:08:00.212120+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Checked facts and short excerpt; full response retained privately."
+}

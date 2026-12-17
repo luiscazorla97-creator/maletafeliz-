@@ -1,0 +1,43 @@
+{
+  "id": "d17-tu-conditions",
+  "url": "https://www.nps.gov/sagu/planyourvisit/conditions.htm",
+  "title": "Park current conditions",
+  "requestedAt": "2026-12-17T17:05:41.922Z",
+  "facts": [
+    {
+      "fact": "Red Hills Visitor Center in the west lists 09:00–17:00 October–May and 08:00–16:00 June–September, with water on the patio. These are not universal park/trail hours.",
+      "location": "West road closure and visitor centre"
+    },
+    {
+      "fact": "Golden Gate Road between Sendero Esperanza trailhead and Picture Rocks Road is permanently closed to vehicles and converted to a multi-use trail.",
+      "location": "West road closure and visitor centre"
+    },
+    {
+      "fact": "Heat and monsoon flash floods affect planning. The September 9, 2026 update does not guarantee unchanged conditions; consult current alerts before visiting.",
+      "location": "West road closure and visitor centre"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-17T17:05:42.188Z",
+  "finalUrl": "https://www.nps.gov/sagu/planyourvisit/conditions.htm",
+  "httpStatus": 200,
+  "contentType": "text/html;charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "084b556bdecb9b21b27a3e5ec1fe02bf7e2a2493d2761b9c2d670f67091b4277",
+  "contentSha256": "084b556bdecb9b21b27a3e5ec1fe02bf7e2a2493d2761b9c2d670f67091b4277",
+  "textSha256": "274d3ff7256faa91c64bf2969a876080d0127e837a073629660c5c86102a4c5c",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d17/captures/d17-tu-conditions.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d17/captures/d17-tu-conditions.txt",
+  "responseBytes": 52407,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://www.nps.gov/sagu/planyourvisit/conditions.htm",
+  "readExcerpt": {
+    "text": "Golden Gate Road is permanently closed to vehicle traffic",
+    "location": "West road closure and visitor centre"
+  },
+  "reviewer": "Codex /root — relevant official sections actually read",
+  "reviewedAt": "2026-12-17T17:08:00.211885+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Checked facts and short excerpt; full response retained privately."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-18",
+  "timeZone": "America/New_York",
+  "createdAt": "2026-12-18T17:02:11.215Z",
+  "status": "reserved-not-generated",
+  "topicIds": [
+    "colima",
+    "otsu"
+  ],
+  "requestedCount": 2,
+  "publishedCount": 0,
+  "errors": [],
+  "execution": {
+    "executionId": "4d43fe0e-3957-4f9e-9854-ee99c46274b9",
+    "status": "active",
+    "heartbeatAt": "2026-12-18T17:02:11.245337+00:00",
+    "leaseUntil": "2026-12-18T23:02:11.245337+00:00"
+  },
+  "dailyCensus": {
+    "date": "2026-12-18",
+    "timeZone": "America/New_York",
+    "priorVerifiedUniqueOriginals": 0,
+    "authorizedTarget": 2,
+    "checkedAllBatchesAndManualReceipts": true
+  }
+}

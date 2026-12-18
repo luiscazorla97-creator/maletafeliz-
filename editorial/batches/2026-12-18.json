@@ -2,19 +2,20 @@
   "id": "2026-12-18",
   "timeZone": "America/New_York",
   "createdAt": "2026-12-18T17:02:11.215Z",
-  "status": "reserved-not-generated",
+  "status": "published",
   "topicIds": [
     "colima",
     "otsu"
   ],
   "requestedCount": 2,
-  "publishedCount": 0,
+  "publishedCount": 2,
   "errors": [],
   "execution": {
     "executionId": "4d43fe0e-3957-4f9e-9854-ee99c46274b9",
-    "status": "active",
-    "heartbeatAt": "2026-12-18T17:02:11.245337+00:00",
-    "leaseUntil": "2026-12-18T23:02:11.245337+00:00"
+    "status": "completed-verified",
+    "heartbeatAt": "2026-12-18T17:49:17.036Z",
+    "leaseUntil": "2026-12-18T17:49:17.036Z",
+    "completedAt": "2026-12-18T17:49:17.036Z"
   },
   "dailyCensus": {
     "date": "2026-12-18",
@@ -22,5 +23,32 @@
     "priorVerifiedUniqueOriginals": 0,
     "authorizedTarget": 2,
     "checkedAllBatchesAndManualReceipts": true
-  }
+  },
+  "publishedTopicIds": [
+    "colima",
+    "otsu"
+  ],
+  "verifiedTopicCount": 2,
+  "localizedVersionsPublished": 4,
+  "documentaryPhotosPublished": 10,
+  "optimizedPhotoFiles": 50,
+  "citedSourceDocuments": 18,
+  "publishedCommit": "cbecc46a54d5d161e9d09f43a8d66f6a9cf7e94c",
+  "publiclyVerifiedAt": "2026-12-18T17:49:17.036Z",
+  "firstPublicationNewYorkDate": "2026-12-18",
+  "publicVerification": "editorial/verification/2026-12-18-publication.json",
+  "publicUrls": {
+    "es": [
+      "https://maletafeliz.com/es/guias/que-ver-en-colima-5-lugares/",
+      "https://maletafeliz.com/es/guias/que-ver-en-otsu-5-lugares/"
+    ],
+    "en": [
+      "https://maletafeliz.com/en/guides/things-to-do-colima-5-places/",
+      "https://maletafeliz.com/en/guides/things-to-do-otsu-5-places/"
+    ]
+  },
+  "sameDayUniqueVerifiedTopics": [
+    "colima",
+    "otsu"
+  ]
 }

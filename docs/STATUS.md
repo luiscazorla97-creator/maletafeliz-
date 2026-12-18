@@ -576,3 +576,8 @@ Orizaba y Toyama: dos originales y cuatro versiones completas, con 16 fuentes of
 ## Dos guías nuevas verificadas: 2026-12-17 — tanda diaria
 
 Cremona y Tucson: dos originales y cuatro versiones completas, con 18 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 289 originales y 578 versiones. Ambos proyectos Cloudflare completaron `a1f4be26dda137e22ec6642d8a84ea3616426d64`. Sitemap: 1242 URLs. Guías completas en HTML: 578. CI: 1351 pruebas (1216 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-17-publication.json`.
+
+
+## Dos guías nuevas verificadas: 2026-12-18 — tanda diaria
+
+Colima y Ōtsu: dos originales y cuatro versiones completas, con 18 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 291 originales y 582 versiones. Ambos proyectos Cloudflare completaron `cbecc46a54d5d161e9d09f43a8d66f6a9cf7e94c`. Sitemap: 1250 URLs. Guías completas en HTML: 582. CI: 1359 pruebas (1224 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-18-publication.json`.

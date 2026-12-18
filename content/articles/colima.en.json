@@ -1,0 +1,225 @@
+{
+  "id": "colima",
+  "destinationId": "colima",
+  "locale": "en",
+  "intent": "colima-first-visit-five-history-and-culture-places",
+  "status": "published",
+  "title": "5 places to visit in Colima: history, plazas and archaeology",
+  "slug": "things-to-do-colima-5-places",
+  "description": "Explore five places in Colima: the cathedral, Regional History Museum, La Campana, El Chanal and Piedra Lisa, with practical route planning.",
+  "keyword": "things to do in Colima",
+  "relatedQueries": [
+    "places to visit in Colima",
+    "La Campana and El Chanal",
+    "Colima historic centre"
+  ],
+  "coverImageId": "d18-co-cathedral-photo",
+  "relatedIds": [
+    "guadalajara",
+    "morelia",
+    "patzcuaro"
+  ],
+  "sources": [
+    {
+      "id": "d18-co-campana-operator",
+      "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-cerro-de-la-campana",
+      "title": "La Campana operator page linked by federal cultural registry",
+      "accessedAt": "2026-12-18T17:03:13.229Z",
+      "evidenceFile": "content/research/d18-co-campana-operator.json"
+    },
+    {
+      "id": "d18-co-campana-sic",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=24",
+      "title": "La Campana official cultural registry",
+      "accessedAt": "2026-12-18T17:02:06.123Z",
+      "evidenceFile": "content/research/d18-co-campana-sic.json"
+    },
+    {
+      "id": "d18-co-cathedral",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=catedral&table_id=14",
+      "title": "Colima cathedral official cultural registry",
+      "accessedAt": "2026-12-18T17:02:06.640Z",
+      "evidenceFile": "content/research/d18-co-cathedral.json"
+    },
+    {
+      "id": "d18-co-chanal",
+      "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-el-chanal",
+      "title": "El Chanal archaeological zone",
+      "accessedAt": "2026-12-18T16:59:00.350Z",
+      "evidenceFile": "content/research/d18-co-chanal.json"
+    },
+    {
+      "id": "d18-co-city",
+      "url": "https://visitacolima.mx/conoce-colima/colima",
+      "title": "Colima official city sights",
+      "accessedAt": "2026-12-18T17:00:25.581Z",
+      "evidenceFile": "content/research/d18-co-city.json"
+    },
+    {
+      "id": "d18-co-regional-sic",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=962",
+      "title": "Colima regional museum registry",
+      "accessedAt": "2026-12-18T17:02:07.284Z",
+      "evidenceFile": "content/research/d18-co-regional-sic.json"
+    },
+    {
+      "id": "d18-co-regional",
+      "url": "https://www.inah.gob.mx/museos/museo-regional-de-historia-de-colima",
+      "title": "Regional history museum",
+      "accessedAt": "2026-12-18T16:59:01.419Z",
+      "evidenceFile": "content/research/d18-co-regional.json"
+    }
+  ],
+  "intro": [
+    "Colima combines a compact historic centre with two archaeological sites that reveal another scale of its past. For a first visit, this guide selects five places: the Cathedral Basilica, Regional History Museum, La Campana, El Chanal and Piedra Lisa park. La Campana is in neighbouring Villa de Álvarez. Including it in a Colima itinerary does not make the two municipalities interchangeable or turn every journey into a walk from the main square.",
+    "The practical approach is to separate the central sights from archaeological outings. One detail needs particular care: official Regional History Museum listings disagree about admission and Sunday opening. Reviewed on December 18, 2026, this guide retains that uncertainty and uses the current INAH operator information for archaeological entrance fees. It does not assume that every institution opens daily or that one ticket covers all five visits."
+  ],
+  "quickFacts": [
+    {
+      "label": "Travel focus",
+      "value": "Urban history and western Mexican archaeology"
+    },
+    {
+      "label": "Central block",
+      "value": "Cathedral and Regional History Museum"
+    },
+    {
+      "label": "Separate outings",
+      "value": "La Campana and El Chanal require transport planning"
+    },
+    {
+      "label": "Practical caution",
+      "value": "Confirm museum admission and Sunday access"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cathedral",
+      "kind": "place",
+      "heading": "1. Cathedral Basilica: start with the city centre’s architecture",
+      "paragraphs": [
+        "Colima Cathedral Basilica stands at Reforma 21, on the corner of Francisco I. Madero. The federal cultural registry dates its construction to 1862. Look at the facade before entering to place the visit within its urban setting: the cathedral belongs to the central group of porticoes and buildings identified in official tourism information. You can begin understanding the relationship between religious architecture, public space and everyday city life without adding another excursion.",
+        "Allow time to examine the building’s form and towers from accessible viewpoints around it. If the church is open and worship permits, continue with a respectful interior visit. The Mass times in the cultural listing are religious-service times, not a continuous tourist-opening schedule. If a ceremony is taking place, keep your distance and return later. The documentary image accompanying the guide is an archive photograph and does not certify the current condition or accessibility of every part of the building."
+      ],
+      "sourceIds": [
+        "d18-co-cathedral",
+        "d18-co-city",
+        "d18-co-regional"
+      ],
+      "imageId": "d18-co-cathedral-photo"
+    },
+    {
+      "id": "regional",
+      "kind": "place",
+      "heading": "2. Regional History Museum: connect objects with the landscape",
+      "paragraphs": [
+        "At Portal Morelos 1, the Regional History Museum occupies a former house that also served as a hotel before becoming a museum in 1988. Its interpretation connects archaeology with regional history. Galleries address ceramics from different periods, animal representations and funerary practices before moving into social changes following European contact. Use it to develop questions for your archaeological visits rather than encountering platforms without any cultural context.",
+        "There is a specific planning uncertainty. INAH lists Tuesday–Saturday opening from 9am–2pm and 4–6pm, while the Cultural Information System includes Sunday. The fees also differ, so presenting one amount as if the sources agreed would be misleading. Confirm current admission and opening directly before making the museum the anchor of your day. Both listings include the 2–4pm break. Use that interval for lunch or a rest rather than arriving during an interruption in access. No guaranteed Sunday visit or universal free entry is assumed."
+      ],
+      "sourceIds": [
+        "d18-co-regional",
+        "d18-co-regional-sic"
+      ],
+      "imageId": "d18-co-regional-photo"
+    },
+    {
+      "id": "campana",
+      "kind": "place",
+      "heading": "3. La Campana: look for the organisation of an ancient town",
+      "paragraphs": [
+        "La Campana archaeological site lies northwest of the capital in Villa de Álvarez, beside the Periférico Norte corridor. Its interest extends beyond a single platform. INAH describes streets, drainage, plazas and spaces with administrative, religious and residential functions. As you follow the permitted visitor areas, look for relationships between those elements. This makes the site an opportunity to read an urban settlement rather than simply photograph a mound or assign it automatically to better-known cultures elsewhere in Mexico.",
+        "The operator lists Monday–Sunday opening from 9am–5pm. The general fee consulted is 145 pesos, with an 80-peso rate for Mexican nationals and foreign residents in Mexico; check the required documentation. An older cultural listing retains another price, so the current INAH page is the reference used here, subject to change. Distinguish the archaeological visitor zone from surrounding land and recreational services. An admission ticket should not be treated as permission to climb every structure or enter every part of the wider landscape."
+      ],
+      "sourceIds": [
+        "d18-co-campana-operator",
+        "d18-co-campana-sic"
+      ],
+      "imageId": "d18-co-campana-photo"
+    },
+    {
+      "id": "chanal",
+      "kind": "place",
+      "heading": "4. El Chanal: another perspective on Colima’s past",
+      "paragraphs": [
+        "El Chanal adds a different context to the archaeological comparison. INAH describes ceremonial and residential platforms, plazas, altars and a ballcourt, with the main occupation placed between 1100 and 1400 CE. Pay attention to the layout and reliefs interpreted at the site. A museum visit can help connect architecture with material culture, but it does not mean that every object displayed in the museum comes from this particular settlement.",
+        "Access leads north from the city towards El Chanal village and then through local streets to the public entrance. This is not an immediate continuation of the cathedral sightseeing circuit. Official information lists Tuesday–Sunday, 9am–6pm, with a general fee of 145 pesos and an 80-peso rate for Mexican nationals and foreign residents in Mexico. Arrange the return journey as well as arrival, and check the entrance location. Monday does not fit the published ordinary schedule. Archaeological paths and surfaces also call for suitable footwear and attention to the day’s weather."
+      ],
+      "sourceIds": [
+        "d18-co-chanal"
+      ],
+      "imageId": "d18-co-chanal-photo"
+    },
+    {
+      "id": "piedra",
+      "kind": "place",
+      "heading": "5. Piedra Lisa park: a break with a local story",
+      "paragraphs": [
+        "Piedra Lisa offers a change of pace after the museum and archaeological visits. State tourism information describes the large volcanic rock that gives the park its name and serves as a slide. According to a popular local story, anyone who slides on it will return to Colima. Treat that as a legend rather than a travel promise or a reason to assume the activity suits every visitor. You can also get to know the place by observing it and spending time in its surroundings.",
+        "This can be a family stop or a short break according to the park’s condition and the services available when you arrive. We do not give an unverified universal opening schedule, entrance fee or promise that every additional play feature will operate. Follow local instructions and assess the surface before using the rock. With children, plan the stop around their needs instead of adding activities simply to complete a list. The image documents the location without implying that an older photograph shows its exact current arrangement."
+      ],
+      "sourceIds": [
+        "d18-co-city"
+      ],
+      "imageId": "d18-co-piedra-photo"
+    },
+    {
+      "id": "organizar",
+      "kind": "practical",
+      "heading": "Organise the route around actual access and transport",
+      "paragraphs": [
+        "Group the cathedral and Regional History Museum into one central block with enough flexibility for their schedules. Give La Campana and El Chanal separate transport plans, including a confirmed return. We do not quote a driving time or taxi price because neither was verified for your specific itinerary. Relative proximity on a map does not turn the archaeological sites into a single walk or establish a shared transport service between their gates.",
+        "A Tuesday–Saturday visit fits the museum and El Chanal’s common published opening pattern. La Campana offers more flexibility because its listing includes Monday. For Sunday, verify the museum first before deciding the order. With just one day, the centre plus one archaeological site is more useful than rushing all five stops. More time allows a thoughtful comparison between the sites and leaves room for rest, rather than using a fixed sightseeing quota to dictate the pace."
+      ],
+      "sourceIds": [
+        "d18-co-regional",
+        "d18-co-regional-sic",
+        "d18-co-chanal",
+        "d18-co-campana-operator"
+      ]
+    },
+    {
+      "id": "presupuesto",
+      "kind": "practical",
+      "heading": "Budget, local food and practical choices",
+      "paragraphs": [
+        "At the published rates consulted, the two archaeological sites total 290 pesos at the general rate or 160 pesos if you qualify as a Mexican national or foreign resident in Mexico. These are two independent tickets. The illustration excludes the museum, transport, food and any additional spending. It does not assume universal free Sundays or concessions without verified conditions. Keep flexibility in your budget and recheck the rules before purchasing.",
+        "The midday break is an opportunity to explore Colima’s food without making a particular restaurant compulsory. State tourism highlights sopitos, pozole seco and traditional drinks such as tuba. Ask about ingredients, portions and current prices at the establishment you choose. Generic labels on a tourism webpage do not establish the cost of a meal. Outdoor visits also need water and protection appropriate to actual conditions. This cultural route does not include a volcano climb or adventure sports, which would require separate planning and information."
+      ],
+      "sourceIds": [
+        "d18-co-campana-operator",
+        "d18-co-chanal",
+        "d18-co-city"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Central block: begin with the cathedral facade and its urban setting. Visit the Regional History Museum before the 2pm break or after 4pm once opening and admission are confirmed. Leave a proper food break instead of treating lunch as something to squeeze between rushed stops.",
+    "Archaeological block: choose La Campana or El Chanal according to the day and available transport. If visiting both, allow substantial flexibility or use different days. Do not apply one site’s opening hours to the other, and plan the return from the village or peripheral entrance.",
+    "Rest block: add Piedra Lisa when it fits the route and local conditions. If time is short, preserve the visit you care about most rather than cutting every stop down. This is an organisational suggestion, not a combined admission product or a booked guided programme."
+  ],
+  "faq": [
+    {
+      "question": "Are Colima and La Campana in the same municipality?",
+      "answer": "No. La Campana is in Villa de Álvarez beside Colima’s urban area. The guide includes it as a nearby outing while retaining that geographical distinction, helping you plan transport to the correct archaeological entrance."
+    },
+    {
+      "question": "Can I visit both archaeological sites on Monday?",
+      "answer": "La Campana lists Monday–Sunday, 9am–5pm; El Chanal lists Tuesday–Sunday, 9am–6pm. Do not transfer one site’s opening pattern to the other. Check operational notices again before travelling."
+    },
+    {
+      "question": "How much does the Regional History Museum cost?",
+      "answer": "The official listings consulted disagree about admission and Sunday opening. We therefore do not present one amount as a guaranteed current price. Ask the museum for your date and allow for the 2–4pm closure interval shown by both sources."
+    },
+    {
+      "question": "Do I have to slide on Piedra Lisa?",
+      "answer": "No. The local story connects sliding with returning to Colima, but you can appreciate the place without taking part. Follow park rules, consider the surface conditions and respect the needs of everyone travelling with you."
+    },
+    {
+      "question": "How can I extend a cultural trip in western Mexico?",
+      "answer": "Our Guadalajara, Morelia and Pátzcuaro guides provide other cultural routes to compare. They need their own travel plans and overnight arrangements; this guide does not treat them as automatically nearby or suitable for the same short outing."
+    }
+  ],
+  "conclusion": "Colima works best when the centre and archaeological sites help explain each other. Choose a pace that allows observation, keep admissions separate and resolve calendar differences before setting out. Architecture, objects, former urban spaces and a popular local tradition can form a specific, useful route without relying on unsupported promises.",
+  "publishedAt": "2026-12-18T17:17:15.964Z",
+  "updatedAt": "2026-12-18T17:17:15.964Z"
+}

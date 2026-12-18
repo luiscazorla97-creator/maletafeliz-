@@ -1,0 +1,257 @@
+{
+  "id": "otsu",
+  "destinationId": "otsu",
+  "locale": "es",
+  "intent": "otsu-first-visit-five-history-and-culture-places",
+  "status": "published",
+  "title": "Qué ver en Ōtsu: 5 lugares entre el lago Biwa, canales y templos",
+  "slug": "que-ver-en-otsu-5-lugares",
+  "description": "Qué ver en Ōtsu: puerto del lago Biwa, canal, Mii-dera, Ishiyama-dera y Hiyoshi Taisha, con entradas, transporte y avisos de invierno.",
+  "keyword": "qué ver en Ōtsu",
+  "relatedQueries": [
+    "lugares que visitar en Otsu",
+    "lago Biwa desde Kioto",
+    "templos de Otsu y canal"
+  ],
+  "coverImageId": "d18-ot-port-photo",
+  "relatedIds": [
+    "kyoto",
+    "uji",
+    "nara"
+  ],
+  "sources": [
+    {
+      "id": "d18-ot-canal",
+      "url": "https://otsu.or.jp/en/thingstodo/spot107/",
+      "title": "Otsu-side Lake Biwa Canal",
+      "accessedAt": "2026-12-18T17:02:57.317Z",
+      "evidenceFile": "content/research/d18-ot-canal.json"
+    },
+    {
+      "id": "d18-ot-hiyoshi-access",
+      "url": "https://hiyoshitaisha.jp/access/index.html",
+      "title": "Hiyoshi access",
+      "accessedAt": "2026-12-18T17:00:38.889Z",
+      "evidenceFile": "content/research/d18-ot-hiyoshi-access.json"
+    },
+    {
+      "id": "d18-ot-hiyoshi",
+      "url": "https://hiyoshitaisha.jp/",
+      "title": "Hiyoshi Taisha",
+      "accessedAt": "2026-12-18T16:59:11.222Z",
+      "evidenceFile": "content/research/d18-ot-hiyoshi.json"
+    },
+    {
+      "id": "d18-ot-ishi-en",
+      "url": "https://www.ishiyamadera.or.jp/en",
+      "title": "Ishiyama official English guide",
+      "accessedAt": "2026-12-18T17:00:34.080Z",
+      "evidenceFile": "content/research/d18-ot-ishi-en.json"
+    },
+    {
+      "id": "d18-ot-ishi-photos",
+      "url": "https://www.ishiyamadera.or.jp/about/shooting",
+      "title": "Ishiyama photography rules",
+      "accessedAt": "2026-12-18T17:00:35.161Z",
+      "evidenceFile": "content/research/d18-ot-ishi-photos.json"
+    },
+    {
+      "id": "d18-ot-ishi-visit",
+      "url": "https://www.ishiyamadera.or.jp/guide/fee",
+      "title": "Ishiyama visit rates",
+      "accessedAt": "2026-12-18T17:00:32.168Z",
+      "evidenceFile": "content/research/d18-ot-ishi-visit.json"
+    },
+    {
+      "id": "d18-ot-mii-dmo",
+      "url": "https://otsu.or.jp/en/thingstodo/spot75/",
+      "title": "Mii-dera tourism guide",
+      "accessedAt": "2026-12-18T17:02:12.257Z",
+      "evidenceFile": "content/research/d18-ot-mii-dmo.json"
+    },
+    {
+      "id": "d18-ot-mii-hours",
+      "url": "https://miidera1200.jp/info/%e4%b8%89%e4%ba%95%e5%af%ba%e6%8b%9d%e8%a6%b3%e6%99%82%e9%96%93%e5%a4%89%e6%9b%b4%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+      "title": "Mii-dera changed opening hours",
+      "accessedAt": "2026-12-18T17:02:15.741Z",
+      "evidenceFile": "content/research/d18-ot-mii-hours.json"
+    },
+    {
+      "id": "d18-ot-miivisit",
+      "url": "https://miidera1200.jp/information",
+      "title": "Mii-dera visit information",
+      "accessedAt": "2026-12-18T17:00:37.438Z",
+      "evidenceFile": "content/research/d18-ot-miivisit.json"
+    },
+    {
+      "id": "d18-ot-port-access",
+      "url": "https://www.biwakokisen.co.jp/en/access_en_1.html",
+      "title": "Otsu Port access",
+      "accessedAt": "2026-12-18T17:00:40.329Z",
+      "evidenceFile": "content/research/d18-ot-port-access.json"
+    },
+    {
+      "id": "d18-ot-port",
+      "url": "https://www.biwakokisen.co.jp/en/",
+      "title": "Lake Biwa boat operator",
+      "accessedAt": "2026-12-18T16:59:12.550Z",
+      "evidenceFile": "content/research/d18-ot-port.json"
+    }
+  ],
+  "intro": [
+    "Ōtsu es una alternativa práctica para combinar el lago Biwa con patrimonio religioso cerca de Kioto, siempre que no confundas una conexión ferroviaria corta con un itinerario completo. Los cinco lugares de esta guía son el puerto de Ōtsu, el tramo local del canal del lago Biwa, Mii-dera, Ishiyama-dera y Hiyoshi Taisha. El puerto, el canal y Mii-dera forman un bloque central; Ishiyama queda al sur y el santuario de Hiyoshi pertenece al área de Sakamoto, al pie del monte Hiei.",
+    "Esta división evita cruzar la ciudad sin necesidad y permite elegir según tus intereses. También ayuda a interpretar las entradas: pagar el acceso a un recinto no abre automáticamente sus salones interiores, exposiciones o actividades. La revisión del 18 de diciembre de 2026 incluye tarifas ordinarias, cambios de horario y cierres estacionales. En invierno se puede organizar un paseo junto al agua, pero no se deben prometer flores de cerezo, recorridos en barco por el canal ni todos los interiores abiertos."
+  ],
+  "quickFacts": [
+    {
+      "label": "Tipo de visita",
+      "value": "Lago, patrimonio y paseos urbanos"
+    },
+    {
+      "label": "Tres zonas",
+      "value": "Centro; Ishiyama al sur; Sakamoto al norte"
+    },
+    {
+      "label": "Llegada desde Kioto",
+      "value": "Distinguir JR Ōtsu, Biwako-Hamaotsu y las estaciones de cada templo"
+    },
+    {
+      "label": "Entradas básicas",
+      "value": "Mii-dera, Ishiyama-dera y Hiyoshi Taisha tienen accesos separados"
+    }
+  ],
+  "sections": [
+    {
+      "id": "port",
+      "kind": "place",
+      "heading": "1. Puerto de Ōtsu: empezar por el lago sin comprar un crucero",
+      "paragraphs": [
+        "El puerto permite situar la ciudad frente al lago Biwa antes de entrar en templos y jardines. Un paseo por las zonas públicas de la orilla funciona como visita propia: observar el agua, el movimiento del puerto y la relación con la ciudad no exige contratar una navegación. Elegí el tiempo de estancia según viento, temperatura y visibilidad. La fotografía de archivo ilustra el puerto, sin asegurar que un barco concreto esté atracado o que una fuente funcione durante tu visita.",
+        "Para llegar, el operador lacustre indica aproximadamente tres minutos a pie desde la estación Keihan Biwako-Hamaotsu; desde JR Ōtsu, su información general orienta a unos quince minutos caminando. Son estaciones distintas. Si querés navegar, Michigan Cruise recorre el lago meridional desde Ōtsu, mientras los servicios a Chikubushima salen de Nagahama o Imazu. No intercambies esos puertos en una reserva. Las salidas ordinarias sin reserva están sujetas a disponibilidad; comidas a bordo, grupos y determinados embarques tienen condiciones específicas. No damos una tarifa o salida de barco sin comprobar tu fecha."
+      ],
+      "sourceIds": [
+        "d18-ot-port",
+        "d18-ot-port-access"
+      ],
+      "imageId": "d18-ot-port-photo"
+    },
+    {
+      "id": "canal",
+      "kind": "place",
+      "heading": "2. Canal del lago Biwa: observar una infraestructura todavía activa",
+      "paragraphs": [
+        "El canal permite leer otra relación entre Ōtsu y Kioto: el traslado de agua, mercancías y energía durante la modernización de la región. El primer canal se completó en 1890. En el lado de Ōtsu, la información turística destaca la esclusa y la entrada oriental del primer túnel, con su trabajo de ladrillo y piedra. Estos elementos no son el Keage Incline ni el acueducto de Nanzen-ji, que pertenecen al tramo de Kioto; una búsqueda por el mismo nombre puede mostrar fotografías de lugares diferentes.",
+        "Acercate por las vías de acceso permitidas, cerca de la estación Mii-dera, y observá el recorrido desde los espacios públicos. El canal sigue cumpliendo funciones de abastecimiento y generación eléctrica: no es una invitación a entrar en túneles, esclusas o instalaciones de servicio. Las navegaciones del canal se describen como estacionales, en primavera y otoño, y no las tratamos como una actividad disponible durante todo diciembre. La foto documental muestra el lado de Ōtsu en otra estación; el estado de la vegetación y las iluminaciones cambia según el calendario."
+      ],
+      "sourceIds": [
+        "d18-ot-canal"
+      ],
+      "imageId": "d18-ot-canal-photo"
+    },
+    {
+      "id": "mii",
+      "kind": "place",
+      "heading": "3. Mii-dera: recorrer los edificios sin seguir horarios antiguos",
+      "paragraphs": [
+        "Mii-dera, cuyo nombre formal es Nagarasan Onjō-ji, es la sede principal de la escuela Tendai Jimon. Su salón Kondō, reconstruido en 1599 y declarado Tesoro Nacional, permite observar la escala y los detalles de la arquitectura del conjunto. La tradición de sus campanas y el recorrido hacia Kannon-dō añaden otros motivos para dedicarle tiempo. Las historias sobre el agua utilizada por emperadores o las campanas de Benkei se presentan como tradiciones del templo; no hace falta convertirlas en hechos comprobados para entender su valor cultural.",
+        "El horario ordinario actual es de 9:00 a 16:30, con recepción de entradas hasta las 16:00. Un aviso oficial confirma que la antigua franja de 8:00 a 17:00 dejó de aplicarse en octubre de 2024. La entrada general de adulto publicada es de 800 yenes; las actividades especiales y el alojamiento no se consideran incluidos. Desde Keihan Mii-dera, el operador calcula unos siete minutos a pie. Reservá margen para el recorrido y para los sectores con sus propios horarios; llegar a última hora no equivale a disponer de toda la tarde para ver los edificios."
+      ],
+      "sourceIds": [
+        "d18-ot-miivisit",
+        "d18-ot-mii-dmo",
+        "d18-ot-mii-hours"
+      ],
+      "imageId": "d18-ot-mii-photo"
+    },
+    {
+      "id": "ishi",
+      "kind": "place",
+      "heading": "4. Ishiyama-dera: piedra, arquitectura y una tradición literaria",
+      "paragraphs": [
+        "Ishiyama-dera se encuentra junto al río Seta, en el sur de Ōtsu. El templo Shingon, fundado según su historia oficial en 747, vincula su nombre con las formaciones de wollastonita de sus terrenos. El salón principal y la pagoda Tahōtō son Tesoros Nacionales. La asociación con Murasaki Shikibu y la concepción de La historia de Genji pertenece a la tradición narrada por el templo; evitá presentarla como un episodio documentado sin matices. Tampoco esperes ver normalmente su imagen principal de Kannon, que se muestra en aperturas excepcionales.",
+        "La entrada básica al recinto cuesta 600 yenes para adultos y el horario publicado es de 8:00 a 16:30, con último ingreso a las 16:00. El acceso al interior reservado del salón principal requiere otro producto y tiene suspensiones: la página japonesa incluye del 28 al 31 de diciembre y del 1 al 3 de enero, entre otras fechas. La exposición de Hōjōden funciona en temporadas de primavera y otoño; no debe anunciarse como un museo de acceso ordinario en diciembre. Respetá los sectores donde no se permite fotografiar y consultá los requisitos antes de organizar una sesión profesional."
+      ],
+      "sourceIds": [
+        "d18-ot-ishi-en",
+        "d18-ot-ishi-visit",
+        "d18-ot-ishi-photos"
+      ],
+      "imageId": "d18-ot-ishi-photo"
+    },
+    {
+      "id": "hiyoshi",
+      "kind": "place",
+      "heading": "5. Hiyoshi Taisha: reservar un bloque para Sakamoto",
+      "paragraphs": [
+        "Hiyoshi Taisha está al pie del monte Hiei, en Sakamoto. Sus recintos oriental y occidental, los edificios y los cursos de agua ofrecen una experiencia distinta a la orilla del lago. Esta parada permite relacionar el patrimonio sintoísta con un territorio donde también se desarrollaron grandes instituciones budistas, sin confundir el santuario con un templo ni con una subida al monte. La foto de archivo corresponde al recinto occidental; no certifica el estado de todas las construcciones del conjunto.",
+        "El horario ordinario de referencia para la visita y servicios es de 9:00 a 16:00 y la colaboración de acceso de adultos publicada es de 500 yenes. Las aperturas más tempranas de puertas y las excepciones de Año Nuevo no extienden todos los servicios. El santuario avisa de posibles cierres por meteorología severa y de trabajos en Juge-gū Haiden a partir de 2026. Para llegar, orienta a unos diez minutos a pie desde Keihan Sakamoto-hieizanguchi o veinte desde JR Hieizan-Sakamoto. El trayecto ferroviario no termina automáticamente en la puerta del santuario: dejá margen para esa última parte."
+      ],
+      "sourceIds": [
+        "d18-ot-hiyoshi",
+        "d18-ot-hiyoshi-access"
+      ],
+      "imageId": "d18-ot-hiyoshi-photo"
+    },
+    {
+      "id": "transport",
+      "kind": "practical",
+      "heading": "Cómo elegir estaciones y agrupar las visitas",
+      "paragraphs": [
+        "Para el puerto y el centro, JR Ōtsu y Keihan Biwako-Hamaotsu son referencias diferentes. El operador lacustre menciona unos diez minutos de tren entre Kioto y JR Ōtsu, pero ese dato no incluye el paseo al puerto, las conexiones a otros barrios ni las visitas. Mii-dera y el canal se pueden organizar alrededor de su estación Keihan. Para Sakamoto, Hiyoshi Taisha explica el acceso por JR Kosei o por la línea Keihan Ishiyama-Sakamoto. Comprobá el nombre exacto de la estación antes de comprar o planificar una combinación.",
+        "No es necesario recorrer las cinco paradas en un solo día. Con una jornada breve, elegí el centro y Mii-dera, o una visita al lago y uno de los templos más alejados. Ishiyama y Sakamoto merecen bloques propios si te interesa disfrutar de sus recintos. Las duraciones publicadas son orientativas y no sustituyen un horario de tren vigente. No atribuimos a un pase un descuento universal ni fijamos una tarifa de transporte que no se verificó para tu trayecto."
+      ],
+      "sourceIds": [
+        "d18-ot-port",
+        "d18-ot-port-access",
+        "d18-ot-miivisit",
+        "d18-ot-hiyoshi-access"
+      ]
+    },
+    {
+      "id": "budget",
+      "kind": "practical",
+      "heading": "Entradas, invierno y fotografía responsable",
+      "paragraphs": [
+        "Como referencia, las tres entradas básicas de adulto suman 1.900 yenes: 800 de Mii-dera, 600 de Ishiyama-dera y 500 de Hiyoshi Taisha. No es un abono conjunto y excluye transporte, barco, aparcamiento, comida, experiencias y accesos interiores adicionales. Ishiyama publica combinados según temporada y disponibilidad, pero no tiene sentido comprarlos esperando entrar en un salón que estará cerrado durante una ceremonia o preparación festiva. Revisá primero la fecha y el alcance de cada producto.",
+        "En invierno, conservá flexibilidad por viento junto al lago, horas de luz y avisos meteorológicos. Las fotos históricas con flores o vegetación abundante no son un pronóstico. En los recintos religiosos, respetá las prohibiciones señaladas y la privacidad de otros visitantes. Ishiyama distingue la fotografía personal de las producciones que requieren solicitud previa; no asumimos que pagar una entrada autorice un reportaje. Esta guía reutiliza fotografías documentales con sus licencias, sin afirmar una nueva sesión, permiso del templo o uso de imágenes propiedad de su web."
+      ],
+      "sourceIds": [
+        "d18-ot-miivisit",
+        "d18-ot-ishi-visit",
+        "d18-ot-ishi-photos",
+        "d18-ot-hiyoshi",
+        "d18-ot-canal"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Bloque central: llegá a la estación adecuada para el puerto y recorré la orilla según las condiciones del día. Continuá por el lado de Ōtsu del canal, respetando accesos. Si añadís Mii-dera, reservá su tiempo antes del límite de recepción de las 16:00 en vez de dejarlo como una parada improvisada al final.",
+    "Bloque sur: destiná otra parte del viaje a Ishiyama-dera. Comprobá si te interesa el recinto general o también el interior del salón principal, y contrastá las suspensiones del calendario. En diciembre no programes la exposición estacional de Hōjōden como si estuviera abierta.",
+    "Bloque Sakamoto: organizá Hiyoshi Taisha con la estación y el tramo a pie correspondientes. Evitá sumar además una subida al monte Hiei sin investigar por separado su transporte y operación. El reparto propuesto permite elegir prioridades y no exige visitar los cinco lugares para que la excursión resulte útil."
+  ],
+  "faq": [
+    {
+      "question": "¿Ōtsu se puede visitar desde Kioto?",
+      "answer": "Sí, pero el corto trayecto entre Kioto y JR Ōtsu no equivale a llegar a todos los templos. El puerto, Ishiyama y Sakamoto necesitan organizar los tramos locales y las caminatas. Elegí un bloque compatible con tu tiempo y comprobá las conexiones actuales."
+    },
+    {
+      "question": "¿El canal del lago Biwa está en Kioto o en Ōtsu?",
+      "answer": "Une ambos lados. Esta guía recomienda el tramo de Ōtsu, con la esclusa y la entrada oriental del primer túnel. El Keage Incline y el acueducto de Nanzen-ji son referencias de Kioto y no deben confundirse con la parada aquí descrita."
+    },
+    {
+      "question": "¿Hay que tomar un barco para disfrutar el lago?",
+      "answer": "No. El paseo por las zonas públicas de la orilla y el puerto es una opción independiente. Si querés navegar, comprobá el servicio, el puerto y el día: Michigan Cruise y Chikubushima tienen rutas y puntos de salida diferentes."
+    },
+    {
+      "question": "¿Qué entrada de Ishiyama-dera permite ver todo?",
+      "answer": "La entrada básica no incluye automáticamente cada interior o exposición. Hay productos y combinados distintos, y algunos espacios cierran por temporada o ceremonias. Comprobá las fechas del salón principal y de Hōjōden antes de comprar esperando una visita completa."
+    },
+    {
+      "question": "¿Se pueden usar los horarios antiguos de Mii-dera?",
+      "answer": "No conviene. El operador cambió a 9:00–16:30, con última recepción a las 16:00, desde octubre de 2024. Esa franja coincide con la información actual consultada; las experiencias y aperturas especiales requieren comprobar sus condiciones propias."
+    }
+  ],
+  "conclusion": "Ōtsu permite alternar espacios abiertos y patrimonio con una logística comprensible si separás los barrios y las entradas. Elegí una combinación con margen, dejá que el clima marque el tiempo junto al lago y revisá los interiores antes de desplazarte. Para completar una estancia en Kansai, las guías de Kioto, Uji y Nara ofrecen otras ideas que se pueden comparar sin convertirlas en un único recorrido apresurado.",
+  "publishedAt": "2026-12-18T17:17:15.964Z",
+  "updatedAt": "2026-12-18T17:17:15.964Z"
+}

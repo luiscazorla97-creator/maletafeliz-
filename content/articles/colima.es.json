@@ -1,0 +1,225 @@
+{
+  "id": "colima",
+  "destinationId": "colima",
+  "locale": "es",
+  "intent": "colima-first-visit-five-history-and-culture-places",
+  "status": "published",
+  "title": "Qué ver en Colima: 5 lugares entre historia y zonas arqueológicas",
+  "slug": "que-ver-en-colima-5-lugares",
+  "description": "Qué ver en Colima: catedral, Museo Regional, La Campana, El Chanal y Piedra Lisa, con accesos, tarifas verificadas y una ruta por zonas.",
+  "keyword": "qué ver en Colima",
+  "relatedQueries": [
+    "lugares que visitar en Colima",
+    "La Campana y El Chanal",
+    "centro histórico de Colima"
+  ],
+  "coverImageId": "d18-co-cathedral-photo",
+  "relatedIds": [
+    "guadalajara",
+    "morelia",
+    "patzcuaro"
+  ],
+  "sources": [
+    {
+      "id": "d18-co-campana-operator",
+      "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-cerro-de-la-campana",
+      "title": "La Campana operator page linked by federal cultural registry",
+      "accessedAt": "2026-12-18T17:03:13.229Z",
+      "evidenceFile": "content/research/d18-co-campana-operator.json"
+    },
+    {
+      "id": "d18-co-campana-sic",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=24",
+      "title": "La Campana official cultural registry",
+      "accessedAt": "2026-12-18T17:02:06.123Z",
+      "evidenceFile": "content/research/d18-co-campana-sic.json"
+    },
+    {
+      "id": "d18-co-cathedral",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=catedral&table_id=14",
+      "title": "Colima cathedral official cultural registry",
+      "accessedAt": "2026-12-18T17:02:06.640Z",
+      "evidenceFile": "content/research/d18-co-cathedral.json"
+    },
+    {
+      "id": "d18-co-chanal",
+      "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-el-chanal",
+      "title": "El Chanal archaeological zone",
+      "accessedAt": "2026-12-18T16:59:00.350Z",
+      "evidenceFile": "content/research/d18-co-chanal.json"
+    },
+    {
+      "id": "d18-co-city",
+      "url": "https://visitacolima.mx/conoce-colima/colima",
+      "title": "Colima official city sights",
+      "accessedAt": "2026-12-18T17:00:25.581Z",
+      "evidenceFile": "content/research/d18-co-city.json"
+    },
+    {
+      "id": "d18-co-regional-sic",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=962",
+      "title": "Colima regional museum registry",
+      "accessedAt": "2026-12-18T17:02:07.284Z",
+      "evidenceFile": "content/research/d18-co-regional-sic.json"
+    },
+    {
+      "id": "d18-co-regional",
+      "url": "https://www.inah.gob.mx/museos/museo-regional-de-historia-de-colima",
+      "title": "Regional history museum",
+      "accessedAt": "2026-12-18T16:59:01.419Z",
+      "evidenceFile": "content/research/d18-co-regional.json"
+    }
+  ],
+  "intro": [
+    "Colima permite combinar un centro histórico compacto con dos zonas arqueológicas que explican otra escala de su pasado. Para una primera visita proponemos cinco lugares: la Catedral Basílica, el Museo Regional de Historia, La Campana, El Chanal y el parque de la Piedra Lisa. La Campana se encuentra en el vecino municipio de Villa de Álvarez; incluirla en la ruta no significa confundir ambos municipios ni convertir todos los recorridos en un paseo a pie desde la plaza.",
+    "La clave es separar el bloque del centro de las salidas arqueológicas. También conviene comprobar un detalle que cambia el plan: las fichas oficiales del museo regional discrepan sobre la tarifa y la apertura dominical. Esta guía, revisada el 18 de diciembre de 2026, conserva esa incertidumbre y utiliza las tarifas actuales publicadas por el INAH para las zonas arqueológicas. No promete que cualquier recinto abra todos los días ni que un mismo ticket cubra las cinco visitas."
+  ],
+  "quickFacts": [
+    {
+      "label": "Enfoque",
+      "value": "Historia urbana y arqueología del occidente de México"
+    },
+    {
+      "label": "Bloque central",
+      "value": "Catedral y Museo Regional, junto al centro histórico"
+    },
+    {
+      "label": "Salidas separadas",
+      "value": "La Campana y El Chanal necesitan organizar traslados"
+    },
+    {
+      "label": "Atención práctica",
+      "value": "Confirmar tarifa y apertura dominical del museo"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cathedral",
+      "kind": "place",
+      "heading": "1. Catedral Basílica: empezar por la arquitectura del centro",
+      "paragraphs": [
+        "La Catedral Basílica de Colima se encuentra en Reforma 21, esquina con Francisco I. Madero. El registro cultural federal fecha su construcción en 1862. Mirar su fachada antes de entrar ayuda a situar la visita en el centro urbano: la catedral forma parte del conjunto de portales y edificios que la información turística identifica como patrimonio de la capital. No hace falta añadir una excursión para empezar a leer esa relación entre plaza, arquitectura religiosa y vida cotidiana.",
+        "Dedicá un rato a observar el volumen del edificio y sus torres desde distintos puntos accesibles del entorno. Si el templo está abierto y el culto lo permite, podés continuar con una visita respetuosa al interior. Los horarios de misa publicados en la ficha cultural no equivalen a una apertura turística continua: no los transformamos en una franja de visita garantizada. Si hay ceremonia, mantené distancia y volvé después. La fotografía documental que acompaña la guía es de archivo y no certifica el estado de cada espacio en tu fecha."
+      ],
+      "sourceIds": [
+        "d18-co-cathedral",
+        "d18-co-city",
+        "d18-co-regional"
+      ],
+      "imageId": "d18-co-cathedral-photo"
+    },
+    {
+      "id": "regional",
+      "kind": "place",
+      "heading": "2. Museo Regional de Historia: relacionar objetos y territorio",
+      "paragraphs": [
+        "En Portal Morelos 1, el Museo Regional de Historia ocupa una antigua casona que también funcionó como hotel antes de adquirir su uso museístico en 1988. Su propuesta enlaza arqueología e historia regional. Las salas permiten observar cerámica de diferentes etapas, representaciones de animales y prácticas funerarias, y continuar después hacia los cambios sociales posteriores al contacto con el mundo europeo. Es un buen punto para formular preguntas que luego llevarás a los sitios arqueológicos, en vez de visitar sus plataformas como estructuras sin contexto.",
+        "La planificación necesita cautela concreta: el INAH publica martes a sábado de 9:00 a 14:00 y de 16:00 a 18:00, mientras el Sistema de Información Cultural incluye el domingo. También difieren las tarifas: no sería honesto presentar una cifra única como si ambas fichas coincidieran. Confirmá el horario y el precio vigentes antes de organizar tu jornada alrededor del museo. El corte entre las 14:00 y las 16:00 sí aparece en ambas referencias; aprovechalo para comer o descansar en lugar de llegar cuando el acceso está interrumpido."
+      ],
+      "sourceIds": [
+        "d18-co-regional",
+        "d18-co-regional-sic"
+      ],
+      "imageId": "d18-co-regional-photo"
+    },
+    {
+      "id": "campana",
+      "kind": "place",
+      "heading": "3. La Campana: reconocer una antigua organización urbana",
+      "paragraphs": [
+        "La zona arqueológica La Campana queda al noroeste de la capital, en Villa de Álvarez, junto al corredor de Periférico Norte. El interés no se limita a una plataforma aislada: la descripción del INAH destaca calles, drenaje, plazas y espacios de funciones administrativas, religiosas y habitacionales. Al recorrer las áreas permitidas, buscá cómo se relacionan esos elementos. Esa mirada permite interpretar un asentamiento urbano, sin reducirlo a una fotografía frente a un basamento ni atribuirlo automáticamente a otras culturas mexicanas más conocidas.",
+        "La ficha del operador publica apertura de lunes a domingo de 9:00 a 17:00. La tarifa general consultada es de 145 pesos y la de nacionales y extranjeros con residencia en México es de 80 pesos; comprobá la acreditación que corresponda. El registro cultural más antiguo conserva otra cifra, por lo que priorizamos la página actual del INAH como referencia, sujeta a cambios. No confundas el área arqueológica visitable con todos los servicios o terrenos del entorno: respetá los límites señalados y no supongas que una entrada permite subir a cualquier estructura."
+      ],
+      "sourceIds": [
+        "d18-co-campana-operator",
+        "d18-co-campana-sic"
+      ],
+      "imageId": "d18-co-campana-photo"
+    },
+    {
+      "id": "chanal",
+      "kind": "place",
+      "heading": "4. El Chanal: otra lectura del pasado de Colima",
+      "paragraphs": [
+        "El Chanal completa la comparación arqueológica desde un contexto distinto. El INAH describe basamentos ceremoniales y habitacionales, plazas, altares y un juego de pelota; sitúa su principal etapa de ocupación entre 1100 y 1400 de nuestra era. Prestá atención a la distribución de espacios y a los relieves que el sitio interpreta. Haber pasado por el museo ayuda a relacionar la arquitectura con la cultura material, pero no convierte todos los objetos exhibidos allí en piezas procedentes de este único yacimiento.",
+        "El acceso se organiza hacia el norte desde la ciudad, por el camino al Chanal y las calles del poblado; no es una prolongación inmediata del circuito de la catedral. La página oficial publica martes a domingo de 9:00 a 18:00, con tarifa general de 145 pesos y 80 pesos para nacionales y extranjeros residentes en México. Planificá también el regreso y verificá cómo llegar a la entrada abierta al público. El lunes no encaja con el horario ordinario publicado. Las rutas y las superficies arqueológicas necesitan calzado adecuado y atención al clima del día."
+      ],
+      "sourceIds": [
+        "d18-co-chanal"
+      ],
+      "imageId": "d18-co-chanal-photo"
+    },
+    {
+      "id": "piedra",
+      "kind": "place",
+      "heading": "5. Parque de la Piedra Lisa: una pausa con identidad local",
+      "paragraphs": [
+        "La Piedra Lisa permite cambiar de ritmo después de museos y arqueología. La información turística estatal describe la gran piedra volcánica que da nombre al parque y que se utiliza como resbaladilla. El relato popular dice que quien se desliza por ella volverá a Colima: es una leyenda local, no una promesa de viaje ni una razón para asumir que la actividad es adecuada para toda persona. También se puede conocer el lugar observándolo y pasando un rato en su entorno.",
+        "Puede ser una parada familiar o una pausa breve, según el estado del parque y los servicios disponibles cuando llegues. No damos por verificados un horario uniforme, una tarifa general o el funcionamiento de cada juego adicional. Seguí las indicaciones locales y valorá las condiciones de la superficie antes de usar la piedra. Si estás viajando con chicos, organizá el descanso en función de sus necesidades y no añadas actividades solo para completar una lista. La imagen muestra el lugar documentado, sin garantizar que conserve exactamente la misma disposición de una fotografía histórica."
+      ],
+      "sourceIds": [
+        "d18-co-city"
+      ],
+      "imageId": "d18-co-piedra-photo"
+    },
+    {
+      "id": "organizar",
+      "kind": "practical",
+      "heading": "Cómo organizar los recorridos sin perder tiempo en traslados",
+      "paragraphs": [
+        "Para el centro, agrupá catedral y museo regional en un mismo bloque y dejá margen para sus horarios. Para La Campana y El Chanal, prepará salidas específicas con punto de llegada y vuelta confirmados. No ofrecemos un tiempo de conducción ni un precio de taxi porque no quedaron verificados para tu itinerario. La cercanía relativa en el mapa no convierte ambos sitios arqueológicos en una única caminata ni confirma que compartan el mismo servicio de transporte.",
+        "Un día entre martes y sábado coincide con el horario común publicado de museo y El Chanal; La Campana amplía las posibilidades porque su ficha incluye el lunes. Para un domingo, comprobá primero el museo antes de fijar el orden. Si disponés de una sola jornada, es más útil elegir centro y una zona arqueológica que intentar recorrer los cinco lugares deprisa. Con más tiempo, la comparación entre ambos sitios gana sentido y deja espacio para descansar."
+      ],
+      "sourceIds": [
+        "d18-co-regional",
+        "d18-co-regional-sic",
+        "d18-co-chanal",
+        "d18-co-campana-operator"
+      ]
+    },
+    {
+      "id": "presupuesto",
+      "kind": "practical",
+      "heading": "Presupuesto, comida local y decisiones prácticas",
+      "paragraphs": [
+        "Con las tarifas publicadas consultadas, las dos zonas arqueológicas suman 290 pesos a tarifa general o 160 pesos si cumplís las condiciones de la tarifa de nacionales y extranjeros residentes en México. Son dos entradas independientes; el ejemplo excluye museo, transporte, comida y cualquier gasto adicional. No incorporamos una gratuidad dominical universal ni descuentos sin requisitos verificados. Llevá margen en el presupuesto y confirmá las condiciones antes de comprar.",
+        "La pausa del mediodía permite acercarse a la cocina colimota sin convertir un restaurante en una parada obligatoria. Turismo estatal menciona sopitos, pozole seco y bebidas tradicionales como la tuba. Preguntá ingredientes, porciones y precios en el establecimiento elegido; no se puede inferir el coste de una comida a partir de etiquetas genéricas de una página turística. Las visitas al aire libre también requieren agua y protección según el clima. No combinamos esta ruta cultural con una subida al volcán ni con actividades de aventura que necesitarían otra planificación."
+      ],
+      "sourceIds": [
+        "d18-co-campana-operator",
+        "d18-co-chanal",
+        "d18-co-city"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Bloque del centro: empezá por la fachada de la catedral y el entorno urbano. Visitá el Museo Regional antes del corte de las 14:00 o después de las 16:00, una vez confirmados apertura y tarifa. Dejá la comida como pausa real entre visitas, no como un trámite para correr al siguiente punto.",
+    "Bloque arqueológico: elegí La Campana o El Chanal según el día y el traslado disponible. Si querés recorrer ambos, repartilos con margen suficiente o en jornadas diferentes. No uses el horario de uno para decidir la entrada al otro, y no olvides prever la vuelta desde el poblado o el acceso periférico.",
+    "Bloque de descanso: incorporá la Piedra Lisa cuando encaje con tu recorrido y las condiciones locales. Si falta tiempo, conservá la visita que más te interese en lugar de sacrificar todos los recorridos. Este orden es una propuesta de organización, no un paquete de entradas ni un programa guiado contratado."
+  ],
+  "faq": [
+    {
+      "question": "¿Colima y La Campana pertenecen al mismo municipio?",
+      "answer": "No. La Campana se sitúa en Villa de Álvarez, junto a la zona urbana de Colima. La guía la incluye como visita del entorno inmediato y mantiene esa distinción geográfica para que organices el traslado a la entrada arqueológica correcta."
+    },
+    {
+      "question": "¿Se pueden visitar La Campana y El Chanal el lunes?",
+      "answer": "La Campana publica lunes a domingo de 9:00 a 17:00; El Chanal publica martes a domingo de 9:00 a 18:00. No conviene trasladar la apertura de un sitio al otro. Confirmá los avisos de operación antes de viajar."
+    },
+    {
+      "question": "¿Cuánto cuesta el Museo Regional de Historia?",
+      "answer": "Las fichas oficiales consultadas no coinciden en tarifa ni en la inclusión del domingo. Por eso no damos un importe único como precio garantizado. Consultá al recinto para tu fecha y tené en cuenta el intervalo de cierre entre las 14:00 y las 16:00."
+    },
+    {
+      "question": "¿La leyenda de la Piedra Lisa obliga a deslizarse?",
+      "answer": "No. La historia popular relaciona el deslizamiento con volver a Colima, pero se puede conocer el lugar sin participar. Respetá las reglas del parque, el estado de la superficie y las necesidades de quienes viajan con vos."
+    },
+    {
+      "question": "¿Cómo ampliar un viaje cultural por el occidente de México?",
+      "answer": "Las guías de Guadalajara, Morelia y Pátzcuaro permiten comparar otros recorridos culturales. Son destinos para planificar con sus propios traslados y noches, no paradas que esta guía considere automáticamente cercanas o combinables en el mismo día."
+    }
+  ],
+  "conclusion": "Colima funciona mejor cuando el centro y las zonas arqueológicas se explican entre sí. Elegí un ritmo que permita observar, mantené separadas las entradas y comprobá las diferencias de calendario antes de salir. La combinación de arquitectura, objetos, antiguos espacios urbanos y una tradición popular ofrece una ruta concreta sin necesitar un itinerario lleno de promesas o datos sin comprobar.",
+  "publishedAt": "2026-12-18T17:17:15.964Z",
+  "updatedAt": "2026-12-18T17:17:15.964Z"
+}

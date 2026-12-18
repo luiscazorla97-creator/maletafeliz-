@@ -1,0 +1,39 @@
+{
+  "id": "d18-ot-port-access",
+  "url": "https://www.biwakokisen.co.jp/en/access_en_1.html",
+  "title": "Otsu Port access",
+  "requestedAt": "2026-12-18T17:00:38.890Z",
+  "facts": [
+    {
+      "fact": "The port is about3 minutes on foot from Keihan Biwako-Hamaotsu. The bus from JR Otsu takes an indicative5 minutes plus the final walk. Operator address5-1-1 Hamaotsu.",
+      "location": "Port last-mile location"
+    },
+    {
+      "fact": "The source typoKeihin is not treated as a different railway. Arrival times are not boarding check-in deadlines. No fountain show or cruise departure is guaranteed.",
+      "location": "Port last-mile location"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-18T17:00:40.329Z",
+  "finalUrl": "https://www.biwakokisen.co.jp/en/access_en_1.html",
+  "httpStatus": 200,
+  "contentType": "text/html",
+  "retryAfter": null,
+  "responseContentSha256": "2e6f392b1a67607948db4a2e546de6ac27f2a50cdd4cd90a5012a77c80905097",
+  "contentSha256": "2e6f392b1a67607948db4a2e546de6ac27f2a50cdd4cd90a5012a77c80905097",
+  "textSha256": "170f7059a745e6bf24f13da23f46965a5582c26ae811576db8d0c6db0dfb8236",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d18/captures/d18-ot-port-access.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d18/captures/d18-ot-port-access.txt",
+  "responseBytes": 15233,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://www.biwakokisen.co.jp/en/access_en_1.html",
+  "readExcerpt": {
+    "text": "3 min. on foot from Keihin Biwako Hamaotsu Station",
+    "location": "Port last-mile location"
+  },
+  "reviewer": "Codex /root — relevant official text actually read; Japanese facts localized directly",
+  "reviewedAt": "2026-12-18T17:06:04.126420+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Checked facts and short excerpt; full sanitized response retained privately."
+}

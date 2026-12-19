@@ -1,0 +1,253 @@
+{
+  "id": "annapolis",
+  "destinationId": "annapolis",
+  "locale": "es",
+  "intent": "annapolis-first-visit-five-history-and-culture-places",
+  "status": "published",
+  "title": "Qué ver en Annapolis: 5 lugares entre historia, jardines y naturaleza",
+  "slug": "que-ver-en-annapolis-5-lugares",
+  "description": "Qué ver en Annapolis: State House, museo afroamericano, Casa Paca, City Dock y Quiet Waters Park, con precios y cierres actuales.",
+  "keyword": "qué ver en Annapolis",
+  "relatedQueries": [
+    "lugares que visitar en Annapolis",
+    "William Paca House entradas",
+    "City Dock obras",
+    "Quiet Waters Park precio"
+  ],
+  "coverImageId": "d19-an-state-photo",
+  "relatedIds": [
+    "washington-dc",
+    "richmond-virginia",
+    "pittsburgh"
+  ],
+  "sources": [
+    {
+      "id": "d19-an-academy",
+      "url": "https://www.usna.edu/Visit/",
+      "title": "US Naval Academy official visitor information",
+      "accessedAt": "2026-12-19T17:04:23.984Z",
+      "evidenceFile": "content/research/d19-an-academy.json"
+    },
+    {
+      "id": "d19-an-dmo",
+      "url": "https://www.visitannapolis.org/",
+      "title": "Annapolis destination tourism",
+      "accessedAt": "2026-12-19T17:04:18.881Z",
+      "evidenceFile": "content/research/d19-an-dmo.json"
+    },
+    {
+      "id": "d19-an-dock-dmo",
+      "url": "https://www.visitannapolis.org/plan/landmarks-and-neighborhoods/city-dock/",
+      "title": "City Dock destination access and construction",
+      "accessedAt": "2026-12-19T17:05:11.703Z",
+      "evidenceFile": "content/research/d19-an-dock-dmo.json"
+    },
+    {
+      "id": "d19-an-history",
+      "url": "https://bdmuseum.maryland.gov/history/",
+      "title": "Museum history and African American heritage interpretation",
+      "accessedAt": "2026-12-19T17:07:54.211Z",
+      "evidenceFile": "content/research/d19-an-history.json"
+    },
+    {
+      "id": "d19-an-museum-visit",
+      "url": "https://bdmuseum.maryland.gov/plan-your-visit/",
+      "title": "Banneker Douglass Tubman Museum plan visit",
+      "accessedAt": "2026-12-19T17:05:14.293Z",
+      "evidenceFile": "content/research/d19-an-museum-visit.json"
+    },
+    {
+      "id": "d19-an-paca-visit",
+      "url": "https://www.annapolis.org/visit/properties/william-paca-house-garden/",
+      "title": "William Paca House and Garden visitor information",
+      "accessedAt": "2026-12-19T17:05:12.096Z",
+      "evidenceFile": "content/research/d19-an-paca-visit.json"
+    },
+    {
+      "id": "d19-an-photo-policy",
+      "url": "https://www.aacounty.org/recreation-parks/parks/popular-activities/photography-sessions-park",
+      "title": "County park professional session policy",
+      "accessedAt": "2026-12-19T17:09:09.031Z",
+      "evidenceFile": "content/research/d19-an-photo-policy.json"
+    },
+    {
+      "id": "d19-an-quiet-park",
+      "url": "https://www.aacounty.org/recreation-parks/parks/quiet-waters-park",
+      "title": "Quiet Waters Park official page",
+      "accessedAt": "2026-12-19T17:06:06.816Z",
+      "evidenceFile": "content/research/d19-an-quiet-park.json"
+    },
+    {
+      "id": "d19-an-state",
+      "url": "https://msa.maryland.gov/msa/mdstatehouse/html/visitor.html",
+      "title": "Maryland State House visitor information",
+      "accessedAt": "2026-12-19T17:04:17.881Z",
+      "evidenceFile": "content/research/d19-an-state.json"
+    },
+    {
+      "id": "d19-an-transport",
+      "url": "https://www.visitannapolis.org/plan/transportation/",
+      "title": "Annapolis transport planning",
+      "accessedAt": "2026-12-19T17:07:54.574Z",
+      "evidenceFile": "content/research/d19-an-transport.json"
+    }
+  ],
+  "intro": [
+    "Annapolis permite combinar historia política, patrimonio afroamericano, un jardín restaurado y paisajes junto al agua. Esta guía desarrolla cinco lugares: Maryland State House, Banneker-Douglass-Tubman Museum, Casa y jardín William Paca, City Dock y Quiet Waters Park. Cuatro forman parte del bloque central; el parque necesita otro traslado y no debe añadirse como si estuviera en la plaza de al lado.",
+    "La revisión del 19 de diciembre de 2026 pone atención en los límites que más cambian una primera visita: horarios festivos, tours de Paca con reserva, obras en el puerto y tarifas que se cobran por vehículo. También explica por qué no conviene trasladar al visitante extranjero una promesa general de acceso a la Academia Naval. El resultado es una propuesta que podés adaptar a tu día, sin exigir que los cinco lugares estén abiertos simultáneamente."
+  ],
+  "quickFacts": [
+    {
+      "label": "Enfoque",
+      "value": "Historia local, jardines y naturaleza"
+    },
+    {
+      "label": "Bloque central",
+      "value": "State House, museo, Paca y puerto"
+    },
+    {
+      "label": "Salida adicional",
+      "value": "Quiet Waters Park"
+    },
+    {
+      "label": "Precio del parque",
+      "value": "Pase estándar de 8 dólares por vehículo"
+    },
+    {
+      "label": "Revisión",
+      "value": "19 de diciembre de 2026"
+    }
+  ],
+  "sections": [
+    {
+      "id": "state",
+      "kind": "place",
+      "heading": "1. Maryland State House: entrar en un edificio que sigue trabajando",
+      "paragraphs": [
+        "El State House, en State Circle, permite comenzar por la relación entre Annapolis y la historia política de Estados Unidos. Terminado en 1779, sigue teniendo uso legislativo. La información del Archivo de Maryland vincula sus salas con la renuncia de George Washington al mando del Ejército Continental y la ratificación del Tratado de París. El interés no es solamente observar una cúpula desde fuera: una visita autoguiada permite situar esos episodios dentro de un edificio que todavía tiene funciones institucionales.",
+        "El horario publicado es de 8:30 a 17:00 todos los días salvo Navidad y Año Nuevo. Se exige identificación con foto y hay controles de seguridad y revisión de bolsos; tené a mano la documentación y seguí las indicaciones del personal. La apertura pública no implica acceso a despachos ni a cualquier actividad legislativa. Los grupos educativos tienen reservas y condiciones distintas a la visita individual. De enero a abril suele desarrollarse el período de sesiones de la asamblea: comprobá los avisos antes de organizar el recorrido y no confundas un edificio activo con un museo sin restricciones."
+      ],
+      "sourceIds": [
+        "d19-an-state"
+      ],
+      "imageId": "d19-an-state-photo"
+    },
+    {
+      "id": "banneker",
+      "kind": "place",
+      "heading": "2. Banneker-Douglass-Tubman Museum: ampliar la historia de Maryland",
+      "paragraphs": [
+        "En 84 Franklin Street, la antigua iglesia Mount Moriah alberga el museo estatal dedicado a la historia y cultura afroamericana de Maryland. Su identidad actual reconoce a Benjamin Banneker, Frederick Douglass y Harriet Tubman; el nombre de Tubman se incorporó en 2024. El edificio y la iniciativa comunitaria que permitió conservarlo forman parte del relato. El museo abrió en 1984 después de una campaña de preservación, por lo que la visita también permite pensar cómo se construye y mantiene un espacio público para contar historias.",
+        "La entrada autoguiada es gratuita y el horario ordinario es martes a sábado de 10:00 a 16:00, con cierre los domingos, lunes y los festivos estatales indicados, incluidos Navidad y Año Nuevo. La web continúa marcando las visitas guiadas como temporalmente no disponibles; que otra sección conserve una tarifa antigua de tour no confirma que puedas contratarlo. Si viajás en grupo de diez personas o más, el museo pide coordinación previa. Revisá su calendario para cierres especiales y dedicá tiempo a las exposiciones abiertas sin prometer una muestra temporal concreta para cualquier fecha."
+      ],
+      "sourceIds": [
+        "d19-an-museum-visit",
+        "d19-an-history"
+      ],
+      "imageId": "d19-an-banneker-photo"
+    },
+    {
+      "id": "paca",
+      "kind": "place",
+      "heading": "3. Casa y jardín William Paca: distinguir paisaje restaurado y acceso real",
+      "paragraphs": [
+        "La casa georgiana de William Paca ocupa 186 Prince George Street y comenzó a construirse en la década de 1760. Su jardín de aproximadamente dos acres reúne terrazas, parterres, un sector de huerta y el Summerhouse reconstruido. La restauración se apoyó en imágenes históricas y excavaciones: no se trata de un jardín conservado sin cambios durante siglos. Mirá cómo se relacionan los espacios formales y los más naturalistas, en vez de valorar la parada solamente por la cantidad de flores que encuentres en una época determinada.",
+        "La interpretación de Historic Annapolis incluye a las personas esclavizadas que trabajaron en la casa y el jardín, junto con la biografía de Paca como firmante de la Declaración de Independencia. La entrada general al tour de la casa cuesta 12 dólares e incluye el jardín; el acceso autoguiado solo al jardín cuesta 5 dólares. Son productos distintos y los eventos especiales tienen sus propias reservas. La foto de la fachada documenta el lugar, pero no garantiza entrada al interior ni vegetación de verano durante una visita invernal."
+      ],
+      "sourceIds": [
+        "d19-an-paca-visit"
+      ],
+      "imageId": "d19-an-paca-photo"
+    },
+    {
+      "id": "dock",
+      "kind": "place",
+      "heading": "4. City Dock: conocer el puerto durante las obras",
+      "paragraphs": [
+        "City Dock y Dock Street muestran la relación de Annapolis con su puerto. Los barcos, los comercios y el canal conocido como Ego Alley ofrecen una experiencia diferente a la de las salas históricas. Podés observar el frente de agua desde los espacios públicos sin comprar un crucero ni reservar un restaurante. El interés está en la actividad portuaria y en cómo las calles del centro desembocan en ese paisaje, no en completar una excursión náutica obligatoria para decir que conociste la ciudad.",
+        "La información turística actual indica que City Dock y numerosos negocios siguen abiertos durante las obras. Eso no significa que cada acera, aparcamiento o tramo junto al agua mantenga el mismo recorrido. Seguí los desvíos, respetá los vallados y consultá los avisos antes de acercarte; si un sector está restringido, elegí otro acceso público. La fotografía es anterior al proyecto actual y no acredita que las obras hayan terminado. Tampoco usamos anuncios generales de celebraciones para asegurar fuegos artificiales, desfiles o salidas de barcos en una fecha sin comprobar."
+      ],
+      "sourceIds": [
+        "d19-an-dock-dmo",
+        "d19-an-dmo"
+      ],
+      "imageId": "d19-an-dock-photo"
+    },
+    {
+      "id": "quiet",
+      "kind": "place",
+      "heading": "5. Quiet Waters Park: dedicar otro bloque al bosque y al agua",
+      "paragraphs": [
+        "Quiet Waters Park, en 600 Quiet Waters Park Road, está entre el South River y Harness Creek. Sus 340 acres incluyen senderos pavimentados entre árboles, miradores y espacios de recreación. El centro de visitantes añade galerías de arte y el parque tiene esculturas y sectores específicos para perros. Es un cambio de ritmo útil después de los edificios del centro, pero no una continuación inmediata de la misma caminata: planificá cómo llegar y regresar antes de reservarle el final de una tarde con poca luz.",
+        "El condado publica apertura los siete días de 7:00 al anochecer, con cierre en Acción de Gracias y Navidad. La entrada diaria estándar es de 8 dólares por vehículo, no por persona; las categorías de otros vehículos y descuentos tienen requisitos diferentes. La foto muestra un perro en un sector de agua del parque y no autoriza a bañarse en cualquier ribera. Seguí las reglas de los espacios caninos y la señalización. El aviso sobre una pista de hielo temporal más pequeña anuncia una apertura esperada para mediados de diciembre de 2026: no lo presentamos como prueba de que esté funcionando hoy ni como actividad incluida en la entrada general."
+      ],
+      "sourceIds": [
+        "d19-an-quiet-park",
+        "d19-an-photo-policy"
+      ],
+      "imageId": "d19-an-quiet-photo"
+    },
+    {
+      "id": "paca-calendar",
+      "kind": "practical",
+      "heading": "Calendario de la Casa Paca y organización de entradas",
+      "paragraphs": [
+        "Para noviembre y diciembre, la ficha de Paca indica apertura ordinaria de viernes a lunes de 10:00 a 16:00 y cierre de martes a jueves. Sin embargo, el 21 de diciembre de 2026 solo admite a participantes registrados para el tour festivo de las 16:00: ese día no hay acceso general a la casa ni al jardín. El 25 y el 28 de diciembre figuran cerrados. La excepción del 18 de diciembre ya pasó; no debe anunciarse como una próxima oportunidad. La página también señala cierre invernal de enero al 18 de marzo, por lo que conviene confirmar la temporada siguiente.",
+        "Las visitas ordinarias a la casa salen a la media hora y la última se ofrece noventa minutos antes del cierre; el jardín tiene último ingreso treinta minutos antes. Comprar el producto equivocado o llegar a última hora puede dejar fuera la experiencia que querías. Como referencia acotada, una entrada general adulta de Paca de 12 dólares más el pase estándar de un vehículo al parque de 8 suman 20 dólares. El ejemplo no es un paquete y excluye traslados, comida, aparcamiento urbano, eventos y cualquier otro gasto. Para un grupo, no multipliques por persona un pase que se cobra por vehículo."
+      ],
+      "sourceIds": [
+        "d19-an-paca-visit",
+        "d19-an-quiet-park"
+      ]
+    },
+    {
+      "id": "transport",
+      "kind": "practical",
+      "heading": "Traslados, Academia Naval y fotografía responsable",
+      "paragraphs": [
+        "La estación de BWI Marshall permite llegar a la región mediante Amtrak o MARC, pero después necesitás transporte terrestre hacia Annapolis. No existe en esta propuesta un tren que te deje automáticamente en el casco histórico. La oficina turística reúne opciones de llegada y aparcamiento y remite las tarifas vigentes al operador correspondiente. Agrupá los lugares del centro y organizá Quiet Waters por separado; no publicamos una duración de conducción, un precio de taxi o una combinación de autobuses que no se verificó para tu viaje.",
+        "La Academia Naval no forma parte de estas cinco recomendaciones de acceso turístico general. Su página oficial mantiene condiciones estrictas para extranjeros: eventos patrocinados, acompañamiento autorizado y pasaporte; llevar pasaporte por sí solo no garantiza entrar. Comprobá tu elegibilidad directamente antes de añadirla. En el parque, una foto casual y una sesión profesional tienen reglas distintas: las producciones y retratos organizados requieren trámites propios. Esta guía utiliza fotografías de archivo con derechos comprobados; no afirma una nueva sesión ni permisos del condado. Respetá siempre senderos, cierres y privacidad de otras personas."
+      ],
+      "sourceIds": [
+        "d19-an-transport",
+        "d19-an-academy",
+        "d19-an-photo-policy",
+        "d19-an-dmo"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Bloque histórico: empezá por el State House con identificación y margen para los controles. Sumá el Banneker-Douglass-Tubman Museum en un día de apertura, evitando tratar domingo o lunes como una jornada ordinaria de museo. La combinación permite comparar historia institucional e historia de las comunidades.",
+    "Bloque de casa y puerto: reservá el producto de Paca que realmente te interese y comprobá las excepciones de diciembre. Después acercate a City Dock por las vías públicas habilitadas. Si la casa no abre o no conseguís el tour, conservá más tiempo para las otras visitas en lugar de intentar entrar por otra modalidad que también esté suspendida.",
+    "Bloque verde: destiná otra parte del viaje al parque, con transporte de ida y vuelta confirmado y margen antes del anochecer. En invierno, no conviertas un anuncio preliminar de hielo en una reserva de patinaje. Elegí senderos y miradores según las condiciones y los avisos del día."
+  ],
+  "faq": [
+    {
+      "question": "¿Se puede recorrer todo a pie desde el State House?",
+      "answer": "Los lugares del casco histórico se pueden agrupar, pero Quiet Waters Park se planifica por separado. No lo presentamos como parte de una única caminata corta ni damos tiempos de traslado sin verificar."
+    },
+    {
+      "question": "¿La Casa Paca incluye el jardín?",
+      "answer": "La entrada general del tour de la casa, publicada a 12 dólares, incluye el jardín. La modalidad autoguiada solo del jardín cuesta 5. Las excepciones de calendario pueden suspender ambos accesos generales."
+    },
+    {
+      "question": "¿Puedo entrar a Paca el 21 de diciembre de 2026?",
+      "answer": "La página actual reserva ese día a participantes registrados del tour festivo de las 16:00, sin acceso general a casa o jardín. No conviene aplicar el horario ordinario del lunes a esa fecha."
+    },
+    {
+      "question": "¿City Dock está cerrado por obras?",
+      "answer": "La oficina turística indica que sigue abierto junto con numerosos negocios. El acceso a sectores concretos puede cambiar: respetá desvíos y no interpretes una fotografía antigua como prueba de que el proyecto terminó."
+    },
+    {
+      "question": "¿El pase de Quiet Waters se paga por persona?",
+      "answer": "La tarifa diaria estándar publicada es de 8 dólares por vehículo. Existen categorías y condiciones diferentes para otros casos. Las actividades o espacios reservados no quedan automáticamente incluidos."
+    },
+    {
+      "question": "¿Puedo entrar a la Academia Naval con cualquier pasaporte?",
+      "answer": "No se debe asumir. La información oficial mantiene restricciones específicas para ciudadanos no estadounidenses, con patrocinio y acompañamiento autorizado. Revisá los requisitos actuales antes de organizar una visita; esta ruta no depende de entrar allí."
+    }
+  ],
+  "conclusion": "Annapolis ofrece un recorrido más completo cuando se conectan las instituciones con las comunidades, el puerto y los espacios naturales. Elegí los lugares que encajen con su calendario, mantené separados los pases y reservá transporte para el parque. Si ampliás el viaje, nuestras guías de Washington, Richmond y Pittsburgh aportan otras propuestas que necesitan su propia organización, no añadidos automáticos a la misma jornada.",
+  "publishedAt": "2026-12-19T17:19:08.862Z",
+  "updatedAt": "2026-12-19T17:19:08.862Z"
+}

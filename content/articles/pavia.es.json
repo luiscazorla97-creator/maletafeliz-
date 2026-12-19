@@ -1,0 +1,244 @@
+{
+  "id": "pavia",
+  "destinationId": "pavia",
+  "locale": "es",
+  "intent": "pavia-first-visit-five-history-and-culture-places",
+  "status": "published",
+  "title": "Qué ver en Pavía: 5 lugares entre basílicas, castillo y el Ticino",
+  "slug": "que-ver-en-pavia-5-lugares",
+  "description": "Qué ver en Pavía: Duomo, dos basílicas, Ponte Coperto y Castello Visconteo, con entradas, horarios y una ruta cultural práctica.",
+  "keyword": "qué ver en Pavía",
+  "relatedQueries": [
+    "lugares que visitar en Pavía",
+    "Ponte Coperto Pavía",
+    "Musei Civici entradas",
+    "San Pietro in Ciel d’Oro horario"
+  ],
+  "coverImageId": "d19-pa-ponte-photo",
+  "relatedIds": [
+    "milan",
+    "cremona",
+    "bergamo"
+  ],
+  "sources": [
+    {
+      "id": "d19-pa-castle-final",
+      "url": "https://www.visitpavia.com/it/castello-visconteo-pavia",
+      "title": "Visconti Castle Pavia actual destination page",
+      "accessedAt": "2026-12-19T17:06:46.461Z",
+      "evidenceFile": "content/research/d19-pa-castle-final.json"
+    },
+    {
+      "id": "d19-pa-civic",
+      "url": "https://www.visitpavia.com/it/turismo-culturale-pavia/musei-civici-di-pavia",
+      "title": "Pavia civic museums practical information",
+      "accessedAt": "2026-12-19T17:06:50.032Z",
+      "evidenceFile": "content/research/d19-pa-civic.json"
+    },
+    {
+      "id": "d19-pa-duomo",
+      "url": "https://www.visitpavia.com/it/duomo-di-pavia",
+      "title": "Pavia Cathedral",
+      "accessedAt": "2026-12-19T17:06:02.965Z",
+      "evidenceFile": "content/research/d19-pa-duomo.json"
+    },
+    {
+      "id": "d19-pa-highlights",
+      "url": "https://www.visitpavia.com/it/10-buoni-motivi-visitare-pavia",
+      "title": "Pavia destination highlights",
+      "accessedAt": "2026-12-19T17:05:06.971Z",
+      "evidenceFile": "content/research/d19-pa-highlights.json"
+    },
+    {
+      "id": "d19-pa-michele",
+      "url": "https://www.visitpavia.com/it/visitare-pavia/turismo-culturale-pavia/basilica-di-san-michele-maggiore",
+      "title": "Basilica San Michele Maggiore",
+      "accessedAt": "2026-12-19T17:05:09.027Z",
+      "evidenceFile": "content/research/d19-pa-michele.json"
+    },
+    {
+      "id": "d19-pa-museum-operator",
+      "url": "https://museicivici.comune.pavia.it/",
+      "title": "Pavia municipal civic museum operator",
+      "accessedAt": "2026-12-19T17:07:53.231Z",
+      "evidenceFile": "content/research/d19-pa-museum-operator.json"
+    },
+    {
+      "id": "d19-pa-pietro",
+      "url": "https://www.visitpavia.com/it/visitare-pavia/turismo-culturale-pavia/basilica-di-san-pietro-ciel-doro",
+      "title": "Basilica San Pietro in Ciel d’Oro",
+      "accessedAt": "2026-12-19T17:05:11.065Z",
+      "evidenceFile": "content/research/d19-pa-pietro.json"
+    },
+    {
+      "id": "d19-pa-ponte",
+      "url": "https://www.visitpavia.com/it/ponte-coperto-di-pavia",
+      "title": "Pavia Covered Bridge",
+      "accessedAt": "2026-12-19T17:06:05.046Z",
+      "evidenceFile": "content/research/d19-pa-ponte.json"
+    },
+    {
+      "id": "d19-pa-visit",
+      "url": "https://museicivici.comune.pavia.it/organizza-la-visita/orari-biglietti-e-visite-guidate",
+      "title": "Pavia civic museum opening, tariffs and room closures",
+      "accessedAt": "2026-12-19T17:08:58.521Z",
+      "evidenceFile": "content/research/d19-pa-visit.json"
+    }
+  ],
+  "intro": [
+    "Pavía permite combinar una gran catedral, dos basílicas con identidades diferentes, un puente sobre el Ticino y un castillo que alberga museos. Esta guía desarrolla cinco lugares concretos: Duomo, San Michele Maggiore, Ponte Coperto, San Pietro in Ciel d’Oro y Castello Visconteo. La intención es ayudarte a elegir y organizar una primera visita, sin presentar toda la provincia como un único paseo urbano.",
+    "La revisión del 19 de diciembre de 2026 distingue el exterior de un monumento, el acceso a una iglesia y la entrada a una colección. También resuelve diferencias entre el calendario turístico del museo y los avisos actuales de su operador. Así podés aprovechar el centro y el río sin llegar a una sala cerrada, confundir una tarifa de patio con una entrada completa o dar por vigente una exposición que ya terminó."
+  ],
+  "quickFacts": [
+    {
+      "label": "Enfoque",
+      "value": "Historia, arquitectura y paseo urbano"
+    },
+    {
+      "label": "Cinco paradas",
+      "value": "Duomo, San Michele, puente, San Pietro y castillo"
+    },
+    {
+      "label": "Organización",
+      "value": "Centro y río; después bloque norte"
+    },
+    {
+      "label": "Dato clave",
+      "value": "Museo cerrado ordinariamente el martes"
+    },
+    {
+      "label": "Revisión",
+      "value": "19 de diciembre de 2026"
+    }
+  ],
+  "sections": [
+    {
+      "id": "duomo",
+      "kind": "place",
+      "heading": "1. Duomo: reconocer una catedral construida durante siglos",
+      "paragraphs": [
+        "La catedral es un buen punto de partida para entender que Pavía reúne épocas distintas en un espacio relativamente compacto. Su construcción comenzó en 1488 y siguió desarrollándose hasta los años treinta del siglo XX. Esa larga historia importa más que presentar todo el edificio como una pieza intacta del Renacimiento. Desde la plaza, observá la relación entre la fachada, la cúpula y las calles del centro; después, si el acceso y el culto lo permiten, buscá la organización del interior en cruz griega.",
+        "La nave central y la cúpula octogonal ofrecen una experiencia muy diferente a las basílicas románicas de esta lista. La interpretación religiosa del templo incluye las reliquias de San Siro, patrono de la ciudad, pero una visita turística no debe interrumpir las celebraciones ni suponer acceso a cada espacio litúrgico. Comprobá las indicaciones del día antes de entrar. No damos una tarifa, una subida a la cúpula o un horario continuo que no quedaron acreditados en la información consultada. La foto es documental de archivo, no una garantía del estado actual de cada sector."
+      ],
+      "sourceIds": [
+        "d19-pa-duomo",
+        "d19-pa-highlights"
+      ],
+      "imageId": "d19-pa-duomo-photo"
+    },
+    {
+      "id": "michele",
+      "kind": "place",
+      "heading": "2. San Michele Maggiore: mirar el románico con atención",
+      "paragraphs": [
+        "En la plaza de San Michele, la fachada de arenisca permite acercarse a un lenguaje arquitectónico distinto al del Duomo. Sus relieves, animales y figuras muestran cómo una iglesia medieval podía transmitir relatos mediante la piedra. La erosión ha desgastado parte de ese trabajo: observar lo que todavía se distingue resulta más útil que esperar un conjunto de esculturas recién talladas. En el interior, las columnas, los capiteles y los mosaicos del pavimento amplían la lectura, siempre desde las zonas habilitadas.",
+        "El edificio actual se relaciona con la reconstrucción posterior al terremoto de 1117. También fue escenario de la coronación de Federico Barbarroja como rey de Italia el 17 de abril de 1155; no hay que confundir ese episodio con su posterior coronación imperial en Roma. Turismo publica apertura de lunes a sábado de 8:00 a 19:00 y domingos y fiestas religiosas de 8:00 a 20:00, sujeta a ceremonias y cambios. Elegí un momento sin culto para recorrerlo, mantené distancia de los relieves y consultá las reglas de fotografía en el lugar."
+      ],
+      "sourceIds": [
+        "d19-pa-michele"
+      ],
+      "imageId": "d19-pa-michele-photo"
+    },
+    {
+      "id": "ponte",
+      "kind": "place",
+      "heading": "3. Ponte Coperto: cruzar el Ticino sin confundir reconstrucción y origen",
+      "paragraphs": [
+        "El Ponte Coperto conecta el centro histórico con Borgo Ticino. Sus cinco arcos y la cubierta ofrecen un cambio de escala después de las plazas y los interiores religiosos: ahora importa la relación entre la ciudad y el río. La estructura visible es una reconstrucción de posguerra inspirada en el puente medieval, que había sufrido daños durante la Segunda Guerra Mundial. Contar esa diferencia permite disfrutar su forma sin presentarlo como una construcción conservada íntegramente desde el siglo XIV.",
+        "Hacé el cruce por las áreas peatonales permitidas y observá cómo cambia el perfil urbano desde cada lado. El paseo junto al agua depende de la meteorología y de los accesos locales; una vista desde el puente no exige bajar a una ribera que pueda estar resbaladiza o restringida. La historia del diablo que construye el puente pertenece a la leyenda, no a una explicación de ingeniería. Tampoco prometemos una puesta de sol despejada, una iluminación festiva determinada ni un servicio de barcos: el interés de esta parada es el propio cruce y su paisaje."
+      ],
+      "sourceIds": [
+        "d19-pa-ponte",
+        "d19-pa-highlights"
+      ],
+      "imageId": "d19-pa-ponte-photo"
+    },
+    {
+      "id": "pietro",
+      "kind": "place",
+      "heading": "4. San Pietro in Ciel d’Oro: comprender el lugar de Agustín",
+      "paragraphs": [
+        "Esta basílica, en la plaza de San Pietro in Ciel d’Oro, suma otra dimensión al recorrido: la memoria de Agustín, Boecio y el rey Liutprando. La información turística destaca el Arca de San Agustín, un monumento de mármol fechado en 1362, relacionado con la custodia de sus reliquias. No hace falta conocer cada episodio de esas biografías para visitar el templo: el interés está en cómo una comunidad ha mantenido y representado esa memoria mediante arquitectura, escultura y prácticas religiosas.",
+        "El nombre Ciel d’Oro recuerda una decoración dorada histórica y no significa que debas encontrar hoy todo el techo cubierto de oro. Dedicá también atención al portal, documentado en la foto de la guía, antes de pasar al interior permitido. El horario publicado divide la jornada en 8:30–12:00 y 15:30–19:00; no lo conviertas en una franja continua de mañana a noche. Las misas tienen su propio calendario y la celebración prevalece sobre el paseo. Si llegás durante el cierre de mediodía, reorganizá el orden en vez de asumir que se trata de una clausura permanente."
+      ],
+      "sourceIds": [
+        "d19-pa-pietro"
+      ],
+      "imageId": "d19-pa-pietro-photo"
+    },
+    {
+      "id": "castle",
+      "kind": "place",
+      "heading": "5. Castello Visconteo: distinguir el edificio de las entradas a los museos",
+      "paragraphs": [
+        "El castillo de Galeazzo Visconti, iniciado en 1360, se encuentra en Viale XI Febbraio 35. Su función no fue solamente defensiva: el loggiato, las ventanas y las estancias reflejan una residencia de corte vinculada con la producción cultural. Hoy alberga los Musei Civici. Esa relación permite enlazar las visitas anteriores con piezas arqueológicas, escultura románica y renacentista, pintura y un modelo histórico del Duomo, sin convertir cada colección mencionada en una sala necesariamente abierta ese día.",
+        "La página municipal actual indica que la Pinacoteca de los siglos XVII y XVIII está en montaje y que varias secciones requieren solicitud previa. La entrada general al museo cuesta 10 euros; el producto de solo patio, publicado a 1 euro o 5 durante instalaciones especiales, es diferente. No compres uno esperando que incluya automáticamente el otro, las torres o todas las dependencias. Para una primera visita, elegí las colecciones abiertas que más te interesen y dejá margen antes del cierre de taquilla. La imagen de la entrada del castillo no certifica el acceso a sus interiores."
+      ],
+      "sourceIds": [
+        "d19-pa-castle-final",
+        "d19-pa-civic",
+        "d19-pa-museum-operator",
+        "d19-pa-visit"
+      ],
+      "imageId": "d19-pa-castle-photo"
+    },
+    {
+      "id": "route",
+      "kind": "practical",
+      "heading": "Cómo ordenar los cinco lugares sin correr",
+      "paragraphs": [
+        "Una organización razonable separa un bloque meridional —Duomo, San Michele y Ponte Coperto— de otro al norte, con San Pietro y el castillo. Es una propuesta de orientación, no una duración de marcha medida ni una visita guiada contratada. Si empezás por las iglesias, tené presente el cierre de mediodía de San Pietro y reservá el museo para una franja en la que realmente abra. El martes exige revisar la propuesta porque los Musei Civici tienen cierre ordinario.",
+        "Con una jornada corta, conservá las visitas que más te interesen en vez de reducir las cinco a entradas y salidas rápidas. La catedral y las dos basílicas representan enfoques distintos; podés escoger dos y dedicar más tiempo al museo o al río. La Certosa de Pavia es otro destino y no debe confundirse con el Castello Visconteo ni añadirse como si estuviera en la misma plaza. Para ampliar el viaje por Lombardía, consultá nuestras guías de Milán, Cremona y Bérgamo, con sus propios traslados."
+      ],
+      "sourceIds": [
+        "d19-pa-highlights",
+        "d19-pa-pietro",
+        "d19-pa-visit"
+      ]
+    },
+    {
+      "id": "calendar",
+      "kind": "practical",
+      "heading": "Horarios, presupuesto y calendario de fin de año",
+      "paragraphs": [
+        "Los Musei Civici publican lunes, miércoles, jueves y viernes de 14:00 a 18:00; sábados, domingos y festivos de 10:00 a 18:00; el martes cierran y la taquilla termina a las 17:30. La página actual del operador, actualizada el 3 de diciembre de 2026, precisa cierres el 24, 25 y 31 de diciembre. Anuncia además apertura gratuita el 1 de enero de 2027 de 14:00 a 18:00 y apertura de 10:00 a 18:00 los días 5 y 6 de enero. Son excepciones concretas, no una regla para cualquier Año Nuevo.",
+        "Una ficha turística conserva cierres distintos para el 26 de diciembre y el 1 de enero: priorizamos el aviso municipal más reciente y recomendamos comprobarlo otra vez para tu fecha. El precio general de 10 euros corresponde al museo, sin prometer transporte, comida o actividades adicionales. Las reservas de grupos y las salas a solicitud tienen condiciones propias; no trasladamos a una visita individual un plazo confuso entre distintas secciones de la web. En invierno, dejá flexibilidad para frío, niebla y luz disponible junto al Ticino, y respetá las normas para equipos fotográficos profesionales."
+      ],
+      "sourceIds": [
+        "d19-pa-civic",
+        "d19-pa-visit",
+        "d19-pa-museum-operator"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Bloque central: comenzá en la plaza del Duomo y decidí la visita interior según apertura y culto. Continuá hacia San Michele para comparar su fachada románica con la catedral. Elegí una pausa real antes del cruce del Ticino, en vez de añadir actividades solo para llenar cada hora.",
+    "Bloque del río: recorré el Ponte Coperto por los pasos peatonales y observá Borgo Ticino desde los accesos permitidos. Si el tiempo o la ribera no acompañan, mantené el cruce breve y volvé al centro. El paisaje se visita según las condiciones del día, no según el aspecto de una fotografía histórica.",
+    "Bloque norte: coordiná San Pietro con su cierre entre las 12:00 y las 15:30 y el castillo con la apertura efectiva de los Musei Civici. Seleccioná las salas abiertas y revisá las excepciones festivas. Si no encaja todo, dejá una visita para otra ocasión: no es necesario completar cinco entradas para que la jornada tenga sentido."
+  ],
+  "faq": [
+    {
+      "question": "¿El Ponte Coperto que vemos hoy es medieval?",
+      "answer": "El diseño remite al puente medieval, pero la estructura actual fue reconstruida después de los daños de la Segunda Guerra Mundial. La distinción evita confundir origen del cruce y fecha del edificio que se recorre."
+    },
+    {
+      "question": "¿Castello Visconteo y Certosa de Pavia son el mismo lugar?",
+      "answer": "No. El castillo urbano alberga los Musei Civici; la Certosa es otro conjunto que necesita su propia planificación. Esta ruta de cinco lugares se concentra en la ciudad."
+    },
+    {
+      "question": "¿La entrada al patio incluye todos los museos?",
+      "answer": "No debe asumirse. La información municipal diferencia la entrada general del museo, de 10 euros, del producto para el patio y de accesos sujetos a solicitud. Comprobá el alcance antes de pagar."
+    },
+    {
+      "question": "¿Puedo visitar el museo el 1 de enero?",
+      "answer": "El aviso actual anuncia apertura gratuita el 1 de enero de 2027 de 14:00 a 18:00. Es una excepción fechada que prevalece sobre la ficha turística genérica; volvé a consultar los avisos antes de viajar."
+    },
+    {
+      "question": "¿San Pietro abre de forma continua?",
+      "answer": "No según el horario publicado: abre de 8:30 a 12:00 y de 15:30 a 19:00. El culto y los cambios operativos pueden modificar la visita turística; organizá el resto de la ruta alrededor del intervalo."
+    }
+  ],
+  "conclusion": "Pavía se disfruta mejor cuando sus edificios se leen en relación con el río y con las colecciones que explican su historia. Elegí un ritmo que permita observar, mantené separados los productos de entrada y revisá las salas y los avisos del museo. Con esa base, los cinco lugares ofrecen una ruta cultural concreta sin depender de rankings ni de promesas de acceso sin comprobar.",
+  "publishedAt": "2026-12-19T17:19:08.862Z",
+  "updatedAt": "2026-12-19T17:19:08.862Z"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-19",
+  "timeZone": "America/New_York",
+  "createdAt": "2026-12-19T17:05:34.518Z",
+  "status": "reserved-not-generated",
+  "topicIds": [
+    "pavia",
+    "annapolis"
+  ],
+  "requestedCount": 2,
+  "publishedCount": 0,
+  "errors": [],
+  "execution": {
+    "executionId": "9fff48b2-0ac0-4224-ae93-433a95dc2a4c",
+    "status": "active",
+    "heartbeatAt": "2026-12-19T17:05:34.555508+00:00",
+    "leaseUntil": "2026-12-19T23:05:34.555508+00:00"
+  },
+  "dailyCensus": {
+    "date": "2026-12-19",
+    "timeZone": "America/New_York",
+    "priorVerifiedUniqueOriginals": 0,
+    "authorizedTarget": 2,
+    "checkedAllBatchesAndManualReceipts": true
+  }
+}

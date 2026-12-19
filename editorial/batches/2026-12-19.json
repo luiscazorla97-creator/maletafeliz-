@@ -2,19 +2,20 @@
   "id": "2026-12-19",
   "timeZone": "America/New_York",
   "createdAt": "2026-12-19T17:05:34.518Z",
-  "status": "reserved-not-generated",
+  "status": "published",
   "topicIds": [
     "pavia",
     "annapolis"
   ],
   "requestedCount": 2,
-  "publishedCount": 0,
+  "publishedCount": 2,
   "errors": [],
   "execution": {
     "executionId": "9fff48b2-0ac0-4224-ae93-433a95dc2a4c",
-    "status": "active",
-    "heartbeatAt": "2026-12-19T17:05:34.555508+00:00",
-    "leaseUntil": "2026-12-19T23:05:34.555508+00:00"
+    "status": "completed-verified",
+    "heartbeatAt": "2026-12-19T17:51:43.176Z",
+    "leaseUntil": "2026-12-19T17:51:43.176Z",
+    "completedAt": "2026-12-19T17:51:43.176Z"
   },
   "dailyCensus": {
     "date": "2026-12-19",
@@ -22,5 +23,32 @@
     "priorVerifiedUniqueOriginals": 0,
     "authorizedTarget": 2,
     "checkedAllBatchesAndManualReceipts": true
-  }
+  },
+  "publishedTopicIds": [
+    "pavia",
+    "annapolis"
+  ],
+  "verifiedTopicCount": 2,
+  "localizedVersionsPublished": 4,
+  "documentaryPhotosPublished": 10,
+  "optimizedPhotoFiles": 50,
+  "citedSourceDocuments": 19,
+  "publishedCommit": "09d48915dbfec1d1443725776093a35e7bc6c014",
+  "publiclyVerifiedAt": "2026-12-19T17:51:43.176Z",
+  "firstPublicationNewYorkDate": "2026-12-19",
+  "publicVerification": "editorial/verification/2026-12-19-publication.json",
+  "publicUrls": {
+    "es": [
+      "https://maletafeliz.com/es/guias/que-ver-en-pavia-5-lugares/",
+      "https://maletafeliz.com/es/guias/que-ver-en-annapolis-5-lugares/"
+    ],
+    "en": [
+      "https://maletafeliz.com/en/guides/things-to-do-pavia-5-places/",
+      "https://maletafeliz.com/en/guides/things-to-do-annapolis-5-places/"
+    ]
+  },
+  "sameDayUniqueVerifiedTopics": [
+    "pavia",
+    "annapolis"
+  ]
 }

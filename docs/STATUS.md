@@ -581,3 +581,8 @@ Cremona y Tucson: dos originales y cuatro versiones completas, con 18 fuentes of
 ## Dos guías nuevas verificadas: 2026-12-18 — tanda diaria
 
 Colima y Ōtsu: dos originales y cuatro versiones completas, con 18 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 291 originales y 582 versiones. Ambos proyectos Cloudflare completaron `cbecc46a54d5d161e9d09f43a8d66f6a9cf7e94c`. Sitemap: 1250 URLs. Guías completas en HTML: 582. CI: 1359 pruebas (1224 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-18-publication.json`.
+
+
+## Dos guías nuevas verificadas: 2026-12-19 — tanda diaria
+
+Pavía y Annapolis: dos originales y cuatro versiones completas, con 19 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 293 originales y 586 versiones. Ambos proyectos Cloudflare completaron `09d48915dbfec1d1443725776093a35e7bc6c014`. Sitemap: 1258 URLs. Guías completas en HTML: 586. CI: 1367 pruebas (1232 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-19-publication.json`.

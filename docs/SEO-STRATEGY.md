@@ -316,3 +316,8 @@ Colima y Ōtsu: dos originales y cuatro versiones completas, con 18 fuentes ofic
 ## Dos guías nuevas verificadas: 2026-12-19 — tanda diaria
 
 Pavía y Annapolis: dos originales y cuatro versiones completas, con 19 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 293 originales y 586 versiones. Ambos proyectos Cloudflare completaron `09d48915dbfec1d1443725776093a35e7bc6c014`. Sitemap: 1258 URLs. Guías completas en HTML: 586. CI: 1367 pruebas (1232 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-19-publication.json`.
+
+
+## Dos guías nuevas verificadas: 2026-12-20 — tanda diaria
+
+Saltillo y Fukui: dos originales y cuatro versiones completas, con 15 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 295 originales y 590 versiones. Ambos proyectos Cloudflare completaron `140aa2bb4c860ef8e5d0e8b3298ae0b1c7232529`. Sitemap: 1266 URLs. Guías completas en HTML: 590. CI: 1375 pruebas (1240 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-20-publication.json`.

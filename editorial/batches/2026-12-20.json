@@ -2,19 +2,20 @@
   "id": "2026-12-20",
   "timeZone": "America/New_York",
   "createdAt": "2026-12-20T17:02:53.553Z",
-  "status": "reserved-not-generated",
+  "status": "published",
   "topicIds": [
     "saltillo",
     "fukui"
   ],
   "requestedCount": 2,
-  "publishedCount": 0,
+  "publishedCount": 2,
   "errors": [],
   "execution": {
     "executionId": "c848f7b5-6fa2-477e-9e61-3bbe529504cd",
-    "status": "active",
-    "heartbeatAt": "2026-12-20T17:02:53.594818+00:00",
-    "leaseUntil": "2026-12-20T23:02:53.594818+00:00"
+    "status": "completed-verified",
+    "heartbeatAt": "2026-12-20T17:46:04.661Z",
+    "leaseUntil": "2026-12-20T17:46:04.661Z",
+    "completedAt": "2026-12-20T17:46:04.661Z"
   },
   "dailyCensus": {
     "date": "2026-12-20",
@@ -22,5 +23,32 @@
     "priorVerifiedUniqueOriginals": 0,
     "authorizedTarget": 2,
     "checkedAllBatchesAndManualReceipts": true
-  }
+  },
+  "publishedTopicIds": [
+    "saltillo",
+    "fukui"
+  ],
+  "verifiedTopicCount": 2,
+  "localizedVersionsPublished": 4,
+  "documentaryPhotosPublished": 10,
+  "optimizedPhotoFiles": 50,
+  "citedSourceDocuments": 15,
+  "publishedCommit": "140aa2bb4c860ef8e5d0e8b3298ae0b1c7232529",
+  "publiclyVerifiedAt": "2026-12-20T17:46:04.661Z",
+  "firstPublicationNewYorkDate": "2026-12-20",
+  "publicVerification": "editorial/verification/2026-12-20-publication.json",
+  "publicUrls": {
+    "es": [
+      "https://maletafeliz.com/es/guias/que-ver-en-saltillo-5-lugares/",
+      "https://maletafeliz.com/es/guias/que-ver-en-fukui-5-lugares/"
+    ],
+    "en": [
+      "https://maletafeliz.com/en/guides/things-to-do-saltillo-5-places/",
+      "https://maletafeliz.com/en/guides/things-to-do-fukui-5-places/"
+    ]
+  },
+  "sameDayUniqueVerifiedTopics": [
+    "saltillo",
+    "fukui"
+  ]
 }

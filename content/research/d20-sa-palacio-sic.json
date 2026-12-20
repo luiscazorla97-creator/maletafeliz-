@@ -1,0 +1,39 @@
+{
+  "id": "d20-sa-palacio-sic",
+  "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=1422",
+  "title": "Palace Museum federal record",
+  "requestedAt": "2026-12-20T17:00:06.806Z",
+  "facts": [
+    {
+      "fact": "Federal cultural directory also says entry free but gives Tuesday–Thursday9–17 and Saturday/Sunday10–17, omitting Friday. This differs from the state operator10–18 Tuesday–Sunday.",
+      "location": "Palace museum schedule discrepancy"
+    },
+    {
+      "fact": "Guide records discrepancy and advises confirming the chosen date and visiting earlier; it does not turn either closing time into a guaranteed late arrival. Unneeded inconsistent building reconstruction chronology is omitted.",
+      "location": "Palace museum schedule discrepancy"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-20T17:00:07.235Z",
+  "finalUrl": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=1422",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "30ce307d9a53acac68d5668608f9de2d51d0cf5c15573891a3c8c8d16d390aa9",
+  "contentSha256": "30ce307d9a53acac68d5668608f9de2d51d0cf5c15573891a3c8c8d16d390aa9",
+  "textSha256": "971d7678c93a9232302236ede17210a2895bfdb62f19f5773056db68fa98e46b",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d20/captures/d20-sa-palacio-sic.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d20/captures/d20-sa-palacio-sic.txt",
+  "responseBytes": 47194,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=1422",
+  "readExcerpt": {
+    "text": "Entrada libre.",
+    "location": "Palace museum schedule discrepancy"
+  },
+  "reviewer": "Codex /root — relevant official text actually read and localized",
+  "reviewedAt": "2026-12-20T17:12:08.495382+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Facts and short excerpt; full sanitized response retained privately."
+}

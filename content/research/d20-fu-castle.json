@@ -1,0 +1,44 @@
+{
+  "id": "d20-fu-castle",
+  "url": "https://www.fuku-e.com/en/attractions/detail_1016.html",
+  "title": "Fukui Castle actual site record",
+  "requestedAt": "2026-12-20T17:01:02.851Z",
+  "facts": [
+    {
+      "fact": "Fukui Castle was built1606 by Hideyasu Yuki. Walls, moat, Fuku-no-I well and rebuilt Orokabashi bridge contribute to the visit. The well is said to explain the city name, not established as a proven etymology.",
+      "location": "Correct Fukui Castle attraction record"
+    },
+    {
+      "fact": "Official listing describes free public grounds and an indicative five-minute station walk. Government offices remain distinct from public visitor spaces. No standing keep or unrestricted office visit promised.",
+      "location": "Correct Fukui Castle attraction record"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-20T17:01:04.303Z",
+  "finalUrl": "https://www.fuku-e.com/en/attractions/detail_1016.html",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "2491d2dc967dcb2021f8bf79ef0790cdca8e965c17e5b284206205e3a3bd83b2",
+  "contentSha256": "9727b75a4f9795155ee2b1afb42e1465c54a68b2584c162336b47174c7c27267",
+  "textSha256": "c4cbeb2026f00803a07775753e268ca68b73278a26262a9890997002ef3ba37d",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d20/captures/d20-fu-castle.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d20/captures/d20-fu-castle.txt",
+  "responseBytes": 22796,
+  "success": true,
+  "redactions": [
+    {
+      "format": 1,
+      "count": 1
+    }
+  ],
+  "requestedUrl": "https://www.fuku-e.com/en/attractions/detail_1016.html",
+  "readExcerpt": {
+    "text": "Fukui Castle was built in 1606",
+    "location": "Correct Fukui Castle attraction record"
+  },
+  "reviewer": "Codex /root — relevant official text actually read and localized",
+  "reviewedAt": "2026-12-20T17:12:08.497249+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Facts and short excerpt; full sanitized response retained privately."
+}

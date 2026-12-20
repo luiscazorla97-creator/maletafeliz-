@@ -1,0 +1,236 @@
+{
+  "id": "saltillo",
+  "destinationId": "saltillo",
+  "locale": "en",
+  "intent": "saltillo-first-visit-five-history-and-culture-places",
+  "status": "published",
+  "title": "5 places to visit in Saltillo: museums, history and desert",
+  "slug": "things-to-do-saltillo-5-places",
+  "description": "Explore 5 Saltillo sights: the Desert Museum, bird museum, Santiago Cathedral, Palace Museum and Fernando Soler Theatre, with tickets and route advice.",
+  "keyword": "things to do in Saltillo",
+  "relatedQueries": [
+    "places to visit in Saltillo",
+    "Museo del Desierto tickets",
+    "Saltillo bird museum opening",
+    "Saltillo historic centre"
+  ],
+  "coverImageId": "d20-sa-cathedral-photo",
+  "relatedIds": [
+    "monterrey",
+    "durango",
+    "san-luis-potosi"
+  ],
+  "sources": [
+    {
+      "id": "d20-sa-aves-sic",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=894",
+      "title": "Museum of Birds federal cultural record",
+      "accessedAt": "2026-12-20T17:00:06.397Z",
+      "evidenceFile": "content/research/d20-sa-aves-sic.json"
+    },
+    {
+      "id": "d20-sa-cathedral",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=catedral&table_id=13",
+      "title": "Saltillo Cathedral cultural registry",
+      "accessedAt": "2026-12-20T17:01:05.785Z",
+      "evidenceFile": "content/research/d20-sa-cathedral.json"
+    },
+    {
+      "id": "d20-sa-desierto-sic",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=896",
+      "title": "Museo del Desierto interpretation and identity",
+      "accessedAt": "2026-12-20T17:02:53.425Z",
+      "evidenceFile": "content/research/d20-sa-desierto-sic.json"
+    },
+    {
+      "id": "d20-sa-desierto",
+      "url": "https://museodeldesierto.org/",
+      "title": "Museo del Desierto official visitor site",
+      "accessedAt": "2026-12-20T16:57:43.445Z",
+      "evidenceFile": "content/research/d20-sa-desierto.json"
+    },
+    {
+      "id": "d20-sa-musave",
+      "url": "https://musave.org/",
+      "title": "MUSAVE current museum operator site",
+      "accessedAt": "2026-12-20T17:01:04.865Z",
+      "evidenceFile": "content/research/d20-sa-musave.json"
+    },
+    {
+      "id": "d20-sa-palacio-sic",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=1422",
+      "title": "Palace Museum federal record",
+      "accessedAt": "2026-12-20T17:00:07.235Z",
+      "evidenceFile": "content/research/d20-sa-palacio-sic.json"
+    },
+    {
+      "id": "d20-sa-palacio",
+      "url": "https://coahuilacultura.gob.mx/museoscoahuila/museo-del-palacio-saltillo-coahuila/",
+      "title": "Museo del Palacio state operator",
+      "accessedAt": "2026-12-20T16:59:35.885Z",
+      "evidenceFile": "content/research/d20-sa-palacio.json"
+    },
+    {
+      "id": "d20-sa-theater",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=teatro&table_id=548",
+      "title": "Teatro de la Ciudad Fernando Soler federal cultural record",
+      "accessedAt": "2026-12-20T17:02:52.960Z",
+      "evidenceFile": "content/research/d20-sa-theater.json"
+    }
+  ],
+  "intro": [
+    "For a first visit to Saltillo, combine the Desert Museum, Museum of the Birds of Mexico, Santiago Cathedral, Palace Museum and Fernando Soler City Theatre. These five places have different roles, helping explain Coahuila’s landscape, its capital’s history and present-day cultural life. The selection works without relying on a particular festival or seasonal event, and each recommendation is developed beyond a name and a photograph.",
+    "Reviewed on December 20, 2026, this guide explains what each stop contributes and how to arrange the journeys. It separates current operator tariffs from older directory information and distinguishes looking at a building from buying museum admission or attending a performance. You do not need to complete five interiors in one day: choose a pace that matches your interests and the opening arrangements actually available on your dates."
+  ],
+  "quickFacts": [
+    {
+      "label": "Destination",
+      "value": "Saltillo, Coahuila, Mexico"
+    },
+    {
+      "label": "Focus",
+      "value": "Museums, architecture and history"
+    },
+    {
+      "label": "Organisation",
+      "value": "Centre plus a separate Desert Museum journey"
+    },
+    {
+      "label": "Key detail",
+      "value": "Check Mondays and holiday exceptions"
+    },
+    {
+      "label": "Reviewed",
+      "value": "December 20, 2026"
+    }
+  ],
+  "sections": [
+    {
+      "id": "desierto",
+      "kind": "place",
+      "heading": "1. Museo del Desierto: make sense of Coahuila’s landscape",
+      "paragraphs": [
+        "The Desert Museum challenges the idea of the desert as empty space. Its four pavilions connect geological history, human presence, evolution and biodiversity with present-day ecosystems. Fossils introduce a timescale quite different from that of the historic centre. Explanations of species and conservation then link that distant past to living environmental questions. Follow this sequence rather than treating the museum only as somewhere to photograph dinosaur displays; the broader story is what makes it a useful introduction to Coahuila.",
+        "The address is Carlos Abedrop Dávila 3745, within Parque Las Maravillas, requiring a separate journey from the cathedral area. The operator lists Tuesday–Sunday, 10am–5pm. Standard admission is 299 Mexican pesos for visitors aged 13 and over and 189 pesos for children aged 4–12. A package for two adults and two children in that age range is listed at 799 pesos. These are museum-entry references, without travel or meals. Arrive with enough time for the galleries; the published closing time is not a sensible target for beginning a complete visit."
+      ],
+      "sourceIds": [
+        "d20-sa-desierto",
+        "d20-sa-desierto-sic"
+      ],
+      "imageId": "d20-sa-desierto-photo"
+    },
+    {
+      "id": "aves",
+      "kind": "place",
+      "heading": "2. Museo de las Aves de México: compare birds and their habitats",
+      "paragraphs": [
+        "At Hidalgo y Bolívar 151, the Museum of the Birds of Mexico shifts attention from large desert processes to the variety of birds. Preserved specimens allow comparisons between shapes, sizes and adaptations: bills, feet and feathers relate to feeding and habitat. This is not an aviary with birds flying freely around visitors. For a family visit, choosing a few comparisons and discussing them can be more rewarding than trying to remember every species name or rushing through the entire collection.",
+        "The historic building was adapted and inaugurated as a museum in 1993. Its current operator site, musave.org, lists Tuesday–Saturday 10am–6pm and Sunday 11am–6pm. Standard adult admission is 85 pesos and children up to age 12 pay 65; students and older adults have credential requirements for concessions. An older cultural-directory record still shows 80 and 60 pesos, so this guide prioritises the current operator. Associated conservation reserves are separate places, rather than another gallery or an excursion automatically included with urban museum admission. Check the exact product if considering a wider activity."
+      ],
+      "sourceIds": [
+        "d20-sa-musave",
+        "d20-sa-aves-sic"
+      ],
+      "imageId": "d20-sa-aves-photo"
+    },
+    {
+      "id": "cathedral",
+      "kind": "place",
+      "heading": "3. Santiago Cathedral: read the facade before going inside",
+      "paragraphs": [
+        "The Cathedral of Santiago Apóstol, at Hidalgo and Juárez, introduces a different period of Saltillo’s history. Construction developed between 1745 and 1800, while cathedral status came in 1891. Its carved-stone facade, decorative columns and Baroque detail deserve a close look from the public space. Compare the depth of the reliefs and the way light defines the entrances instead of reducing the building to a single distant photograph. The distinction between construction and cathedral status also helps avoid treating every date as the building’s foundation.",
+        "If sightseeing access is available and no service is taking place, continue into the permitted interior to appreciate its religious function. Mass and parish-office schedules do not establish uninterrupted tourist opening. Respect worship, reserved areas and local photography instructions. A tower climb, general sightseeing tariff or daily guided route has not been verified here. The stop remains worthwhile from outside: understanding the facade and its history does not require entering during a ceremony or finding an alternative door around a temporary restriction."
+      ],
+      "sourceIds": [
+        "d20-sa-cathedral"
+      ],
+      "imageId": "d20-sa-cathedral-photo"
+    },
+    {
+      "id": "palacio",
+      "kind": "place",
+      "heading": "4. Museo del Palacio: connect the city with Coahuila’s history",
+      "paragraphs": [
+        "The Palace Museum occupies the ground floor of the government palace at Juárez and Hidalgo. Museum entry and access to government offices are different things. Its nine permanent rooms introduce Coahuila through society, law, government and historical change. After the cathedral, it provides a useful counterpoint: the itinerary moves from religious heritage to the institutions and political developments that also shaped the city and state. Select a sequence of rooms that helps connect events with the objects explaining them.",
+        "Coahuila’s culture department lists free entry Tuesday–Sunday, 10am–6pm. The federal cultural directory gives different periods ending at 5pm and does not clarify Friday. Because the sources disagree, confirm the chosen date and aim to visit earlier rather than organising the day around an uncertain final hour. Neither a general collection description nor a museum ticket establishes that a particular temporary display or every palace dependency will be open. Keep the visit within the public museum areas and follow any operational instructions on arrival."
+      ],
+      "sourceIds": [
+        "d20-sa-palacio",
+        "d20-sa-palacio-sic"
+      ],
+      "imageId": "d20-sa-palacio-photo"
+    },
+    {
+      "id": "theater",
+      "kind": "place",
+      "heading": "5. Fernando Soler City Theatre: architecture and a cultural evening",
+      "paragraphs": [
+        "Teatro de la Ciudad Fernando Soler stands at Xicoténcatl and Boulevard Francisco Coss. Designed by Francisco Flores Flores and inaugurated on March 26, 1979, it adds a more recent layer to the route. Its presence shows that Saltillo’s cultural life extends beyond historical collections. The official record documents theatre, opera, music, dance and other programming. The stop can therefore serve two purposes: recognising the building’s architecture and considering a genuine performance that fits the dates of your trip.",
+        "Keep those options separate. You can include an exterior view from permitted public areas and book a performance only after checking its date, availability and entry conditions. A daily interior tour, fixed ticket price or backstage access has not been confirmed. This venue should also not be confused with Teatro García Carrillo, a different building. If no programme suits your visit, retain the architectural stop and spend the remaining time with the collections that interest you most. An invented event would make the itinerary less useful, not more complete."
+      ],
+      "sourceIds": [
+        "d20-sa-theater"
+      ],
+      "imageId": "d20-sa-theater-photo"
+    },
+    {
+      "id": "route",
+      "kind": "practical",
+      "heading": "Arrange the route around geography and actual opening",
+      "paragraphs": [
+        "Group the cathedral and Palace Museum into a central block. The bird museum is also in the centre but needs its own walking segment and proper visiting time. Fernando Soler Theatre works as a planned extension; a confirmed evening performance has its own schedule. The Desert Museum requires another journey. This arrangement avoids suggesting that all five places are consecutive doors and helps you choose between exploring two museums thoroughly and making several hurried admissions.",
+        "Two days provide more flexibility for a first visit than one: a central day and a Desert Museum day, with a performance optional. This is a suggested pace, not a measured walking duration or a purchased package. When arriving from another city, check the terminal, current timetable and onward journey to your accommodation. No particular connection or taxi fare is assumed. Our Monterrey, Durango and San Luis Potosí guides offer further ideas for northern and central Mexico, each requiring its own travel arrangements rather than a pedestrian extension of this Saltillo route."
+      ],
+      "sourceIds": [
+        "d20-sa-desierto-sic",
+        "d20-sa-musave",
+        "d20-sa-palacio",
+        "d20-sa-theater"
+      ]
+    },
+    {
+      "id": "budget",
+      "kind": "practical",
+      "heading": "Budget, Mondays and practical preparation",
+      "paragraphs": [
+        "An adult paying the standard Desert Museum and bird museum tariffs would have a combined reference of 384 Mexican pesos for those two admissions. That calculation excludes transport, food, performances and additional services. The Palace Museum advertises free entry; no unverified general tourist price is assigned to the cathedral or theatre. Keep suitable local currency for the day and check accepted payment methods before depending on one card. Published prices are a planning reference, with the operator’s terms controlling the actual purchase.",
+        "Monday needs particular attention because both main museum operators publish ordinary visiting days beginning on Tuesday. Holidays can introduce exceptions. Carry water, sun protection and a layer appropriate to the forecast; galleries and outdoor stops have different comfort requirements. Archive photographs identify the places without guaranteeing weather, completed works or every room’s availability. If step-free access matters, ask about the particular entrance and internal route beforehand. Seeing an accessible exterior does not establish that an entire historic building or every exhibition space has the same arrangements."
+      ],
+      "sourceIds": [
+        "d20-sa-desierto",
+        "d20-sa-musave",
+        "d20-sa-palacio"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Central block: start with the cathedral facade, deciding on interior access according to worship and opening. Visit the Palace Museum earlier in the day after confirming the relevant schedule. A break between them helps connect religious heritage with the city’s civic history.",
+    "Second block: allow time for the bird museum, then continue towards Fernando Soler Theatre if the journey suits your plans. Verify a real performance before reserving the evening for it. Exterior observation and a theatrical ticket are separate experiences with different access requirements.",
+    "Another day or a substantial block: travel to the Desert Museum and follow the pavilions through history, biodiversity and conservation. Arrange the return and leave a margin before 5pm. With only one day available, select priorities instead of turning five places into a sequence of rushed entrances."
+  ],
+  "faq": [
+    {
+      "question": "What should I visit in Saltillo for the first time?",
+      "answer": "This selection covers the Desert Museum, bird museum, Santiago Cathedral, Palace Museum and Fernando Soler Theatre. It combines collections, history and architecture; the Desert Museum needs transport beyond the central block."
+    },
+    {
+      "question": "How much is Desert Museum admission?",
+      "answer": "The operator lists 299 Mexican pesos for visitors aged 13 and over and 189 for children aged 4–12. A two-adult, two-child package for those ages is listed at 799. Confirm current terms before buying."
+    },
+    {
+      "question": "Are birds flying around the bird museum?",
+      "answer": "The visit centres on preserved specimens and interpretation of diversity and conservation. It is not a live aviary. Associated conservation reserves are separate locations and are not automatically included with city museum entry."
+    },
+    {
+      "question": "Are all five places beside the cathedral?",
+      "answer": "The cathedral and Palace Museum form a close central group. The bird museum adds another segment, while the theatre and especially the Desert Museum require their own journey planning."
+    },
+    {
+      "question": "Can I always enter Fernando Soler Theatre?",
+      "answer": "A daily interior tour has not been verified. An architectural stop can use permitted exterior areas; attending a show requires checking a specific event, availability and its ticket conditions."
+    }
+  ],
+  "conclusion": "Saltillo is more rewarding when its museums explain what you see in the city and surrounding landscape. Combine the centre with the Desert Museum, verify opening and choose a performance only when a suitable programme exists. Those decisions turn five places into a coherent visit, with clear boundaries between observation, admission and additional costs.",
+  "publishedAt": "2026-12-20T17:20:09.511Z",
+  "updatedAt": "2026-12-20T17:20:09.511Z"
+}

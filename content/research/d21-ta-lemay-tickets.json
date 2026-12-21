@@ -1,0 +1,44 @@
+{
+  "id": "d21-ta-lemay-tickets",
+  "url": "https://www.americascarmuseum.org/Tickets",
+  "title": "America’s Car Museum visit and tickets",
+  "requestedAt": "2026-12-21T17:11:48.754Z",
+  "facts": [
+    {
+      "fact": "General adult13–64 admission24.50USdollars,youth5–12 17.50,65+22.50,under5free. Chrome & Glass40-dollar combined product includes this museum and Museum of Glass; online buyers must collect physical redemption ticket at ACM. It does not include TAM or every simulator.",
+      "location": "Admission products and access distinctions"
+    },
+    {
+      "fact": "Regular adult three-museum reference23+18+24.50=65.50; combined40+18=58 before extra services, subject actual eligibility/terms. Simulators extra. Operator gives conflicting5vs10–15min station walks; guide asks actual route/timetable, no fixed duration or direct Sea-Tac rail promise. Accessibility elevators described, loan/rentalwheelchairs currently unavailable.",
+      "location": "Admission products and access distinctions"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-21T17:11:49.406Z",
+  "finalUrl": "https://www.americascarmuseum.org/Tickets",
+  "httpStatus": 200,
+  "contentType": "text/html;charset=utf-8",
+  "retryAfter": null,
+  "responseContentSha256": "f09da32767557abe67fe3d214c2047225b9e508eb9931ba1ea96cec4d6035d93",
+  "contentSha256": "4d973a1cb2156756649b1c03e34f9dfc7f886dcf719e19c969fba72bf79a7761",
+  "textSha256": "c472404d4fe1ecd16c7883187e31a0de5efb3bd4427847f2d882c33ae7a6f0f8",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d21/captures/d21-ta-lemay-tickets.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d21/captures/d21-ta-lemay-tickets.txt",
+  "responseBytes": 211541,
+  "success": true,
+  "redactions": [
+    {
+      "format": 0,
+      "count": 1
+    }
+  ],
+  "requestedUrl": "https://www.americascarmuseum.org/Tickets",
+  "readExcerpt": {
+    "text": "Adults (13-64): $24.50",
+    "location": "Admission products and access distinctions"
+  },
+  "reviewer": "Codex /root — relevant official text actually read and localized",
+  "reviewedAt": "2026-12-21T17:17:50.105942+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Facts and short excerpt; full sanitized response retained privately."
+}

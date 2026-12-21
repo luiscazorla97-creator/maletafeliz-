@@ -1,0 +1,237 @@
+{
+  "id": "gubbio",
+  "destinationId": "gubbio",
+  "locale": "es",
+  "intent": "gubbio-first-visit-five-history-and-culture-places",
+  "status": "published",
+  "title": "Qué ver en Gubbio: 5 lugares entre historia, ruinas y montaña",
+  "slug": "que-ver-en-gubbio-5-lugares",
+  "description": "Qué ver en Gubbio: 5 lugares con Palazzo dei Consoli, catedral, teatro romano, Sant’Ubaldo y Bottaccione. Ruta, entradas y consejos prácticos.",
+  "keyword": "qué ver en Gubbio",
+  "relatedQueries": [
+    "lugares para visitar en Gubbio",
+    "Palazzo dei Consoli entradas",
+    "Sant Ubaldo Gubbio cómo llegar",
+    "garganta del Bottaccione"
+  ],
+  "coverImageId": "d21-gu-consoli-photo",
+  "relatedIds": [
+    "perugia",
+    "assisi",
+    "spoleto"
+  ],
+  "sources": [
+    {
+      "id": "d21-gu-consoli-visit",
+      "url": "https://www.palazzodeiconsoli.it/orari-e-biglietti/",
+      "title": "Palazzo dei Consoli hours and tickets",
+      "accessedAt": "2026-12-21T17:09:25.474Z",
+      "evidenceFile": "content/research/d21-gu-consoli-visit.json"
+    },
+    {
+      "id": "d21-gu-consoli",
+      "url": "https://www.palazzodeiconsoli.it/",
+      "title": "Palazzo dei Consoli operator",
+      "accessedAt": "2026-12-21T17:07:32.201Z",
+      "evidenceFile": "content/research/d21-gu-consoli.json"
+    },
+    {
+      "id": "d21-gu-dmo",
+      "url": "https://www.umbriatourism.it/en/gubbio",
+      "title": "Gubbio official Umbria tourism",
+      "accessedAt": "2026-12-21T17:07:27.466Z",
+      "evidenceFile": "content/research/d21-gu-dmo.json"
+    },
+    {
+      "id": "d21-gu-duomo",
+      "url": "https://www.umbriatourism.it/en/w/the-cathedral-of-st-mariano-and-giacomo-gubbio",
+      "title": "Gubbio Cathedral official tourism",
+      "accessedAt": "2026-12-21T17:09:35.267Z",
+      "evidenceFile": "content/research/d21-gu-duomo.json"
+    },
+    {
+      "id": "d21-gu-gorge-final",
+      "url": "https://www.umbriatourism.it/en/w/bottaccione-gorge-en",
+      "title": "Bottaccione Gorge official tourism, linked from Gubbio overview",
+      "accessedAt": "2026-12-21T17:15:53.405Z",
+      "evidenceFile": "content/research/d21-gu-gorge-final.json"
+    },
+    {
+      "id": "d21-gu-tablets",
+      "url": "https://www.palazzodeiconsoli.it/tavole-eugubine/",
+      "title": "Iguvine Tablets operator interpretation",
+      "accessedAt": "2026-12-21T17:09:31.453Z",
+      "evidenceFile": "content/research/d21-gu-tablets.json"
+    },
+    {
+      "id": "d21-gu-theater",
+      "url": "https://www.umbriatourism.it/en/w/the-roman-theatre-gubbio",
+      "title": "Gubbio Roman Theatre official tourism",
+      "accessedAt": "2026-12-21T17:09:36.996Z",
+      "evidenceFile": "content/research/d21-gu-theater.json"
+    },
+    {
+      "id": "d21-gu-ubaldo",
+      "url": "https://www.umbriatourism.it/en/w/basilica-di-sant-ubaldo-basilica-of-sant-ubaldo",
+      "title": "Basilica of Sant Ubaldo official tourism",
+      "accessedAt": "2026-12-21T17:09:38.706Z",
+      "evidenceFile": "content/research/d21-gu-ubaldo.json"
+    }
+  ],
+  "intro": [
+    "Gubbio se entiende mejor combinando cinco lugares concretos: Palazzo dei Consoli, catedral, teatro romano, basílica de Sant’Ubaldo y garganta del Bottaccione. La selección conecta gobierno medieval, patrimonio religioso, arqueología y paisaje geológico. También permite organizar el destino por niveles, porque el centro, la llanura romana y las salidas de montaña no forman un paseo completamente llano.",
+    "Esta guía está revisada el 21 de diciembre de 2026. Incluye horarios y tarifa temporal del museo cuando existe respaldo actual y distingue los lugares de las actividades que necesitan otra confirmación, como una función teatral o un servicio de funivia. Podés elegir las visitas según el tiempo disponible: las cinco recomendaciones ofrecen un marco para planificar, sin obligarte a completar todos los interiores y ascensos en una sola jornada."
+  ],
+  "quickFacts": [
+    {
+      "label": "Destino",
+      "value": "Gubbio, Umbría, Italia"
+    },
+    {
+      "label": "Enfoque",
+      "value": "Historia urbana, patrimonio y paisaje"
+    },
+    {
+      "label": "Organización",
+      "value": "Centro por niveles y salidas separadas"
+    },
+    {
+      "label": "Atención",
+      "value": "Pausa de mediodía y cierres festivos del museo"
+    },
+    {
+      "label": "Revisión",
+      "value": "21 de diciembre de 2026"
+    }
+  ],
+  "sections": [
+    {
+      "id": "consoli",
+      "kind": "place",
+      "heading": "1. Palazzo dei Consoli: la ciudad medieval y las Tablas Iguvinas",
+      "paragraphs": [
+        "El Palazzo dei Consoli domina la Piazza Grande, una terraza que permite comprender cómo Gubbio se organiza sobre la pendiente. El edificio del siglo XIV fue sede del gobierno comunal; desde 1909 alberga el Museo Civico. Entrar tiene más sentido si buscás esa relación entre arquitectura y vida pública, en vez de limitar la visita a la fachada. Las colecciones recorren la historia local desde la prehistoria hasta el siglo XX, y conviene elegir algunos conjuntos para observarlos con tiempo.",
+        "Las siete Tablas Iguvinas son el punto de referencia: placas de bronce escritas en lengua umbra con alfabetos etrusco y latino, grabadas entre los siglos III y I a. C. Sus textos describen ritos y formas de organización religiosa y social. No hace falta poder leerlos para entender su importancia: explican una ciudad anterior a los palacios medievales. El operador anuncia la exposición de Dario Fo La Bibbia dei villani hasta el 25 de abril de 2027. La tarifa completa publicada para ese período es de 8 euros; el beneficio para otras exposiciones consiste en una reducción, no en acceso ilimitado a todos los museos de la región."
+      ],
+      "sourceIds": [
+        "d21-gu-consoli",
+        "d21-gu-tablets",
+        "d21-gu-consoli-visit"
+      ],
+      "imageId": "d21-gu-consoli-photo"
+    },
+    {
+      "id": "duomo",
+      "kind": "place",
+      "heading": "2. Catedral de Gubbio: mirar los arcos y las distintas épocas",
+      "paragraphs": [
+        "La catedral dedicada a los santos Mariano y Giacomo se encuentra en la parte alta del casco histórico. El edificio de los siglos XIII y XIV conserva referencias a una iglesia románica anterior. En la fachada, el portal apuntado y el gran rosetón permiten reconocer el lenguaje medieval; en el interior, la nave única y los diez grandes arcos transversales crean un espacio que se entiende mejor caminando despacio y mirando su estructura, no solamente el altar.",
+        "La decoración reúne momentos diferentes: hay pintura vinculada con artistas locales y una capilla barroca que contrasta con el conjunto gótico. La fotografía de archivo de esta guía muestra el interior, pero no garantiza que todas las zonas estén accesibles al llegar. Respetá el culto, los espacios reservados y las reglas de fotografía. No tomes un horario de oficina o una misa como prueba de apertura turística continua. Al no disponer de una franja actual confirmada de visitas, conviene coordinar esta parada con las indicaciones del templo y conservar una alternativa entre los otros lugares de la ruta."
+      ],
+      "sourceIds": [
+        "d21-gu-duomo",
+        "d21-gu-dmo"
+      ],
+      "imageId": "d21-gu-duomo-photo"
+    },
+    {
+      "id": "theater",
+      "kind": "place",
+      "heading": "3. Teatro romano: bajar hasta la Gubbio anterior a la Edad Media",
+      "paragraphs": [
+        "El teatro romano está en la zona arqueológica de Guastuglia, debajo del centro medieval y cerca de Porta degli Ortacci. La diferencia de nivel ayuda a leer dos ciudades: la extensión romana en la llanura y el crecimiento posterior hacia la ladera. La construcción comenzó en el siglo I a. C. Entre los restos se reconocen arquerías inferiores y parte de las superiores, suficientes para imaginar la organización del edificio sin describirlo como si hubiera llegado completo hasta hoy.",
+        "Observá la relación entre las gradas, los accesos y el espacio escénico desde los sectores habilitados. La arqueología y una función programada son experiencias distintas: que el teatro se utilice para espectáculos no implica que exista uno durante tu viaje. Tampoco damos una tarifa vigente, libre circulación por la cavea o inclusión automática del Antiquarium que no quedaron verificadas. Comprobá las condiciones del acceso concreto antes de acercarte a estructuras o recintos cerrados. El paisaje de las ruinas y la vista hacia Gubbio aportan otra perspectiva del destino incluso cuando necesitás ajustar la profundidad de la visita."
+      ],
+      "sourceIds": [
+        "d21-gu-theater",
+        "d21-gu-dmo"
+      ],
+      "imageId": "d21-gu-theater-photo"
+    },
+    {
+      "id": "ubaldo",
+      "kind": "place",
+      "heading": "4. Basílica de Sant’Ubaldo: una visita separada en el monte Ingino",
+      "paragraphs": [
+        "La basílica de Sant’Ubaldo se encuentra en lo alto del monte Ingino. No es otro edificio junto a la Piazza Grande: su acceso necesita una decisión sobre transporte, esfuerzo y tiempo. El conjunto, ampliado a comienzos del siglo XVI sobre estructuras anteriores, reúne convento, claustro e iglesia. La sencillez del exterior contrasta con un interior de cinco naves, decoración y memoria del santo patrono. El recorrido cobra interés cuando se relaciona ese espacio con la ciudad que se ve abajo.",
+        "Aquí culmina la Corsa dei Ceri, celebrada el 15 de mayo. La tradición explica el lugar, pero no equivale a un espectáculo diario ni a una actividad disponible en diciembre. Turismo describe un ascenso a pie de aproximadamente dos kilómetros y trescientos metros de desnivel: evaluá el piso, el pronóstico y tu capacidad para regresar. Si preferís la funivia, verificá operación, condiciones y último servicio antes de organizar la jornada; no damos una frecuencia ni una tarifa sin confirmar. Una visita religiosa también requiere respetar ceremonias y sectores habilitados, aunque hayas llegado por un medio de transporte turístico."
+      ],
+      "sourceIds": [
+        "d21-gu-ubaldo",
+        "d21-gu-dmo"
+      ],
+      "imageId": "d21-gu-ubaldo-photo"
+    },
+    {
+      "id": "gorge",
+      "kind": "place",
+      "heading": "5. Garganta del Bottaccione: entender el paisaje como archivo geológico",
+      "paragraphs": [
+        "Al norte de Gubbio, la garganta del Bottaccione separa los montes Ingino y Foce. El torrente Carmignano y las paredes de roca ofrecen una escala distinta después de los interiores y las plazas. Su interés geológico se relaciona con la sucesión de estratos y con una capa enriquecida en iridio que contribuyó al estudio de un impacto al final del Cretácico. La propuesta es mirar un paisaje que conserva información sobre la historia de la Tierra; no visitar un cráter de meteorito ni buscar una roca espacial expuesta como pieza de museo.",
+        "La carretera 298 recorre el valle y arriba se ve un tramo del acueducto medieval. Elegí accesos señalizados y puntos permitidos para observar el conjunto. No confundas la mención de un paseo en una ficha turística con una garantía de seguridad o apertura del acueducto en cualquier época. Confirmá la transitabilidad con la información municipal, evitá detenerte sobre la calzada y no recojas muestras de roca. Con lluvia, hielo o viento fuerte, priorizá una actividad interior y dejá esta salida para otra ocasión. La fotografía documenta el paisaje, no certifica el estado de los caminos de hoy."
+      ],
+      "sourceIds": [
+        "d21-gu-gorge-final"
+      ],
+      "imageId": "d21-gu-gorge-photo"
+    },
+    {
+      "id": "route",
+      "kind": "practical",
+      "heading": "Cómo ordenar las visitas y llegar sin confundir la estación",
+      "paragraphs": [
+        "Una organización práctica distingue la llanura del teatro romano, el nivel de la Piazza Grande y la zona alta de la catedral. La basílica y el Bottaccione se planifican como extensiones propias; no conviene encadenar dos ascensos o salidas exteriores al final de un día corto de invierno. Usá el horario del museo como punto fijo y elegí alrededor las paradas compatibles con culto, meteorología y esfuerzo. Un recorrido parcial bien organizado puede aportar más que completar cinco nombres sin tiempo de observación.",
+        "La estación que Turismo menciona para llegar en tren es Fossato di Vico-Gubbio. El nombre no significa que el tren te deje en el casco histórico: comprobá la conexión posterior y el regreso antes de reservar el alojamiento o fijar una visita. No asignamos una frecuencia de autobús, un estacionamiento gratuito ni un tiempo de conducción que no verificamos. Para ampliar un viaje por Umbría, consultá nuestras guías de Perugia, Asís y Spoleto. Cada ciudad requiere sus propios traslados; no son tres paradas más dentro de esta caminata por Gubbio."
+      ],
+      "sourceIds": [
+        "d21-gu-dmo",
+        "d21-gu-consoli-visit",
+        "d21-gu-gorge-final"
+      ]
+    },
+    {
+      "id": "calendar",
+      "kind": "practical",
+      "heading": "Horarios del museo, presupuesto y fechas que cambian el plan",
+      "paragraphs": [
+        "De noviembre a marzo, el Palazzo dei Consoli publica días laborables de 10:00 a 13:00 y de 14:30 a 17:30; fines de semana y festivos, de 10:00 a 18:00. De abril a octubre, el tramo de tarde laborable pasa a 15:00–18:00. La taquilla cierra media hora antes. El 25 de diciembre está cerrado y el 1 de enero cierra por la mañana; consultá la franja efectiva de ese día. En mayo existen interrupciones por los Ceri y otras celebraciones. No trates las aperturas festivas generales como si anularan las excepciones expresas.",
+        "Los 8 euros de entrada completa corresponden a la tarifa de exposición anunciada entre el 26 de septiembre de 2026 y el 25 de abril de 2027. No representan el costo total de visitar Gubbio ni un precio que quede garantizado después de esa fecha. Separá museo, transporte, comidas y posibles servicios. Para accesibilidad, consultá el ingreso concreto y los recorridos interiores: la pendiente de la ciudad y los caminos de montaña requieren decisiones distintas. Calzado con buen agarre, una capa adecuada al pronóstico y margen de luz diurna son preparativos útiles para elegir entre centro y exterior."
+      ],
+      "sourceIds": [
+        "d21-gu-consoli-visit",
+        "d21-gu-dmo",
+        "d21-gu-gorge-final"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Bloque urbano: comenzá en la zona baja del teatro romano y continuá hacia la Piazza Grande. Coordiná el Palazzo dei Consoli con su horario y la pausa de mediodía. La subida a la catedral añade otra etapa y debe adaptarse al culto y al ingreso permitido.",
+    "Bloque del monte Ingino: dedicá una franja propia a Sant’Ubaldo. Si caminás, tené en cuenta el desnivel y el regreso; si utilizás transporte, confirmá su funcionamiento antes de subir. Reducí el recorrido si el estado del suelo o el tiempo no acompañan.",
+    "Salida de paisaje: reservá el Bottaccione para condiciones adecuadas y accesos señalizados. No lo combines automáticamente con una caminata por el acueducto. Si la jornada es corta o el pronóstico empeora, conservá el museo y el centro y dejá la garganta para otra visita."
+  ],
+  "faq": [
+    {
+      "question": "¿Cuáles son cinco lugares para conocer en Gubbio?",
+      "answer": "Esta selección desarrolla Palazzo dei Consoli, catedral, teatro romano, Sant’Ubaldo y Bottaccione. Incluye patrimonio y naturaleza, con traslados y desniveles propios en lugar de presentar todo como un mismo circuito llano."
+    },
+    {
+      "question": "¿Cuánto cuesta el Museo Civico?",
+      "answer": "El operador publica entrada completa de 8 euros para la exposición vigente del 26 de septiembre de 2026 al 25 de abril de 2027. Hay reducciones sujetas a condiciones. Consultá el precio que corresponda a tu fecha."
+    },
+    {
+      "question": "¿El Palazzo dei Consoli abre al mediodía?",
+      "answer": "En días laborables publica una pausa entre las 13:00 y las 14:30 en noviembre–marzo, o hasta las 15:00 en abril–octubre. Los fines de semana y festivos tienen horario continuo general, salvo excepciones anunciadas."
+    },
+    {
+      "question": "¿La estación de tren está en el centro de Gubbio?",
+      "answer": "La referencia oficial es Fossato di Vico-Gubbio. Debés comprobar el traslado posterior al casco histórico y su regreso; el nombre de la estación no acredita una llegada a pie de la Piazza Grande."
+    },
+    {
+      "question": "¿Es imprescindible subir caminando a Sant’Ubaldo?",
+      "answer": "No. La caminata oficial orientativa tiene unos dos kilómetros y trescientos metros de ascenso. Elegí según condiciones y capacidad; cualquier alternativa de transporte requiere comprobar operación y horarios concretos."
+    }
+  ],
+  "conclusion": "En Gubbio, la relación entre ruinas, palacio, templos y montaña hace que la visita tenga una secuencia propia. Asegurá el horario del museo, respetá los espacios religiosos y tratá las salidas exteriores como decisiones separadas. Así podés disfrutar de cinco lugares bien elegidos sin depender de accesos, espectáculos o servicios que todavía no confirmaste.",
+  "publishedAt": "2026-12-21T17:25:56.407Z",
+  "updatedAt": "2026-12-21T17:25:56.407Z"
+}

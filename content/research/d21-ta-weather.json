@@ -1,0 +1,39 @@
+{
+  "id": "d21-ta-weather",
+  "url": "https://www.parkstacoma.gov/weather-alert-2/",
+  "title": "Parks Tacoma December21 current weather advisory",
+  "requestedAt": "2026-12-21T17:13:54.853Z",
+  "facts": [
+    {
+      "fact": "Updated8amDecember21,2026: communitycentresopen9am,someparksmayopenlate owingroadconditions,staffing and damageassessment; specifiedgolfcoursesclosedtoday.",
+      "location": "Current dated park weather advisory"
+    },
+    {
+      "fact": "Do not say PointDefiance/Wrightdefinitelyclosed or fullyopen basedonlythatnotice. Date it explicitly and directreaders to currentadvisory beforeoutdoortrip; duringhighwindsstayindoors,avoidsteepslopes/downedpowerlines/floodwater. This is a datedoperatornotice,not a forecast or permanent seasonal closure.",
+      "location": "Current dated park weather advisory"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-21T17:13:55.273Z",
+  "finalUrl": "https://www.parkstacoma.gov/weather-alert-2/",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "6ce058465ef14d0dfb3f658986aad5100e1edb31196c06a9d4d33ce19a7da233",
+  "contentSha256": "6ce058465ef14d0dfb3f658986aad5100e1edb31196c06a9d4d33ce19a7da233",
+  "textSha256": "f31db45003d673a7f32aac2e87a27f0f63469939fc3b69f7f749e01a7ea0752b",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d21/captures/d21-ta-weather.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d21/captures/d21-ta-weather.txt",
+  "responseBytes": 179959,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://www.parkstacoma.gov/weather-alert-2/",
+  "readExcerpt": {
+    "text": "Updated: 8 AM, Monday, December 21, 2026",
+    "location": "Current dated park weather advisory"
+  },
+  "reviewer": "Codex /root — relevant official text actually read and localized",
+  "reviewedAt": "2026-12-21T17:17:50.110147+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Facts and short excerpt; full sanitized response retained privately."
+}

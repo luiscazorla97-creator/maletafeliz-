@@ -321,3 +321,8 @@ Pavía y Annapolis: dos originales y cuatro versiones completas, con 19 fuentes 
 ## Dos guías nuevas verificadas: 2026-12-20 — tanda diaria
 
 Saltillo y Fukui: dos originales y cuatro versiones completas, con 15 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 295 originales y 590 versiones. Ambos proyectos Cloudflare completaron `140aa2bb4c860ef8e5d0e8b3298ae0b1c7232529`. Sitemap: 1266 URLs. Guías completas en HTML: 590. CI: 1375 pruebas (1240 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-20-publication.json`.
+
+
+## Dos guías nuevas verificadas: 2026-12-21 — tanda diaria
+
+Gubbio y Tacoma: dos originales y cuatro versiones completas, con 16 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 297 originales y 594 versiones. Ambos proyectos Cloudflare completaron `9a7208863e8edcff4afe189b78672b263c198fd0`. Sitemap: 1274 URLs. Guías completas en HTML: 594. CI: 1383 pruebas (1248 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-21-publication.json`.

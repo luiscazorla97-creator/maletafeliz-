@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-21",
+  "timeZone": "America/New_York",
+  "createdAt": "2026-12-21T17:09:18.209Z",
+  "status": "reserved-not-generated",
+  "topicIds": [
+    "gubbio",
+    "tacoma"
+  ],
+  "requestedCount": 2,
+  "publishedCount": 0,
+  "errors": [],
+  "execution": {
+    "executionId": "40d7d81e-3479-460b-babe-fcfa0fc1d1a7",
+    "status": "active",
+    "heartbeatAt": "2026-12-21T17:10:06.069190+00:00",
+    "leaseUntil": "2026-12-21T23:10:06.069190+00:00"
+  },
+  "dailyCensus": {
+    "date": "2026-12-21",
+    "timeZone": "America/New_York",
+    "priorVerifiedUniqueOriginals": 0,
+    "authorizedTarget": 2,
+    "checkedAllBatchesAndManualReceipts": true
+  }
+}

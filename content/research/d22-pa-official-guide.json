@@ -1,0 +1,55 @@
+{
+  "id": "d22-pa-official-guide",
+  "url": "https://hidalgo.travel/wp-content/uploads/2025/07/Pachuca.pdf",
+  "title": "Hidalgo tourism official Pachuca visitor leaflet",
+  "fetchedAt": "2026-12-22T17:09:29.180Z",
+  "finalUrl": "https://hidalgo.travel/wp-content/uploads/2025/07/Pachuca.pdf",
+  "httpStatus": 200,
+  "contentType": "application/pdf",
+  "retryAfter": null,
+  "contentSha256": "b076dd59b1c8432fe5c38b459577004cea43079783e67fbfca8affbb42393c56",
+  "responseContentSha256": "b076dd59b1c8432fe5c38b459577004cea43079783e67fbfca8affbb42393c56",
+  "responseBytes": 11183864,
+  "success": true,
+  "facts": [
+    {
+      "fact": "Pachuca de Soto is the capital of Hidalgo. The clock commemorates the centenary of Mexican Independence in1910 and stands40m tall; descriptions of the San Francisco complex date construction to1596–1660 with later alterations.",
+      "location": "Rendered official leaflet: page2 Reloj Monumental, Ex Convento, Mundo Futbol; page1 mining museum"
+    },
+    {
+      "fact": "The leaflet identifies the Historical Archive and Mining Museum as a place to see photographs, mine plans and extraction tools. Mundo Futbol and the Hall of Fame are in the David Ben Gurion park area, apart from the historic centre.",
+      "location": "Rendered official leaflet: page2 Reloj Monumental, Ex Convento, Mundo Futbol; page1 mining museum"
+    },
+    {
+      "fact": "The PDF was created in2022 and uploaded under2025; use only durable context. Its museum/Phototeca foundation date conflation is excluded in favour of the current SIC1984 museum record. No current hours, prices, rankings, collection counts or fixed travel times inferred.",
+      "location": "Rendered official leaflet: page2 Reloj Monumental, Ex Convento, Mundo Futbol; page1 mining museum"
+    }
+  ],
+  "actuallyRead": true,
+  "redactions": [],
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d22/captures/d22-pa-official-guide.pdf",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d22/captures/d22-pa-official-guide.visual-transcription.txt",
+  "textSha256": "225556e916db39dbf9bb03e80b46d0cb79fbc0a5968b925ca79c3a4df7607a0c",
+  "pdfExtractedTextFile": "/workspace/artifacts/maletafeliz-daily-two-d22/captures/d22-pa-official-guide.txt",
+  "pdfExtractedTextSha256": "7060584c3e59f0b2f12f34aa0b40faadf4aa5790a0459f3319852bcd63262cbb",
+  "readMethod": "Two PDF pages rendered by pdftoppm and actually visually read; manually transcribed selected passages. Native PDF text extraction was empty.",
+  "renderedPages": [
+    {
+      "path": "/workspace/artifacts/maletafeliz-daily-two-d22/captures/d22-pa-official-guide-page1.png",
+      "sha256": "5973a0fa870d15e68e6d0abc7ee36a2ddca4dd08a3d2f0be8d46bc385498d608"
+    },
+    {
+      "path": "/workspace/artifacts/maletafeliz-daily-two-d22/captures/d22-pa-official-guide-page2.png",
+      "sha256": "48e1bbf10c4b6124de6f5ac8a91273d74fd3faaab7e96ccffe9de3b249138b95"
+    }
+  ],
+  "requestedUrl": "https://hidalgo.travel/wp-content/uploads/2025/07/Pachuca.pdf",
+  "readExcerpt": {
+    "text": "Fue construido entre los años 1596 y 1660 aunque ha sufrido muchas modificaciones",
+    "location": "Rendered official leaflet: page2 Reloj Monumental, Ex Convento, Mundo Futbol; page1 mining museum"
+  },
+  "reviewer": "Codex /root — relevant official text actually read and localized",
+  "reviewedAt": "2026-12-22T17:17:10.129577+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Facts and short excerpt; full sanitized response retained privately."
+}

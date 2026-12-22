@@ -1,0 +1,239 @@
+{
+  "id": "pachuca",
+  "destinationId": "pachuca",
+  "locale": "es",
+  "intent": "pachuca-first-visit-five-history-and-culture-places",
+  "status": "published",
+  "title": "Qué ver en Pachuca: 5 lugares entre el Reloj, minería y fútbol",
+  "slug": "que-ver-en-pachuca-5-lugares",
+  "description": "Qué ver en Pachuca: Reloj Monumental, San Francisco, museos de Minería y Fotografía y Mundo Fútbol. Ruta por zonas, entradas y consejos prácticos.",
+  "keyword": "qué ver en Pachuca",
+  "relatedQueries": [
+    "lugares turísticos de Pachuca",
+    "Museo de Minería Pachuca",
+    "Museo de la Fotografía Pachuca",
+    "Mundo Fútbol y Salón de la Fama"
+  ],
+  "coverImageId": "d22-pa-francisco-photo",
+  "relatedIds": [
+    "mexico-city",
+    "tlaxcala",
+    "queretaro"
+  ],
+  "sources": [
+    {
+      "id": "d22-pa-fame-visit",
+      "url": "https://salondelafamadelfutbol.com/visitanos",
+      "title": "Salon de la Fama visitor information",
+      "accessedAt": "2026-12-22T17:13:45.774Z",
+      "evidenceFile": "content/research/d22-pa-fame-visit.json"
+    },
+    {
+      "id": "d22-pa-fame",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=2120",
+      "title": "Salon de la Fama cultural directory record",
+      "accessedAt": "2026-12-22T17:11:11.049Z",
+      "evidenceFile": "content/research/d22-pa-fame.json"
+    },
+    {
+      "id": "d22-pa-futbol-operator",
+      "url": "https://mundofutbol.com/",
+      "title": "Mundo Futbol official operator",
+      "accessedAt": "2026-12-22T17:12:23.141Z",
+      "evidenceFile": "content/research/d22-pa-futbol-operator.json"
+    },
+    {
+      "id": "d22-pa-mining-sic",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=1007",
+      "title": "Museo de Mineria SIC record",
+      "accessedAt": "2026-12-22T17:08:42.618Z",
+      "evidenceFile": "content/research/d22-pa-mining-sic.json"
+    },
+    {
+      "id": "d22-pa-official-guide",
+      "url": "https://hidalgo.travel/wp-content/uploads/2025/07/Pachuca.pdf",
+      "title": "Hidalgo tourism official Pachuca visitor leaflet",
+      "accessedAt": "2026-12-22T17:09:29.180Z",
+      "evidenceFile": "content/research/d22-pa-official-guide.json"
+    },
+    {
+      "id": "d22-pa-photomuseum",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=902",
+      "title": "National Photo Museum SIC record",
+      "accessedAt": "2026-12-22T17:08:41.299Z",
+      "evidenceFile": "content/research/d22-pa-photomuseum.json"
+    }
+  ],
+  "intro": [
+    "Para una primera visita a Pachuca, empezá por el Reloj Monumental, dedicá tiempo al Museo de Minería y combiná San Francisco con el Museo de la Fotografía. Si viajás en familia o te interesa el deporte, reservá otro bloque para Mundo Fútbol y el Salón de la Fama, en la Zona Plateada. Son cinco paradas con funciones distintas: una plaza para orientarte, patrimonio religioso, memoria industrial, imágenes históricas y actividades interactivas.",
+    "La capital de Hidalgo se entiende mejor cuando separás el centro del complejo futbolístico. Intentar hacer todos los interiores en una tarde convierte la visita en una sucesión de entradas. Esta guía propone un recorrido cultural y una extensión a medida, con horarios que identifican su fuente, diferencias entre paquetes y alternativas para los días de cierre. Los datos se revisaron el 22 de diciembre de 2026; los festivos requieren una comprobación adicional."
+  ],
+  "quickFacts": [
+    {
+      "label": "Destino",
+      "value": "Pachuca de Soto, capital de Hidalgo, México"
+    },
+    {
+      "label": "Organización",
+      "value": "Centro histórico y San Francisco; Zona Plateada en otro bloque"
+    },
+    {
+      "label": "Para empezar",
+      "value": "Reloj, Minería, San Francisco y Fotografía"
+    },
+    {
+      "label": "Con tiempo extra",
+      "value": "Mundo Fútbol y Salón de la Fama"
+    },
+    {
+      "label": "Día práctico",
+      "value": "Miércoles a domingo facilita combinar museos; revisar festivos"
+    }
+  ],
+  "sections": [
+    {
+      "id": "reloj",
+      "kind": "place",
+      "heading": "1. Reloj Monumental: empezar por la Plaza Independencia",
+      "paragraphs": [
+        "El Reloj Monumental permite poner una imagen concreta al centro de Pachuca. La guía oficial de Turismo de Hidalgo vincula su construcción con el primer centenario de la Independencia de México, en 1910, y describe una torre de cuarenta metros hecha con cantera blanca de Tezoantla. Conviene observarla desde distintos puntos de la Plaza Independencia: la escala del monumento se entiende mejor al relacionarlo con los edificios y la vida de la plaza que con una única foto tomada desde su base.",
+        "Usá este espacio como punto de partida y acordá aquí el orden de los museos. La propuesta de esta guía es una visita exterior: no presupone que puedas subir al mecanismo, acceder a una terraza ni encontrar una visita guiada a determinada hora. Si hay vallados, mantenimiento o una actividad en la plaza, seguí los accesos señalizados. Para fotografiar detalles, acercate sin bloquear el paso; una panorámica del entorno y una vista de la torre cuentan cosas diferentes del mismo lugar."
+      ],
+      "sourceIds": [
+        "d22-pa-official-guide"
+      ],
+      "imageId": "d22-pa-reloj-photo"
+    },
+    {
+      "id": "mineria",
+      "kind": "place",
+      "heading": "2. Museo de Minería: entender qué sostuvo a la ciudad",
+      "paragraphs": [
+        "El Archivo Histórico y Museo de Minería, registrado en el SIC como Museo de Minería Bartolomé de Medina, está en Francisco Javier Mina 110. Ocupa un edificio neoclásico que perteneció a la Cooperativa Minera San Rafael y Anexas. Es una visita especialmente útil al comienzo del recorrido: planos, documentos, fotografías, minerales y herramientas ayudan a interpretar la actividad que transformó Pachuca y otras localidades del distrito minero.",
+        "En vez de mirar toda la maquinaria de la misma manera, elegí un plano y seguí cómo se relacionan los lugares de extracción, el trabajo y el transporte. Después comparalo con alguna fotografía histórica. La conexión entre documento y objeto hace comprensible un proceso industrial sin necesidad de conocimientos previos. El patio y los equipos de arqueología industrial completan la lectura; las salas y exposiciones disponibles pueden variar.",
+        "La ficha oficial del Sistema de Información Cultural consultada indica apertura de miércoles a lunes, de 9:30 a 17:30, entrada general de 60 pesos mexicanos y reducida de 50 para los grupos acreditados que enumera. Confirmá condiciones y festivos antes de salir. Este museo está en Pachuca: no es la Mina de Acosta de Real del Monte y su entrada no implica un descenso a una mina."
+      ],
+      "sourceIds": [
+        "d22-pa-mining-sic",
+        "d22-pa-official-guide"
+      ],
+      "imageId": "d22-pa-mining-photo"
+    },
+    {
+      "id": "san-francisco",
+      "kind": "place",
+      "heading": "3. San Francisco de Asís: arquitectura y un cambio de ritmo",
+      "paragraphs": [
+        "El conjunto de San Francisco aporta una escala distinta a las plazas comerciales del centro. El folleto estatal sitúa la construcción del antiguo convento entre 1596 y 1660, con modificaciones posteriores. Frente al templo, mirá la relación entre la fachada, los muros y los espacios abiertos. La fotografía que acompaña esta sección documenta el exterior; no representa el Museo de la Fotografía ni garantiza que las dependencias interiores estén abiertas.",
+        "Es un buen lugar para hacer una pausa antes de entrar al museo vecino, pero también conserva una función religiosa. Si encontrás una ceremonia, dejá la visita interior para otro momento, mantené el silencio y respetá las indicaciones sobre fotografías. No hay un horario turístico del templo verificado para esta guía, por lo que el itinerario funciona también con una observación exterior. Evitá asumir que todo el antiguo convento tiene el mismo acceso: iglesia, museo y otras dependencias se gestionan como espacios distintos."
+      ],
+      "sourceIds": [
+        "d22-pa-official-guide",
+        "d22-pa-photomuseum"
+      ],
+      "imageId": "d22-pa-francisco-photo"
+    },
+    {
+      "id": "fotografia",
+      "kind": "place",
+      "heading": "4. Museo de la Fotografía: mirar más allá de las imágenes famosas",
+      "paragraphs": [
+        "En Casasola sin número, dentro del antiguo conjunto de San Francisco y junto a la Plaza Aniceto Ortega, el Museo de la Fotografía permite acercarse a la memoria visual de México. La ficha del SIC fecha la apertura del museo el 1 de noviembre de 1984. Conviene distinguirlo de la Fototeca Nacional: una visita a las salas públicas no equivale a consultar libremente los archivos, depósitos o negativos de la institución.",
+        "La organización temática descrita por la fuente incluye retrato, movimientos sociales, vida cotidiana, paisaje y experimentación. Podés recorrerla preguntándote quién produjo cada imagen, para qué público y qué queda fuera del encuadre. Esa lectura sirve tanto para una escena de la vida diaria como para un acontecimiento político. No hace falta reconocer previamente a todos los personajes para disfrutarla, y tampoco conviene esperar que un original concreto esté siempre expuesto.",
+        "El SIC publica entrada libre y horario de martes a domingo de 10:00 a 18:00, excepto días festivos. Para un recorrido guiado escolar o familiar indica cita previa de martes a viernes. La visita independiente no debe confundirse con ese servicio para grupos. Revisá los avisos de la institución si viajás en Navidad o Año Nuevo: que un festivo caiga en un día habitual de apertura no confirma la apertura efectiva."
+      ],
+      "sourceIds": [
+        "d22-pa-photomuseum"
+      ],
+      "imageId": "d22-pa-photo-photo"
+    },
+    {
+      "id": "futbol",
+      "kind": "place",
+      "heading": "5. Mundo Fútbol y Salón de la Fama: una visita propia en Zona Plateada",
+      "paragraphs": [
+        "El complejo del Parque David Ben Gurión combina dos experiencias relacionadas. Mundo Fútbol se centra en participar y moverse; el Salón de la Fama está dedicado a la memoria del deporte y se reconoce por su edificio con forma de balón. La fotografía de esta sección muestra ese edificio, no todas las instalaciones interactivas. Tratá el conjunto como un bloque separado del circuito del centro, especialmente si viajás con chicos que quieran aprovechar los juegos.",
+        "El operador propone destinar entre dos y cinco horas al recorrido; la página del Salón aconseja al menos dos o tres. Son orientaciones de planificación, no una duración obligatoria. El paquete Básico enumera acceso a Mundo Fútbol y al Salón, exposiciones temporales, sala 3D, miniestadio y otras actividades. El Completo agrega Mundo Tuzo y el recorrido por el Estadio Hidalgo. Verificá las inclusiones al comprar: una entrada básica no acredita acceso al estadio ni a un partido profesional.",
+        "La ficha del SIC actualizada en octubre de 2026 señala miércoles a domingo de 10:00 a 18:00; el operador pide revisar festivos, vacaciones y mantenimiento. Llevá ropa y calzado cómodos, gorra y protección solar para los sectores exteriores. Se permite llevar agua en recipiente plástico, pero no ingresar con mochilas ni cámaras profesionales, según las recomendaciones publicadas. Compará el precio vigente con los servicios incluidos antes de elegir el paquete."
+      ],
+      "sourceIds": [
+        "d22-pa-futbol-operator",
+        "d22-pa-fame-visit",
+        "d22-pa-fame"
+      ],
+      "imageId": "d22-pa-futbol-photo"
+    },
+    {
+      "id": "organizar",
+      "kind": "practical",
+      "heading": "Cómo organizar los traslados sin duplicar recorridos",
+      "paragraphs": [
+        "Agrupá las visitas centrales y dejá Zona Plateada para un traslado específico. Antes de salir del alojamiento, guardá las direcciones de Mina 110, Casasola sin número y Parque David Ben Gurión: pedir simplemente «el museo» o «el estadio» puede llevarte a un espacio diferente del que elegiste. La guía estatal presenta Pachuca como una llegada por el corredor México–Pachuca; no fija para esta visita un tiempo de carretera ni confirma horarios o tarifas de autobuses interurbanos.",
+        "Si llegás desde Ciudad de México, reservá margen para entrar a la ciudad y completar el último tramo hasta el centro. Para el complejo futbolístico, acordá también el regreso antes de entrar y comprobá qué parada o acceso sirve al paquete comprado. No hace falta añadir Real del Monte a la misma jornada: su patrimonio minero puede justificar otro recorrido, mientras que el museo de Mina 110 ya aporta contexto sin salir de Pachuca."
+      ],
+      "sourceIds": [
+        "d22-pa-official-guide",
+        "d22-pa-mining-sic",
+        "d22-pa-futbol-operator"
+      ]
+    },
+    {
+      "id": "calendario",
+      "kind": "practical",
+      "heading": "Qué día ir y cómo ajustar el presupuesto",
+      "paragraphs": [
+        "Para combinar los interiores, de miércoles a domingo es la franja semanal más sencilla según los horarios oficiales consultados. El lunes funciona el museo de Minería según el SIC, pero no el de Fotografía; el martes sucede lo contrario. La programación del complejo futbolístico y los días festivos necesitan una revisión adicional. Si solo podés viajar un lunes o martes, elegí el museo abierto y disfrutá las paradas exteriores sin presentar el itinerario completo como disponible.",
+        "Calculá entradas y transporte por separado. La visita de Fotografía figura como gratuita; Minería tiene entrada propia y el complejo deportivo trabaja con paquetes. Las reducciones exigen cumplir sus condiciones, por lo que no corresponde aplicar automáticamente la tarifa reducida a todo el grupo. Si el fútbol es el motivo principal del viaje, priorizá el tiempo de juego y reducí el circuito cultural; si viajás por fotografía o historia, podés dedicar la jornada al centro y dejar Zona Plateada para otra ocasión."
+      ],
+      "sourceIds": [
+        "d22-pa-photomuseum",
+        "d22-pa-mining-sic",
+        "d22-pa-fame",
+        "d22-pa-fame-visit"
+      ]
+    },
+    {
+      "id": "visita-respetuosa",
+      "kind": "practical",
+      "heading": "Consejos para disfrutar las salas y los espacios religiosos",
+      "paragraphs": [
+        "La plaza, el templo y los museos no tienen las mismas reglas. Consultá en cada acceso si se permiten fotos, flash, trípodes o video; una foto documental antigua en esta guía no autoriza una sesión actual dentro de un recinto. En San Francisco, la celebración religiosa marca el ritmo. En las salas de Fotografía, mirá primero las indicaciones antes de reproducir una obra o apoyar equipo cerca de las vitrinas.",
+        "Para Mundo Fútbol, la información del operador es más concreta: recomienda ropa para actividad física, ofrece paquetería y señala restricciones para mochilas, envases de vidrio y cámaras profesionales. Si alguien necesita asistencia o acceso sin escalones, comprobá la entrada y los servicios específicos del recinto; la existencia de rampas y elevadores anunciados en el complejo no permite extrapolar accesibilidad a todos los museos ni al casco histórico."
+      ],
+      "sourceIds": [
+        "d22-pa-futbol-operator",
+        "d22-pa-fame-visit",
+        "d22-pa-photomuseum"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Ruta cultural, preferentemente de miércoles a domingo: empezá con la observación exterior del Reloj, entrá al Museo de Minería, hacé una pausa y continuá hacia San Francisco y el Museo de la Fotografía. Ajustá la duración a tus intereses y al horario efectivo de los recintos; no es una reserva ni una promesa de acceso en festivos.",
+    "Si el fútbol es prioritario, dedicá otro bloque amplio a Zona Plateada. Con una sola jornada, elegí entre un circuito cultural completo o Reloj más complejo futbolístico, en lugar de intentar todos los interiores a las apuradas. Con una segunda jornada disponible, separá el centro y Mundo Fútbol para aprovechar ambos."
+  ],
+  "faq": [
+    {
+      "question": "¿Qué ver en Pachuca si es mi primera visita?",
+      "answer": "El Reloj Monumental orienta el recorrido. Sumá Minería, San Francisco y Fotografía para una jornada cultural; Mundo Fútbol y el Salón de la Fama ofrecen una extensión deportiva en otra zona de la ciudad."
+    },
+    {
+      "question": "¿El Museo de la Fotografía es gratuito?",
+      "answer": "La ficha del SIC consultada publica entrada libre, de martes a domingo de 10:00 a 18:00 excepto festivos. Los recorridos guiados para grupos requieren cita; no son lo mismo que recorrer las salas por cuenta propia."
+    },
+    {
+      "question": "¿La entrada del Museo de Minería incluye una mina?",
+      "answer": "No se debe asumir. El museo de Francisco Javier Mina 110 está en Pachuca y exhibe patrimonio minero; la Mina de Acosta es otro recinto en Real del Monte, con organización y entrada diferentes."
+    },
+    {
+      "question": "¿Mundo Fútbol incluye el Estadio Hidalgo?",
+      "answer": "El operador incluye el recorrido del estadio y Mundo Tuzo en el paquete Completo. El Básico enumera otras instalaciones. Comprobá producto, fecha y disponibilidad antes de pagar; ningún paquete aquí descrito equivale a una entrada para un partido."
+    },
+    {
+      "question": "¿Puedo hacer las cinco paradas en una tarde?",
+      "answer": "No es lo aconsejable si querés entrar a los museos y participar en el complejo futbolístico. Organizá una jornada cultural y otro bloque para el deporte, o elegí menos interiores según el motivo del viaje."
+    }
+  ],
+  "conclusion": "Pachuca ofrece una visita más clara cuando la torre, los documentos mineros y las fotografías dialogan entre sí, y el fútbol recibe el tiempo que necesita. Elegí el circuito según tus intereses y el calendario real, conservá margen entre entradas y confirmá los avisos de festivos. Así podés conocer la capital de Hidalgo sin confundir una plaza, un museo y un paquete de actividades como si fueran la misma experiencia.",
+  "publishedAt": "2026-12-22T17:24:40.297Z",
+  "updatedAt": "2026-12-22T17:24:40.297Z"
+}

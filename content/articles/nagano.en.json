@@ -1,0 +1,281 @@
+{
+  "id": "nagano",
+  "destinationId": "nagano",
+  "locale": "en",
+  "intent": "nagano-first-visit-five-history-and-culture-places",
+  "status": "published",
+  "title": "5 places to visit in Nagano: temples, art and samurai history",
+  "slug": "things-to-do-nagano-5-places",
+  "description": "Visit Nagano’s Zenkō-ji, art museum, Matsushiro and Togakushi Chūsha. Five places with admission details, area planning and snow and holiday notices.",
+  "keyword": "places to visit in Nagano",
+  "relatedQueries": [
+    "things to do in Nagano city",
+    "Zenkoji admission tickets",
+    "Matsushiro Castle Sanada Museum",
+    "Togakushi Chusha winter visit"
+  ],
+  "coverImageId": "d22-na-zenkoji-photo",
+  "relatedIds": [
+    "matsumoto",
+    "kanazawa",
+    "toyama"
+  ],
+  "sources": [
+    {
+      "id": "d22-na-art-closure",
+      "url": "https://nagano.art.museum/news/news_newyears_holiday2026-2027",
+      "title": "Nagano Art Museum 2026/2027 holiday closure",
+      "accessedAt": "2026-12-22T17:08:40.079Z",
+      "evidenceFile": "content/research/d22-na-art-closure.json"
+    },
+    {
+      "id": "d22-na-art-info",
+      "url": "https://nagano.art.museum/info",
+      "title": "Nagano Art Museum visit information",
+      "accessedAt": "2026-12-22T17:10:09.401Z",
+      "evidenceFile": "content/research/d22-na-art-info.json"
+    },
+    {
+      "id": "d22-na-art-root",
+      "url": "https://nagano.art.museum/",
+      "title": "Nagano Prefectural Art Museum",
+      "accessedAt": "2026-12-22T17:07:45.318Z",
+      "evidenceFile": "content/research/d22-na-art-root.json"
+    },
+    {
+      "id": "d22-na-sanada-castle",
+      "url": "https://www.sanadahoumotsukan.com/facility_detail.php?n=7",
+      "title": "Matsushiro Castle ruins",
+      "accessedAt": "2026-12-22T17:07:48.563Z",
+      "evidenceFile": "content/research/d22-na-sanada-castle.json"
+    },
+    {
+      "id": "d22-na-sanada-museum",
+      "url": "https://www.sanadahoumotsukan.com/facility_detail.php?n=1",
+      "title": "Sanada Museum admissions and overview",
+      "accessedAt": "2026-12-22T17:07:47.194Z",
+      "evidenceFile": "content/research/d22-na-sanada-museum.json"
+    },
+    {
+      "id": "d22-na-togakushi-access",
+      "url": "https://www.togakushi-jinja.jp/access/",
+      "title": "Togakushi Shrine access",
+      "accessedAt": "2026-12-22T17:08:38.581Z",
+      "evidenceFile": "content/research/d22-na-togakushi-access.json"
+    },
+    {
+      "id": "d22-na-togakushi-en",
+      "url": "https://www.togakushi-jinja.jp/en/",
+      "title": "Togakushi Shrine official English",
+      "accessedAt": "2026-12-22T17:08:37.356Z",
+      "evidenceFile": "content/research/d22-na-togakushi-en.json"
+    },
+    {
+      "id": "d22-na-togakushi-snow",
+      "url": "https://www.togakushi-jinja.jp/news/news-2097/",
+      "title": "Togakushi upper approach snowfall restriction",
+      "accessedAt": "2026-12-22T17:10:10.934Z",
+      "evidenceFile": "content/research/d22-na-togakushi-snow.json"
+    },
+    {
+      "id": "d22-na-zenkoji-access",
+      "url": "https://www.zenkoji.jp/en/access/",
+      "title": "Zenkoji access",
+      "accessedAt": "2026-12-22T17:07:42.176Z",
+      "evidenceFile": "content/research/d22-na-zenkoji-access.json"
+    },
+    {
+      "id": "d22-na-zenkoji-guide",
+      "url": "https://www.zenkoji.jp/en/guide/",
+      "title": "Zenkoji official visitor guide",
+      "accessedAt": "2026-12-22T17:07:41.265Z",
+      "evidenceFile": "content/research/d22-na-zenkoji-guide.json"
+    },
+    {
+      "id": "d22-na-zenkoji",
+      "url": "https://www.zenkoji.jp/en/",
+      "title": "Zenkoji official English",
+      "accessedAt": "2026-12-22T17:06:26.446Z",
+      "evidenceFile": "content/research/d22-na-zenkoji.json"
+    }
+  ],
+  "intro": [
+    "Nagano combines a major temple, a striking art museum and the history of a former samurai district, but these places are not all beside the station. For a first visit, the simplest pairing is Zenkō-ji and the Nagano Prefectural Art Museum. Give Matsushiro, with its castle ruins and Sanada Treasures Museum, another block. Togakushi Chūsha is a mountain excursion that needs its own planning.",
+    "This guide develops five places within Nagano municipality and separates three areas to avoid an unrealistic itinerary. Information checked on December 22, 2026 includes year-end closures, winter hours and a snow notice affecting the upper Togakushi approach. It is an evergreen guide to choosing what to see, rather than a promise that all five stops open every day or an invitation to enter a restricted route."
+  ],
+  "quickFacts": [
+    {
+      "label": "Destination",
+      "value": "Nagano city, Nagano Prefecture, Japan"
+    },
+    {
+      "label": "Central area",
+      "value": "Zenkō-ji and the Prefectural Art Museum in Shiroyama"
+    },
+    {
+      "label": "History",
+      "value": "Matsushiro Castle and Sanada Treasures Museum"
+    },
+    {
+      "label": "Mountain visit",
+      "value": "Togakushi Chūsha; check weather and access notices"
+    },
+    {
+      "label": "Planning",
+      "value": "Central sights together; Matsushiro and Togakushi separately"
+    }
+  ],
+  "sections": [
+    {
+      "id": "zenkoji",
+      "kind": "place",
+      "heading": "1. Zenkō-ji: understand the temple at the heart of the city",
+      "paragraphs": [
+        "Zenkō-ji traces its foundation on this site to 642 and describes itself as independent of a single Buddhist sect. Its principal image remains hidden: do not buy a ticket expecting to see it. An ordinary visit centres on the precincts, the great hall and the relationship between pilgrimage, religious practice and the city. Traditions concerning the image’s arrival belong to the temple’s religious narrative.",
+        "The grounds and the wooden-floored outer Gejin section of the main hall are free according to the temple’s own guide. The Naijin inner sanctuary, Okaidan passage and History Museum in Chūreiden require a Naijin-ken ticket, published at JPY800 for adults and university students. Okaidan is a dark passage; you can choose to skip it if that feels uncomfortable rather than treating it as a compulsory part of the experience.",
+        "In December, January and February, the published ordinary interior visiting period finishes at 4pm. The opening is linked to the morning Oasaji service, whose time varies; there is no single year-round dawn starting time. Every December 28, opening ends after that service instead of following the normal afternoon schedule. Access to the Kyozo sutra repository is listed as suspended for inspection of the ageing building, so do not plan it as an available interior."
+      ],
+      "sourceIds": [
+        "d22-na-zenkoji",
+        "d22-na-zenkoji-guide"
+      ],
+      "imageId": "d22-na-zenkoji-photo"
+    },
+    {
+      "id": "arte",
+      "kind": "place",
+      "heading": "2. Nagano Prefectural Art Museum: explore a landscape indoors and out",
+      "paragraphs": [
+        "The Nagano Prefectural Art Museum stands in Shiroyama Park east of Zenkō-ji. Its “landscape museum” concept relates the building to the park and views towards the temple, making it a natural follow-on to the religious visit. It is more than a facade photography stop: the collections introduce artists connected with the region and the Japanese painting of Higashiyama Kaii, whose gallery has its own history within the complex.",
+        "The ordinary collection ticket covering the main building and Higashiyama Kaii Gallery is published at JPY700 for adults; special exhibitions have separate pricing. A free area does not establish free admission to every gallery. Displays rotate, and maintenance can change room availability and charges. If one particular painting is your reason for travelling, check the relevant exhibition rather than assuming it is permanently visible.",
+        "General hours are 9am–5pm with last gallery entry at 4:30pm, and Wednesday is the usual closing day, subject to holiday adjustments. A notice dated December 22, 2026 confirms closure from December 28, 2026 through January 3, 2027 inclusive, reopening January 4 at 9am. The art library closes earlier, from December 21. Do not treat the rooftop as an always-open alternative: it is normally closed at night and on museum closing days."
+      ],
+      "sourceIds": [
+        "d22-na-art-root",
+        "d22-na-art-info",
+        "d22-na-art-closure"
+      ],
+      "imageId": "d22-na-art-photo"
+    },
+    {
+      "id": "castillo",
+      "kind": "place",
+      "heading": "3. Matsushiro Castle: read the defences of a historic town",
+      "paragraphs": [
+        "Matsushiro Castle, formerly known as Kaizu, introduces the territory of the Sanada lords. The site preserves and reconstructs elements of its defences rather than providing an intact original castle tower to explore inside. The operator explains that Meiji-period demolition left mainly the stone walls, and that work completed in 2004 restored features including gates, bridges, earthworks and moats.",
+        "Concentrate on the layout: notice how stone walls, water and the approach to Taikomon gate work together. Reconstruction helps you imagine a controlled entrance without making every structure an untouched survivor of the samurai period. The operator warns that conservation work excludes visitors from some areas; stay within the sections actually opened to the public.",
+        "Admission is listed as free. November–March hours are 9am–4:30pm, with last entry at 4pm; April–October opening ends at 5pm. Entry to the main inner enclosure, the honmaru, is not permitted from December 29 through January 3. An outdoor setting does not establish permission to enter after hours. Pair the castle with the Sanada museum when both are available."
+      ],
+      "sourceIds": [
+        "d22-na-sanada-castle"
+      ],
+      "imageId": "d22-na-castle-photo"
+    },
+    {
+      "id": "sanada",
+      "kind": "place",
+      "heading": "4. Sanada Treasures Museum: connect objects with the domain",
+      "paragraphs": [
+        "The Sanada Treasures Museum at Matsushiro 4-1 holds armour, weapons, documents and household items connected with the family that governed the domain. The institution traces its origins to a donation by the family head in 1966. After seeing the castle’s defences, the objects help shift your attention from a fortification’s form to the political, material and cultural life of the people who used it.",
+        "Choose a piece of clothing or a letter and consider what it reveals about hierarchy, relationships and daily life. A visit need not become a checklist of battles and names. Exhibitions change: the museum identifies important objects in its collection but does not guarantee that every one is displayed simultaneously. If a specific suit of armour matters to you, consult the current exhibition list.",
+        "Published general admission is JPY600. Winter opening is 9am–4:30pm with last admission at 4pm; April–October hours extend to 5pm. The museum closes on Tuesdays except public holidays, December 29–January 3 and for approximately five days of maintenance in late June. Tuesday is therefore not the fullest option for a combined castle-and-museum trip, even if the castle enclosure follows its ordinary opening schedule."
+      ],
+      "sourceIds": [
+        "d22-na-sanada-museum"
+      ],
+      "imageId": "d22-na-sanada-photo"
+    },
+    {
+      "id": "togakushi",
+      "kind": "place",
+      "heading": "5. Togakushi Chūsha: plan a mountain visit around real conditions",
+      "paragraphs": [
+        "Togakushi is not one shrine at the end of a street: it comprises five separate precincts at the mountain’s foot. This guide selects Chūsha, home to the main shrine office, sacred cedars and the story of Omoikane within the Shinto myth of Amaterasu’s cave. Take time to observe the trees and entrance layout before looking for another map marker. The documentary image here depicts Chūsha, not the cedar approach to the upper Okusha shrine.",
+        "Chūsha deserves its own block, with time for outward and return travel and for checking local conditions. Official information warns that snow can make parking areas unavailable. A summer path description is not a winter recommendation: clothing, footwear and the route must reflect what is actually accessible. This guide does not fix a bus fare, last departure or driving time without checking the service for your chosen date.",
+        "When checked on December 22, 2026, the website still carried its November 22 notice asking visitors not to proceed beyond the cedar avenue towards Okusha and Kuzuryusha, effective November 23 until further notice, because of snow, ice and falling-branch risks. No reopening was verified. This does not establish closure of the whole Chūsha precinct, but neither does it permit a complete five-shrine circuit. If conditions are unsuitable, leave the mountain excursion for another date."
+      ],
+      "sourceIds": [
+        "d22-na-togakushi-en",
+        "d22-na-togakushi-snow",
+        "d22-na-togakushi-access"
+      ],
+      "imageId": "d22-na-chusha-photo"
+    },
+    {
+      "id": "transporte",
+      "kind": "practical",
+      "heading": "Arrive through Nagano station and separate the three areas",
+      "paragraphs": [
+        "Nagano station is the railway gateway. The temple describes Hokuriku Shinkansen connections from Tokyo and the Shinano limited express via Nagoya. Buses from the station’s Zenkō-ji exit serve Zenkōji-Daimon; the temple then describes an approximately five-minute final walk to the main hall. Save the stop name and distinguish railway arrival from actually reaching the temple entrance.",
+        "For Matsushiro, the Sanada institution describes bus 30 from boarding point 3 at the Zenkō-ji exit, with an indicative journey of thirty minutes and a short walk from Matsushiro-eki. Despite “eki” in its name, this part of the route uses a bus stop; do not buy a rail journey to it. Togakushi requires a separate outward-and-return transport check. Avoid planning an automatic transfer from Matsushiro to the mountain as though every connection passed along the same street."
+      ],
+      "sourceIds": [
+        "d22-na-zenkoji-access",
+        "d22-na-sanada-museum",
+        "d22-na-sanada-castle",
+        "d22-na-togakushi-access"
+      ]
+    },
+    {
+      "id": "calendario",
+      "kind": "practical",
+      "heading": "Choose dates around museum closures and snow",
+      "paragraphs": [
+        "In an ordinary week, the Sanada museum’s Tuesday closure and the art museum’s Wednesday closure affect any plan involving both. You can swap the blocks: temple and art on Tuesday, Matsushiro on Wednesday, provided there are no additional closures. This is more workable than promising five places in one day. The mountain visit remains subject to its access notice and actual conditions.",
+        "For late 2026, keep three exceptions separate. The art museum closes December 28–January 3; the Sanada museum and Matsushiro honmaru close December 29–January 3; and Zenkō-ji shortens interior opening on December 28 to the end of Oasaji. An exterior walk does not automatically replace something that is closed. If those are your travel dates, establish which parts can be visited and accept a shorter programme without turning a snowy route into an obligatory backup."
+      ],
+      "sourceIds": [
+        "d22-na-art-closure",
+        "d22-na-sanada-museum",
+        "d22-na-sanada-castle",
+        "d22-na-zenkoji-guide",
+        "d22-na-togakushi-snow"
+      ]
+    },
+    {
+      "id": "presupuesto",
+      "kind": "practical",
+      "heading": "Match admission products to what you want to see",
+      "paragraphs": [
+        "The ordinary adult charges checked are JPY800 for Zenkō-ji’s Naijin-ken, JPY700 for the art museum collections and JPY600 for the Sanada museum. These are not a joint pass: each admission has its own conditions. Castle entry is listed as free, and art museum special exhibitions use different pricing. Add transport and meals to your budget, and apply concessions only when you meet the relevant requirements.",
+        "With limited time, Zenkō-ji and the art museum make a central combination; if samurai history interests you most, prioritise Matsushiro. For mobility needs or discomfort in dark spaces, check access at each site and consider omitting Okaidan. A slope at the castle does not establish universal accessibility throughout the grounds, and this guide does not offer an ice-free route around Chūsha."
+      ],
+      "sourceIds": [
+        "d22-na-zenkoji-guide",
+        "d22-na-art-info",
+        "d22-na-sanada-museum",
+        "d22-na-sanada-castle",
+        "d22-na-togakushi-access"
+      ]
+    }
+  ],
+  "itinerary": [
+    "First block: Zenkō-ji and the art museum in Shiroyama on a day when both are available. Start at the temple, leave a break and choose the collections or exhibition that interests you. Do not assume access to Kyozo, the library or rooftop during their closures.",
+    "Second block: bus to Matsushiro, then castle and Sanada museum if the calendar allows. Adapt the order to admission cut-offs and leave a return margin. For an optional third block, assess Chūsha with confirmed transport and ground conditions; while the snow notice remains in force, do not add the upper approach to Okusha and Kuzuryusha."
+  ],
+  "faq": [
+    {
+      "question": "What can I see with limited time in Nagano?",
+      "answer": "Zenkō-ji and the Prefectural Art Museum are the simplest central pairing in this selection. Matsushiro and Togakushi are different areas requiring their own transport blocks."
+    },
+    {
+      "question": "Is Zenkō-ji free to visit?",
+      "answer": "The grounds and outer Gejin area are listed as free. Naijin, Okaidan and the History Museum require Naijin-ken, published at JPY800 for adults. The hidden principal image is not visible during an ordinary visit."
+    },
+    {
+      "question": "Can I visit Togakushi in winter?",
+      "answer": "It depends on the precinct and conditions. The notice checked asks visitors not to proceed beyond the cedar avenue towards Okusha and Kuzuryusha from November 23, 2026 until further notice. Chūsha is a separate precinct; check its conditions without assuming the entire circuit is open."
+    },
+    {
+      "question": "Do Nagano’s museums open over New Year?",
+      "answer": "The art museum confirms closure December 28, 2026–January 3, 2027, reopening January 4. The Sanada museum and Matsushiro honmaru close December 29–January 3. Check the notices for your actual travel date."
+    },
+    {
+      "question": "Does Matsushiro have an original castle tower to enter?",
+      "answer": "The visit focuses on defences, ruins and reconstructed elements, including gates and bridges restored in 2004. It is not presented as an intact original keep with open interiors."
+    }
+  ],
+  "conclusion": "Nagano rewards recognising that temples, art, samurai history and mountain landscapes have different calendars and distances. Choose your most important block first, verify its admission arrangements and leave time for the transfer. Snow and year-end closures can shorten the programme; a smaller, well-chosen route is more useful than attempting all five stops without confirmed access.",
+  "publishedAt": "2026-12-22T17:24:40.297Z",
+  "updatedAt": "2026-12-22T17:24:40.297Z"
+}

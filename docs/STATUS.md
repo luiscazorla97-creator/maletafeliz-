@@ -596,3 +596,8 @@ Saltillo y Fukui: dos originales y cuatro versiones completas, con 15 fuentes of
 ## Dos guías nuevas verificadas: 2026-12-21 — tanda diaria
 
 Gubbio y Tacoma: dos originales y cuatro versiones completas, con 16 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 297 originales y 594 versiones. Ambos proyectos Cloudflare completaron `9a7208863e8edcff4afe189b78672b263c198fd0`. Sitemap: 1274 URLs. Guías completas en HTML: 594. CI: 1383 pruebas (1248 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-21-publication.json`.
+
+
+## Dos guías nuevas verificadas: 2026-12-22 — tanda diaria
+
+Pachuca y Nagano: dos originales y cuatro versiones completas, con 17 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 299 originales y 598 versiones. Ambos proyectos Cloudflare completaron `c866780e8311e029cc933bf3c106b055f62ab35e`. Sitemap: 1282 URLs. Guías completas en HTML: 598. CI: 1391 pruebas (1256 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-22-publication.json`.

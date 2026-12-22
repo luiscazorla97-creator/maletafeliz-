@@ -2,19 +2,20 @@
   "id": "2026-12-22",
   "timeZone": "America/New_York",
   "createdAt": "2026-12-22T17:07:36.694Z",
-  "status": "reserved-not-generated",
+  "status": "published",
   "topicIds": [
     "pachuca",
     "nagano"
   ],
   "requestedCount": 2,
-  "publishedCount": 0,
+  "publishedCount": 2,
   "errors": [],
   "execution": {
     "executionId": "e2962d66-7ce3-4dc1-bac0-f4699ce53277",
-    "status": "active",
-    "heartbeatAt": "2026-12-22T17:07:36.766875+00:00",
-    "leaseUntil": "2026-12-22T23:07:36.766875+00:00"
+    "status": "completed-verified",
+    "heartbeatAt": "2026-12-22T17:58:59.400Z",
+    "leaseUntil": "2026-12-22T17:58:59.400Z",
+    "completedAt": "2026-12-22T17:58:59.400Z"
   },
   "dailyCensus": {
     "date": "2026-12-22",
@@ -22,5 +23,32 @@
     "priorVerifiedUniqueOriginals": 0,
     "authorizedTarget": 2,
     "checkedAllBatchesAndManualReceipts": true
-  }
+  },
+  "publishedTopicIds": [
+    "pachuca",
+    "nagano"
+  ],
+  "verifiedTopicCount": 2,
+  "localizedVersionsPublished": 4,
+  "documentaryPhotosPublished": 10,
+  "optimizedPhotoFiles": 50,
+  "citedSourceDocuments": 17,
+  "publishedCommit": "c866780e8311e029cc933bf3c106b055f62ab35e",
+  "publiclyVerifiedAt": "2026-12-22T17:58:59.400Z",
+  "firstPublicationNewYorkDate": "2026-12-22",
+  "publicVerification": "editorial/verification/2026-12-22-publication.json",
+  "publicUrls": {
+    "es": [
+      "https://maletafeliz.com/es/guias/que-ver-en-pachuca-5-lugares/",
+      "https://maletafeliz.com/es/guias/que-ver-en-nagano-5-lugares/"
+    ],
+    "en": [
+      "https://maletafeliz.com/en/guides/things-to-do-pachuca-5-places/",
+      "https://maletafeliz.com/en/guides/things-to-do-nagano-5-places/"
+    ]
+  },
+  "sameDayUniqueVerifiedTopics": [
+    "pachuca",
+    "nagano"
+  ]
 }

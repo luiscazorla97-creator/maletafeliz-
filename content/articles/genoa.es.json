@@ -1,0 +1,229 @@
+{
+  "id": "genoa",
+  "destinationId": "genoa",
+  "locale": "es",
+  "intent": "genoa-first-visit-five-history-and-culture-places",
+  "status": "published",
+  "title": "Qué ver en Génova: 5 lugares entre palacios, mar y miradores",
+  "slug": "que-ver-en-genova-5-lugares",
+  "description": "Qué ver en Génova: cinco lugares, entradas y un itinerario entre el Acuario, Palazzo Rosso, Galata, Boccadasse y Castelletto.",
+  "keyword": "qué ver en Génova",
+  "relatedQueries": [
+    "Génova lugares que visitar",
+    "Génova itinerario",
+    "Palazzo Rosso entradas"
+  ],
+  "coverImageId": "d23-ge-aquarium-photo",
+  "relatedIds": [
+    "milan",
+    "pisa",
+    "parma"
+  ],
+  "sources": [
+    {
+      "id": "d23-ge-amt-castelletto",
+      "url": "https://www.amt.genova.it/amt/trasporto-multimodale/ascensori/ascensore-castelletto-levante/",
+      "title": "AMT Castelletto Levante lift official",
+      "accessedAt": "2026-12-23T17:04:32.555Z",
+      "evidenceFile": "content/research/d23-ge-amt-castelletto.json"
+    },
+    {
+      "id": "d23-ge-aquarium-plan",
+      "url": "https://www.acquariodigenova.it/en/plan-your-visit",
+      "title": "Aquarium Genoa opening hours and planning",
+      "accessedAt": "2026-12-23T17:03:00.300Z",
+      "evidenceFile": "content/research/d23-ge-aquarium-plan.json"
+    },
+    {
+      "id": "d23-ge-aquarium-prices",
+      "url": "https://www.acquariodigenova.it/en/tickets-and-prices",
+      "title": "Aquarium Genoa admission products",
+      "accessedAt": "2026-12-23T17:03:01.253Z",
+      "evidenceFile": "content/research/d23-ge-aquarium-prices.json"
+    },
+    {
+      "id": "d23-ge-boccadasse-official",
+      "url": "https://www.visitgenoa.it/en/node/856",
+      "title": "d23-ge-boccadasse-official",
+      "accessedAt": "2026-12-23T17:08:57.368Z",
+      "evidenceFile": "content/research/d23-ge-boccadasse-official.json"
+    },
+    {
+      "id": "d23-ge-boccadasse-route",
+      "url": "https://www.visitgenoa.it/it/dal-centro-citt%25C3%25A0-boccadasse-e-vernazzola_2",
+      "title": "Dal centro città a Boccadasse e Vernazzola — Comune di Genova",
+      "accessedAt": "2026-12-23T17:10:48.522Z",
+      "evidenceFile": "content/research/d23-ge-boccadasse-route.json"
+    },
+    {
+      "id": "d23-ge-castelletto-belvedere",
+      "url": "https://www.visitgenoa.it/de/node/4088",
+      "title": "Belvedere Montaldo — Comune di Genova",
+      "accessedAt": "2026-12-23T17:10:20.782Z",
+      "evidenceFile": "content/research/d23-ge-castelletto-belvedere.json"
+    },
+    {
+      "id": "d23-ge-galata-city",
+      "url": "https://www.museidigenova.it/en/galata-maritime-museum",
+      "title": "Genoa city Galata museum record",
+      "accessedAt": "2026-12-23T17:03:05.031Z",
+      "evidenceFile": "content/research/d23-ge-galata-city.json"
+    },
+    {
+      "id": "d23-ge-galata-contact",
+      "url": "https://www.galatamuseodelmare.it/contatti/",
+      "title": "Galata current openings and holiday notices",
+      "accessedAt": "2026-12-23T17:04:34.669Z",
+      "evidenceFile": "content/research/d23-ge-galata-contact.json"
+    },
+    {
+      "id": "d23-ge-rolli",
+      "url": "https://www.museidigenova.it/en/strada-nuova-museums",
+      "title": "Strada Nuova city museums official",
+      "accessedAt": "2026-12-23T17:01:43.871Z",
+      "evidenceFile": "content/research/d23-ge-rolli.json"
+    }
+  ],
+  "intro": [
+    "Para una primera visita a Génova, combiná el Acuario, Palazzo Rosso, el Galata Museo del Mare, Boccadasse y el mirador de Castelletto. Son cinco formas distintas de entender la ciudad: naturaleza marina, colecciones de una residencia aristocrática, historia de los viajes, un antiguo núcleo pesquero y una terraza sobre los tejados. La selección funciona mejor repartida en dos jornadas que como una carrera para entrar en todo.",
+    "Esta guía distingue las entradas de los paseos exteriores y agrupa las visitas por zonas. Los datos se comprobaron el 23 de diciembre de 2026 en páginas del Ayuntamiento, los museos y sus operadores. Las excepciones navideñas, el ascensor averiado de Palazzo Rosso y las condiciones de las entradas importan más que añadir paradas a un mapa. Los tiempos del itinerario son propuestas de organización, no duraciones oficiales ni reservas garantizadas."
+  ],
+  "quickFacts": [
+    {
+      "label": "Tipo de viaje",
+      "value": "Ciudad, museos y costa"
+    },
+    {
+      "label": "Organización sugerida",
+      "value": "Dos jornadas; una sola exige elegir"
+    },
+    {
+      "label": "Zonas",
+      "value": "Porto Antico, Via Garibaldi, Castelletto y Boccadasse"
+    },
+    {
+      "label": "Revisión",
+      "value": "23 de diciembre de 2026"
+    }
+  ],
+  "sections": [
+    {
+      "id": "aquarium",
+      "kind": "place",
+      "heading": "1. Acquario di Genova: empezar por el Porto Antico",
+      "paragraphs": [
+        "El Acuario de Génova está en Ponte Spinola, dentro del Porto Antico. Elegilo si querés dedicar una parte importante del viaje a los ambientes marinos, especialmente en una jornada de lluvia. La exposición es una visita con entrada; mirar el edificio desde el puerto no equivale a recorrerla. En vez de sumarle inmediatamente otros interiores, reservá margen para avanzar a tu ritmo y hacer una pausa después.",
+        "El operador anuncia apertura los 365 días del año, pero eso no significa el mismo horario cada día. En la consulta, la entrada de fecha fija para adultos desde 13 años partía de 26 euros; es un precio inicial, sujeto a la opción y disponibilidad que aparezcan al comprar. El billete de fecha fija vincula día y franja horaria. La modalidad Flexi tiene condiciones distintas y validez de un año: compará las reglas antes de pagar, especialmente si dependés de un tren o crucero.",
+        "Leé también qué incluye cada combinación. AcquarioVillage reúne Acuario, Città dei Bambini e dei Ragazzi, Bigo y Biosfera; esa descripción no incluye el Galata. No compres un pase suponiendo que cubre cualquier atracción del puerto. El aparcamiento del Acuario no admite reserva de plaza, por lo que llegar en coche requiere una alternativa y tiempo suficiente antes de tu acceso."
+      ],
+      "sourceIds": [
+        "d23-ge-aquarium-plan",
+        "d23-ge-aquarium-prices"
+      ],
+      "imageId": "d23-ge-aquarium-photo"
+    },
+    {
+      "id": "rosso",
+      "kind": "place",
+      "heading": "2. Palazzo Rosso: arte y vida palaciega en Via Garibaldi",
+      "paragraphs": [
+        "Palazzo Rosso permite cambiar el paisaje portuario por una residencia con colecciones de pintura. Forma parte de los Musei di Strada Nuova junto a Palazzo Bianco y Palazzo Doria Tursi. La recomendación de esta guía es Palazzo Rosso, cuya fachada aparece en la foto; el resto del conjunto ayuda a entender el sistema de entradas, pero no es una promesa de que todas las salas estén disponibles durante tu visita.",
+        "El calendario de invierno publicado para el 28 de septiembre de 2026 al 18 de abril de 2027 señala apertura de 10:00 a 18:30, con último ingreso una hora antes. Los lunes abre únicamente Palazzo Rosso y el 25 de diciembre el conjunto está cerrado. Al comprobar las tarifas, el billete completo de 14 euros correspondía a la combinación Musei di Strada Nuova más Sant’Agostino: no lo interpretes como un producto exclusivo de Rosso ni como acceso sin restricciones a cualquier palacio de Génova.",
+        "Hay dos límites concretos para planificar: el ascensor de Palazzo Rosso está temporalmente fuera de servicio y el acceso a sus plantas se hace por escaleras; algunas salas de Palazzo Bianco también figuran cerradas. Si necesitás un recorrido sin escalones, confirmá la situación antes de comprar. Elegí unas obras y ambientes para observar con calma, en lugar de intentar agotar el circuito y llegar sin tiempo al siguiente lugar."
+      ],
+      "sourceIds": [
+        "d23-ge-rolli"
+      ],
+      "imageId": "d23-ge-rosso-photo"
+    },
+    {
+      "id": "galata",
+      "kind": "place",
+      "heading": "3. Galata Museo del Mare: barcos, navegación y migraciones",
+      "paragraphs": [
+        "El Galata, en Calata Ansaldo De Mari 1, desarrolla la relación de Génova con el mar a través de cuatro plantas. Cartas, instrumentos y reconstrucciones de embarcaciones cambian el foco respecto al Acuario: aquí interesan los viajes humanos, el trabajo marítimo y las migraciones. La galera reconstruida y el recorrido de memoria migratoria son buenos ejes para una visita con niños mayores o adultos interesados en historia.",
+        "Para diciembre de 2026, el calendario del propio museo indica atención al público de lunes a viernes de 10:00 a 18:00 y sábados, domingos y festivos hasta las 19:00. La taquilla cierra una hora antes. El 25 de diciembre aparece una apertura extraordinaria de 14:00 a 19:00. Utilizá ese calendario fechado, porque la tabla semanal de otra página municipal consultada no coincide en todos los días; para enero o meses posteriores volvé a comprobar la fecha.",
+        "El museo informa rampas y ascensores, aunque algunas estaciones tienen audio amplificado. El submarino Nazario Sauro, situado fuera, exige considerar otras condiciones: no es accesible en silla de ruedas. Tampoco confundas un juego o laboratorio vendido por separado con la entrada general. Para esta parada, priorizá el museo principal y verificá por escrito el contenido del billete si querés añadir una experiencia."
+      ],
+      "sourceIds": [
+        "d23-ge-galata-city",
+        "d23-ge-galata-contact"
+      ],
+      "imageId": "d23-ge-galata-photo"
+    },
+    {
+      "id": "boccadasse",
+      "kind": "place",
+      "heading": "4. Boccadasse: casas de colores y un paseo junto al mar",
+      "paragraphs": [
+        "Boccadasse queda entre Corso Italia y Capo Santa Chiara, hacia el este de la zona central. El itinerario municipal lo describe como un antiguo pueblo de pescadores con casas de colores, pequeñas escaleras, barcas y una playa de cantos rodados. Es una salida para pasear y mirar el entorno, no otro museo del Porto Antico que puedas encadenar sin desplazamiento.",
+        "La foto muestra una de sus escaleras entre viviendas: ayuda a entender por qué una calle pintoresca no siempre es una ruta cómoda con silla de ruedas o cochecito. La ficha municipal señala accesibilidad parcial y la parada Italia 6/Boccadasse; comprobá el trayecto vigente en AMT antes de salir. Otra posibilidad es dedicar un tramo a la promenade de Corso Italia, ajustando cuánto caminás al clima y a tu energía.",
+        "No hace falta convertir el paseo en una jornada de playa. En invierno elegí las horas de luz, evitá acercarte al borde cuando el mar esté agitado y dejá libres los accesos de las casas. Si querés comer, mirá cartas y horarios en el momento: la presencia de locales no garantiza mesas disponibles ni precios uniformes. Guardá el regreso planificado para no improvisarlo cuando ya estés cansado."
+      ],
+      "sourceIds": [
+        "d23-ge-boccadasse-route",
+        "d23-ge-boccadasse-official"
+      ],
+      "imageId": "d23-ge-boccadasse-photo"
+    },
+    {
+      "id": "castelletto",
+      "kind": "place",
+      "heading": "5. Spianata Castelletto: orientarse desde el Belvedere Montaldo",
+      "paragraphs": [
+        "El Belvedere Montaldo, también llamado Spianata Castelletto, funciona como un balcón sobre el centro histórico y el puerto. Desde allí se distinguen tejados de pizarra, torres y cúpulas: la gracia es relacionar las calles que recorriste con la forma de la ciudad. Buscá una vista abierta y recorré la terraza sin ocupar el paso para hacer fotos.",
+        "El ascensor de Castelletto Levante parte de Piazza Portello, cerca de Strada Nuova. AMT documenta su inauguración en diciembre de 1909 y su modernización en 2012. Es un ascensor urbano distinto del de Palazzo Rosso; la avería del museo no permite deducir que este servicio esté cerrado. A la vez, una página histórica no confirma frecuencias, tarifas ni funcionamiento en tiempo real: revisá los avisos de transporte.",
+        "Esta parada combina bien con Palazzo Rosso por su relación con Via Garibaldi. Elegí un momento con visibilidad y luz; si la meteorología es mala, conservarla como opción es más útil que subir por obligación. No hace falta pagar otra experiencia panorámica para comprender la vista, y tampoco conviene construir un itinerario ajustado a una hora exacta de puesta del sol sin comprobarla para la fecha de tu viaje."
+      ],
+      "sourceIds": [
+        "d23-ge-castelletto-belvedere",
+        "d23-ge-amt-castelletto"
+      ],
+      "imageId": "d23-ge-castelletto-photo"
+    },
+    {
+      "id": "planning",
+      "kind": "practical",
+      "heading": "Cómo ordenar las entradas y evitar un itinerario imposible",
+      "paragraphs": [
+        "El primer criterio es elegir cuánto tiempo querés dentro de los museos. Acuario y Galata comparten el ámbito portuario, pero hacer ambos completos puede ocupar buena parte de la jornada. Si llegás tarde o solo tenés un día, reservá uno y dejá el otro para otro viaje; la selección de cinco lugares sirve para decidir, no para acumular entradas.",
+        "Para el presupuesto, separá admisiones, comida y desplazamientos. Una tarifa desde 26 euros no equivale al coste final de cualquier visita al Acuario y un combinado de museos no cubre automáticamente el transporte. Antes de confirmar, repasá fecha, franja, política de cambios y accesibilidad. En las jornadas con alerta meteorológica roja, los museos municipales advierten cierres: consultá avisos antes de desplazarte."
+      ],
+      "sourceIds": [
+        "d23-ge-aquarium-plan",
+        "d23-ge-aquarium-prices",
+        "d23-ge-rolli",
+        "d23-ge-galata-contact"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Día 1: elegí Acuario o Galata como visita principal de mañana. Hacé una pausa en la zona portuaria y añadí el segundo únicamente si su calendario y tu ritmo lo permiten; evitá reservar franjas consecutivas sin margen.",
+    "Día 2: dedicá la primera parte a Palazzo Rosso cuando esté abierto y subí después a Castelletto. Reservá otro bloque con luz para Boccadasse, contando el desplazamiento de ida y vuelta. El 25 de diciembre sustituí el palacio cerrado por un paseo permitido y revisá por separado el horario extraordinario de Galata."
+  ],
+  "faq": [
+    {
+      "question": "¿Se pueden ver estos cinco lugares de Génova en un día?",
+      "answer": "Es posible pasar por varias zonas, pero entrar en tres museos y disfrutar la costa con calma es una agenda exigente. Para un día, elegí un museo y combiná Castelletto con el paseo exterior que más te interese; dos jornadas permiten repartir las cinco recomendaciones."
+    },
+    {
+      "question": "¿Palazzo Rosso abre los lunes?",
+      "answer": "El calendario invernal consultado indica que los lunes abre Palazzo Rosso, mientras los otros edificios del conjunto no siguen esa apertura. El 25 de diciembre está cerrado. Además, su ascensor figura fuera de servicio: confirmá cualquier actualización si necesitás acceso sin escaleras."
+    },
+    {
+      "question": "¿La entrada del Acuario incluye Galata?",
+      "answer": "No debe suponerse. El producto AcquarioVillage consultado enumera Acuario, Città dei Bambini e dei Ragazzi, Bigo y Biosfera. Comprobá cada producto y sus condiciones antes de añadir Galata al presupuesto."
+    },
+    {
+      "question": "¿Boccadasse sirve para una visita en invierno?",
+      "answer": "Puede ser un paseo costero con luz y buen tiempo, sin planificar baño. Tiene escalones y accesibilidad parcial; el estado del mar y los avisos locales mandan sobre cualquier itinerario."
+    },
+    {
+      "question": "¿Qué horarios conviene comprobar otra vez?",
+      "answer": "Los de la fecha concreta del Acuario, el calendario mensual de Galata, los cierres de los museos y los avisos de AMT. Los datos de diciembre de 2026 no deben trasladarse automáticamente a otra estación."
+    }
+  ],
+  "conclusion": "Génova se disfruta mejor al conectar puerto, palacio y costa que al sumar billetes. Usá estas cinco visitas como una base flexible y continuá por nuestras guías de Milán, Pisa y Parma si tu recorrido por Italia incluye otras ciudades.",
+  "publishedAt": "2026-12-23T17:16:46.655Z",
+  "updatedAt": "2026-12-23T17:16:46.655Z"
+}

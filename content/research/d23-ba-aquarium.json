@@ -1,0 +1,43 @@
+{
+  "id": "d23-ba-aquarium",
+  "url": "https://aqua.org/visit",
+  "title": "National Aquarium visitor information",
+  "requestedAt": "2026-12-23T17:01:47.867Z",
+  "facts": [
+    {
+      "fact": "501EPrattSt,InnerHarbor; adult21–69$49.95,youth5–20$39.95,70+$39.95,0–4free.",
+      "location": "December calendar,tickets,amenities"
+    },
+    {
+      "fact": "December24hours10–15,25closed,26hours9–21,27–30hours9–19,31hours9–18;lastentry1hourbefore.",
+      "location": "December calendar,tickets,amenities"
+    },
+    {
+      "fact": "Strollersnotpermittedexhibitroute; limitedcheck; outsidefood/drinknotallowed; quietguestroomlevel1; railstationsneedlastmile.",
+      "location": "December calendar,tickets,amenities"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-23T17:01:48.440Z",
+  "finalUrl": "https://aqua.org/visit",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "185f5113564ca5866b21f78e5327e70cc91827371f429f72b102566800644657",
+  "contentSha256": "185f5113564ca5866b21f78e5327e70cc91827371f429f72b102566800644657",
+  "textSha256": "8f35c827b91166fff570f3517c48c7ebfab7da01ce3776314eca8efdee9c4211",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d23/captures/d23-ba-aquarium.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d23/captures/d23-ba-aquarium.txt",
+  "responseBytes": 96840,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://aqua.org/visit",
+  "readExcerpt": {
+    "text": "strollers are not permitted on our exhibit route.",
+    "location": "December calendar,tickets,amenities"
+  },
+  "reviewer": "Codex /root — relevant official text actually read and localized",
+  "reviewedAt": "2026-12-23T17:11:29.465146+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Facts and short excerpt; full sanitized response retained privately."
+}

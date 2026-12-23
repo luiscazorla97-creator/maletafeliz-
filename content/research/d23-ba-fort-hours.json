@@ -1,0 +1,35 @@
+{
+  "id": "d23-ba-fort-hours",
+  "url": "https://www.nps.gov/fomc/planyourvisit/hours.htm",
+  "title": "Fort McHenry current hours",
+  "requestedAt": "2026-12-23T17:03:10.801Z",
+  "facts": [
+    {
+      "fact": "ClosedThanksgiving,25Dec,1Jan. Ticketregister9–16,lastparkentry16:45;facilitiesclose15minutesbeforepark.",
+      "location": "Seasonal closures and last entry"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-23T17:03:11.205Z",
+  "finalUrl": "https://www.nps.gov/fomc/planyourvisit/hours.htm",
+  "httpStatus": 200,
+  "contentType": "text/html;charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "c519168f9ecf77056661e9b3cb5b2575e42e3b956d646958f24cf35ef2c23878",
+  "contentSha256": "c519168f9ecf77056661e9b3cb5b2575e42e3b956d646958f24cf35ef2c23878",
+  "textSha256": "49e5cdd1ab8d65a90099b6ccd7a99941b12274d9558a3f955c1fd70cec830604",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d23/captures/d23-ba-fort-hours.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d23/captures/d23-ba-fort-hours.txt",
+  "responseBytes": 37638,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://www.nps.gov/fomc/planyourvisit/hours.htm",
+  "readExcerpt": {
+    "text": "December 25, and January 1.",
+    "location": "Seasonal closures and last entry"
+  },
+  "reviewer": "Codex /root — relevant official text actually read and localized",
+  "reviewedAt": "2026-12-23T17:11:41.991190+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Facts and short excerpt; full sanitized response retained privately."
+}

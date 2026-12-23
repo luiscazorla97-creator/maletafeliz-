@@ -1,0 +1,39 @@
+{
+  "id": "d23-ba-fort-fees",
+  "url": "https://www.nps.gov/fomc/planyourvisit/fees.htm",
+  "title": "Fort McHenry current fees",
+  "requestedAt": "2026-12-23T17:03:11.207Z",
+  "facts": [
+    {
+      "fact": "HistoricZone15USDage16+,7dayswithreceipt;under16free;grounds,visitorcentre,moviefree; cashlesspayments.",
+      "location": "Historic zone fees"
+    },
+    {
+      "fact": "Nationalannualnonresidentpasspricesnotlocaladmissionfee.",
+      "location": "Historic zone fees"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-23T17:03:11.532Z",
+  "finalUrl": "https://www.nps.gov/fomc/planyourvisit/fees.htm",
+  "httpStatus": 200,
+  "contentType": "text/html;charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "59d4cd64a9bd7bcb4f9e66d075f626a8c1e99eca5a8aece7e8e1d079d3842e7e",
+  "contentSha256": "59d4cd64a9bd7bcb4f9e66d075f626a8c1e99eca5a8aece7e8e1d079d3842e7e",
+  "textSha256": "76180e0906cf312f4abc7568ad89897110f57473dbebbd7ef1e86bd8a29ea6e2",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d23/captures/d23-ba-fort-fees.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d23/captures/d23-ba-fort-fees.txt",
+  "responseBytes": 60319,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://www.nps.gov/fomc/planyourvisit/fees.htm",
+  "readExcerpt": {
+    "text": "The remaining park grounds, visitor center, and movie are free to visit.",
+    "location": "Historic zone fees"
+  },
+  "reviewer": "Codex /root — relevant official text actually read and localized",
+  "reviewedAt": "2026-12-23T17:11:41.990513+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Facts and short excerpt; full sanitized response retained privately."
+}

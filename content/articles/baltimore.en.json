@@ -1,0 +1,222 @@
+{
+  "id": "baltimore",
+  "destinationId": "baltimore",
+  "locale": "en",
+  "intent": "baltimore-first-visit-five-history-and-culture-places",
+  "status": "published",
+  "title": "5 places to visit in Baltimore: waterfront, history and art",
+  "slug": "things-to-do-baltimore-5-places",
+  "description": "Explore five places in Baltimore, with Aquarium admission, Fort McHenry fees, Walters hours, Fell’s Point, Patterson Park and a practical route.",
+  "keyword": "things to do in Baltimore",
+  "relatedQueries": [
+    "Baltimore first visit",
+    "Baltimore itinerary",
+    "free museums Baltimore"
+  ],
+  "coverImageId": "d23-ba-fells-photo",
+  "relatedIds": [
+    "washington-dc",
+    "annapolis",
+    "new-york"
+  ],
+  "sources": [
+    {
+      "id": "d23-ba-aquarium",
+      "url": "https://aqua.org/visit",
+      "title": "National Aquarium visitor information",
+      "accessedAt": "2026-12-23T17:01:48.440Z",
+      "evidenceFile": "content/research/d23-ba-aquarium.json"
+    },
+    {
+      "id": "d23-ba-fells",
+      "url": "https://baltimore.org/neighborhoods/fells-point/",
+      "title": "Visit Baltimore Fells Point",
+      "accessedAt": "2026-12-23T17:01:49.638Z",
+      "evidenceFile": "content/research/d23-ba-fells.json"
+    },
+    {
+      "id": "d23-ba-fort-fees",
+      "url": "https://www.nps.gov/fomc/planyourvisit/fees.htm",
+      "title": "Fort McHenry current fees",
+      "accessedAt": "2026-12-23T17:03:11.532Z",
+      "evidenceFile": "content/research/d23-ba-fort-fees.json"
+    },
+    {
+      "id": "d23-ba-fort-hours",
+      "url": "https://www.nps.gov/fomc/planyourvisit/hours.htm",
+      "title": "Fort McHenry current hours",
+      "accessedAt": "2026-12-23T17:03:11.205Z",
+      "evidenceFile": "content/research/d23-ba-fort-hours.json"
+    },
+    {
+      "id": "d23-ba-fort-info",
+      "url": "https://www.nps.gov/fomc/planyourvisit/basicinfo.htm",
+      "title": "Fort McHenry visitor basics",
+      "accessedAt": "2026-12-23T17:03:11.871Z",
+      "evidenceFile": "content/research/d23-ba-fort-info.json"
+    },
+    {
+      "id": "d23-ba-patterson-landmarks",
+      "url": "https://pattersonpark.com/park-landmarks",
+      "title": "d23-ba-patterson-landmarks",
+      "accessedAt": "2026-12-23T17:08:59.357Z",
+      "evidenceFile": "content/research/d23-ba-patterson-landmarks.json"
+    },
+    {
+      "id": "d23-ba-patterson-officialfaq",
+      "url": "https://pattersonpark.com/parkfaq",
+      "title": "d23-ba-patterson-officialfaq",
+      "accessedAt": "2026-12-23T17:09:00.013Z",
+      "evidenceFile": "content/research/d23-ba-patterson-officialfaq.json"
+    },
+    {
+      "id": "d23-ba-walters",
+      "url": "https://thewalters.org/visit/",
+      "title": "Walters Art Museum visitor information",
+      "accessedAt": "2026-12-23T17:01:49.208Z",
+      "evidenceFile": "content/research/d23-ba-walters.json"
+    }
+  ],
+  "intro": [
+    "Baltimore rewards a plan that combines the harbour with neighbourhoods, history and art. For a first visit, this selection brings together the National Aquarium, Fort McHenry, Walters Art Museum, Fell’s Point and Patterson Park. They are different kinds of stops: two involve admission decisions, one offers free art and the others provide outdoor walks. Understanding those differences makes it easier to control both budget and pace.",
+    "The suggested route spreads the places over two days and explains what should not be assumed, particularly around Christmas. Information was checked on 23 December 2026 using the Aquarium, National Park Service, Walters, Visit Baltimore and Friends of Patterson Park. The guide does not promise undated seasonal events, access to a closed tower or identical opening hours throughout winter."
+  ],
+  "quickFacts": [
+    {
+      "label": "Trip style",
+      "value": "Harbour, history, art and neighbourhoods"
+    },
+    {
+      "label": "Suggested plan",
+      "value": "Two days with transfers between areas"
+    },
+    {
+      "label": "Without museum admission",
+      "value": "Walters; outdoor walks subject to conditions"
+    },
+    {
+      "label": "Checked",
+      "value": "23 December 2026"
+    }
+  ],
+  "sections": [
+    {
+      "id": "aquarium",
+      "kind": "place",
+      "heading": "1. National Aquarium: plan your Inner Harbor visit",
+      "paragraphs": [
+        "The National Aquarium is at 501 East Pratt Street in the Inner Harbor. Make this ticketed attraction the main activity of a time block rather than a brief stop between transfers. The night photograph helps identify the waterfront buildings but does not establish that evening admission is available on your date. Check the calendar first, then choose the surrounding activities.",
+        "The checked general admission prices were $49.95 for adults aged 21–69, $39.95 for young visitors aged 5–20 and seniors aged 70 or over, and free admission for children aged four and under. These are the Aquarium’s own age bands: an 18-year-old should not automatically budget for the adult category. Special tours and experiences are advertised separately, so read the exact product before assuming they are included.",
+        "The December 2026 calendar lists 10am–3pm on 24 December and closure on the 25th. Hours are 9am–9pm on the 26th, 9am–7pm on the 27th–30th and 9am–6pm on the 31st. Last entry is one hour before closing. Families should also note that strollers are not allowed on the exhibit route and stroller-check space is limited. Outside food and drink are not permitted. A quiet Guest Relations Room on Level 1 can be useful when a break is needed."
+      ],
+      "sourceIds": [
+        "d23-ba-aquarium"
+      ],
+      "imageId": "d23-ba-aquarium-photo"
+    },
+    {
+      "id": "fort",
+      "kind": "place",
+      "heading": "2. Fort McHenry: distinguish the grounds from the historic zone",
+      "paragraphs": [
+        "Fort McHenry at 2400 East Fort Avenue adds a different historical setting to the harbour trip. The National Park Service connects the site with the birth of the American national anthem and offers a self-guided visit. The aerial photograph shows the star-shaped layout; on the ground, use the visitor-centre interpretation to connect that defensive shape with the site’s story rather than stopping only for a flag photograph.",
+        "Understanding the different areas helps with costs. The Historic Zone containing the fort costs $15 per visitor aged 16 and over, with admission valid for seven days when you retain the receipt. Visitors under 16 are free. The remaining park grounds, visitor centre and movie are free to visit. On-site registers are cashless, so bring an accepted payment method or review the official advance purchase option.",
+        "NPS suggests about two hours for the overall visit, including roughly one hour touring the fort. Treat that as guidance and add transport time from downtown. The site closes on Thanksgiving, 25 December and 1 January. The operating-hours page lists ticket registers from 9am–4pm, last park entry at 4:45pm and facilities closing before the gates. Read current alerts before departure and do not assume a ranger programme or demonstration will coincide with your arrival."
+      ],
+      "sourceIds": [
+        "d23-ba-fort-info",
+        "d23-ba-fort-fees",
+        "d23-ba-fort-hours"
+      ],
+      "imageId": "d23-ba-fort-photo"
+    },
+    {
+      "id": "walters",
+      "kind": "place",
+      "heading": "3. Walters Art Museum: free art with its own calendar",
+      "paragraphs": [
+        "The Walters Art Museum lets you include an art collection without adding general admission charges. It is at 600 North Charles Street in Mount Vernon, away from the immediate Inner Harbor cluster. Select some galleries that match your interests and allow time for their interpretation. A free museum deserves a useful time block rather than simply receiving whatever minutes remain before closing.",
+        "Published hours are 10am–5pm on Wednesday, Friday, Saturday and Sunday, and 1–8pm on Thursday. The museum closes on Monday and Tuesday. Around Christmas, the holiday exceptions are decisive: it also closes on Christmas Eve, Christmas Day and New Year’s Day. Thursday 24 December 2026 therefore does not have the usual late opening. An individual activity’s time should not be taken as the opening or closing time of the entire museum.",
+        "The main accessible entrance is on Centre Street near Cathedral Street. Unlike the Aquarium, Walters permits strollers. Larger bags must be stored and food is not allowed in the galleries; closed water bottles are kept stored under its rules. Families combining the two institutions should compare their policies before carrying equipment they cannot use indoors. Check gallery-specific signs before taking photographs."
+      ],
+      "sourceIds": [
+        "d23-ba-walters"
+      ],
+      "imageId": "d23-ba-walters-photo"
+    },
+    {
+      "id": "fells",
+      "kind": "place",
+      "heading": "4. Fell’s Point: explore a waterfront neighbourhood",
+      "paragraphs": [
+        "Fell’s Point lies east of the Inner Harbor and provides a more neighbourhood-scale waterfront setting. Visit Baltimore describes a former shipbuilding area with Belgian block streets, shops and restaurants beside the water. The recommendation here is the neighbourhood walk itself rather than a purchased list of commercial attractions. The aerial photograph explains its relationship with the harbour; at street level, look at facades and changing views across the water.",
+        "Build a short walk around a break of your own choosing. Leave time to see which businesses are actually open, compare menus and decide whether to sit down. Historic paving can be uneven and needs care if you use wheels or find walking difficult. A description of a walkable neighbourhood is not a guarantee that every doorway or street surface is step-free.",
+        "The tourism page mentions annual festivals, including a Christmas celebration, but a general annual listing does not confirm that an event remains to take place on your travel date. This guide does not build the itinerary around an unverified party. Tours, bars and heritage interiors have their own conditions and possible admission charges. For a first visit, daylight exploration and an unhurried meal offer more flexibility than chasing an assumed event schedule."
+      ],
+      "sourceIds": [
+        "d23-ba-fells"
+      ],
+      "imageId": "d23-ba-fells-photo"
+    },
+    {
+      "id": "patterson",
+      "kind": "place",
+      "heading": "5. Patterson Park: paths, lake and an exterior Pagoda view",
+      "paragraphs": [
+        "Patterson Park adds green space to the urban itinerary. Its paths and Boat Lake surroundings provide a change of pace after galleries and shopping streets. Friends of Patterson Park describes the present lake as a mixture of open water and wetland habitat: the historic name does not establish that boat rentals operate today. Observe wildlife without feeding or disturbing it and keep to suitable public paths.",
+        "The best-known structure is the observatory built in 1891–1892, commonly called the Pagoda. The photograph shows its exterior on an earlier date. At the time of checking, the park’s landmarks page stated that it was closed for maintenance indefinitely. Another FAQ retains a generic Sunday schedule, but that is not used here to promise entry. Plan an exterior view and look for an explicit reopening announcement if climbing the tower is your priority.",
+        "Park rules give opening from dawn to dusk, prohibit glass bottles and require dogs to be leashed. Choose a daylight walk, leave before closing and follow temporary signs. Skating, swimming and festive lights are not included as guaranteed activities because they require their own current schedules. The value of this stop is outdoor space; in poor weather you can shorten it without losing a paid reservation."
+      ],
+      "sourceIds": [
+        "d23-ba-patterson-landmarks",
+        "d23-ba-patterson-officialfaq"
+      ],
+      "imageId": "d23-ba-patterson-photo"
+    },
+    {
+      "id": "planning",
+      "kind": "practical",
+      "heading": "Transport, budget and holiday decisions",
+      "paragraphs": [
+        "These places do not all belong to a single compact walking loop. Fort McHenry needs a separate transfer block, Walters is in Mount Vernon and Patterson Park takes the route east. The Aquarium page lists Amtrak, MARC, subway and light-rail stations as well as buses, but not all stations are at its entrance. Check your station, final connection and actual day’s service, especially on public holidays.",
+        "To control spending, combine a paid visit with Walters or an outdoor walk rather than buying multiple admissions automatically. Keep the Aquarium ticket separate from extra experiences, parking and food in your budget. On 25 December, the Aquarium, Walters and Fort McHenry all close. Change the indoor plan accordingly rather than replacing it with an event that appears only in an undated annual list."
+      ],
+      "sourceIds": [
+        "d23-ba-aquarium",
+        "d23-ba-fort-info",
+        "d23-ba-fort-hours",
+        "d23-ba-walters",
+        "d23-ba-fells"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Day one: visit the National Aquarium at your booked time and allow a meal break outside the exhibit route. Continue to Fell’s Point with enough time to enjoy the waterfront. Add Patterson Park only if daylight and energy allow the transfer and return.",
+    "Day two: give Fort McHenry its own block, including travel in both directions. Put Walters into another period that fits its opening calendar, avoiding Monday, Tuesday and closure holidays. If Patterson remains unvisited, choose between the park and a longer art visit rather than rushing to complete every stop."
+  ],
+  "faq": [
+    {
+      "question": "Which Baltimore places can you visit without general admission?",
+      "answer": "Walters admission is free. Fort McHenry’s surrounding grounds, visitor centre and movie are free, while its Historic Zone charges admission. Walks in Fell’s Point and Patterson Park do not require purchasing their businesses or separate activities."
+    },
+    {
+      "question": "Does Baltimore’s Aquarium open on Christmas Day?",
+      "answer": "The December 2026 calendar closes it on the 25th and gives reduced 10am–3pm hours on the 24th. Check the calendar for your travel year and remember that last entry is an hour before closing."
+    },
+    {
+      "question": "Can you climb the Patterson Park Pagoda?",
+      "answer": "Entry is not treated as available: the landmarks page states indefinite maintenance closure. The recommended visit is outdoors. A generic Sunday schedule does not establish that the observatory has reopened."
+    },
+    {
+      "question": "Should you bring a stroller to the National Aquarium?",
+      "answer": "Strollers cannot be used on the exhibit route and check space is limited. Consider alternatives for your family before arrival. Walters follows a different policy and does allow them."
+    },
+    {
+      "question": "Are two days enough for these five places?",
+      "answer": "Two days let you distribute the areas if opening times work, but do not guarantee availability or a pace suitable for everyone. For one day, choose one interior and a nearby neighbourhood. Holiday closures may require rearranging the entire plan."
+    }
+  ],
+  "conclusion": "This mix of harbour, fort, art and neighbourhoods offers a varied first visit without depending on assumed events. Continue with our Washington, D.C., Annapolis and New York guides if you are planning a wider East Coast journey.",
+  "publishedAt": "2026-12-23T17:16:46.655Z",
+  "updatedAt": "2026-12-23T17:16:46.655Z"
+}

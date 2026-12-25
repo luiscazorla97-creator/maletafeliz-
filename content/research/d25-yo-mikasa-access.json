@@ -1,0 +1,44 @@
+{
+  "id": "d25-yo-mikasa-access",
+  "url": "https://www.kinenkan-mikasa.or.jp/en/access.html",
+  "title": "Mikasa: access",
+  "requestedAt": "2026-12-25T17:08:09.420Z",
+  "facts": [
+    {
+      "fact": "KeikyuYokosukaChuoabout15minwalk;JRYokosukaStationbusMikasaParkorabout25minwalk;differentstations.",
+      "location": "Distinct stations and walking approaches"
+    },
+    {
+      "fact": "Operatorwalktimesestimatesnottrainfrequencyorguaranteedtransfer.",
+      "location": "Distinct stations and walking approaches"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-25T17:08:10.383Z",
+  "finalUrl": "https://www.kinenkan-mikasa.or.jp/en/access.html",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "dfa32f22e2d5a18714f7c5d92628a883ba219efe81e0ee37b6f4641dfc93a550",
+  "contentSha256": "59eeba452ca4cf76adbba35542d35dcfc69668520c499994aea38979ad8e5686",
+  "textSha256": "9d0e5ffca4165bab48a4f7acbfa9d7063d9d5b2850e7e555cd68bde5e7900b23",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d25/captures/d25-yo-mikasa-access.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d25/captures/d25-yo-mikasa-access.txt",
+  "responseBytes": 4793,
+  "success": true,
+  "redactions": [
+    {
+      "format": 1,
+      "count": 1
+    }
+  ],
+  "requestedUrl": "https://www.kinenkan-mikasa.or.jp/en/access.html",
+  "readExcerpt": {
+    "text": "KEIKYU(Keihin Kyuko) Line: Get off at Yokosuka Chuo Station. 15minutes walk.",
+    "location": "Distinct stations and walking approaches"
+  },
+  "reviewer": "Codex /root — relevant official text actually read and localized",
+  "reviewedAt": "2026-12-25T17:13:22.628691+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Facts and short excerpt; full sanitized response retained privately."
+}

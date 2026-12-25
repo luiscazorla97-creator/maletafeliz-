@@ -1,0 +1,43 @@
+{
+  "id": "d25-yo-island-info",
+  "url": "https://sarushima.jp/en/information/",
+  "title": "Sarushima information",
+  "requestedAt": "2026-12-25T17:08:10.384Z",
+  "facts": [
+    {
+      "fact": "WinterNov1–Feb28outbound9:30–15:30hourly;lastlistedreturn16:00;~10mincrossingweatherdependent/capacity.",
+      "location": "Winterboats,separatefees and restrictions"
+    },
+    {
+      "fact": "Separateferryandparkadmissionfees;quoteexactdayfareatpurchase ratherthanassumeonecombinedrate. TicketsMikasaTerminal;~15minwalkfromKeikyuYokosukaChuo.",
+      "location": "Winterboats,separatefees and restrictions"
+    },
+    {
+      "fact": "Noovernight,no privatevessellanding,no pets(exceptservice/guide),nodrones,nocookingfuel,noseashellgathering;photoeventsandoccupancyrequirepermission;nonewshootclaimed.",
+      "location": "Winterboats,separatefees and restrictions"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-25T17:08:11.235Z",
+  "finalUrl": "https://sarushima.jp/en/information/",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "b5d0504979abfbe2422070dc6d6d4d2eed278eeca0076172a52df391db2b3864",
+  "contentSha256": "b5d0504979abfbe2422070dc6d6d4d2eed278eeca0076172a52df391db2b3864",
+  "textSha256": "745a06e5cd98fed6ffe0ce32faddc0732af27038a97ecabc84d055e822aeaef4",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d25/captures/d25-yo-island-info.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d25/captures/d25-yo-island-info.txt",
+  "responseBytes": 34263,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://sarushima.jp/en/information/",
+  "readExcerpt": {
+    "text": "You cannot stay overnight on Sarushima Island.",
+    "location": "Winterboats,separatefees and restrictions"
+  },
+  "reviewer": "Codex /root — relevant official text actually read and localized",
+  "reviewedAt": "2026-12-25T17:13:22.630433+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Facts and short excerpt; full sanitized response retained privately."
+}

@@ -1,0 +1,231 @@
+{
+  "id": "yokosuka",
+  "destinationId": "yokosuka",
+  "locale": "es",
+  "intent": "yokosuka-first-visit-five-history-and-culture-places",
+  "status": "published",
+  "title": "Qué ver en Yokosuka: 5 lugares entre barcos, parques e islas",
+  "slug": "que-ver-en-yokosuka-5-lugares",
+  "description": "Qué ver en Yokosuka: cinco lugares con horarios de invierno, acceso a Sarushima y un recorrido por Mikasa, Verny, Dobuita y Kannonzaki.",
+  "keyword": "qué ver en Yokosuka",
+  "relatedQueries": [
+    "Yokosuka lugares que visitar",
+    "Sarushima cómo llegar",
+    "Yokosuka excursión desde Tokio"
+  ],
+  "coverImageId": "d25-yo-mikasa-photo",
+  "relatedIds": [
+    "tokyo",
+    "kamakura",
+    "nikko"
+  ],
+  "sources": [
+    {
+      "id": "d25-yo-dobuita",
+      "url": "https://www.guidoor.jp/en/places/740",
+      "title": "Dobuita Street — Yokosuka official English tourism",
+      "accessedAt": "2026-12-25T17:10:28.603Z",
+      "evidenceFile": "content/research/d25-yo-dobuita.json"
+    },
+    {
+      "id": "d25-yo-island-info",
+      "url": "https://sarushima.jp/en/information/",
+      "title": "Sarushima information",
+      "accessedAt": "2026-12-25T17:08:11.235Z",
+      "evidenceFile": "content/research/d25-yo-island-info.json"
+    },
+    {
+      "id": "d25-yo-island-sights",
+      "url": "https://sarushima.jp/en/sightseeing/",
+      "title": "Sarushima sightseeing",
+      "accessedAt": "2026-12-25T17:08:12.209Z",
+      "evidenceFile": "content/research/d25-yo-island-sights.json"
+    },
+    {
+      "id": "d25-yo-lighthouse-operator",
+      "url": "https://www.tokokai.org/tourlight/tourlight05/",
+      "title": "Kannonzaki Lighthouse — Tokokai operator",
+      "accessedAt": "2026-12-25T17:11:21.275Z",
+      "evidenceFile": "content/research/d25-yo-lighthouse-operator.json"
+    },
+    {
+      "id": "d25-yo-lighthouse",
+      "url": "https://www.cocoyoko.net/spot/kannonzaki-toudai.html",
+      "title": "Kannonzaki Lighthouse — Yokosuka City tourism",
+      "accessedAt": "2026-12-25T17:10:26.754Z",
+      "evidenceFile": "content/research/d25-yo-lighthouse.json"
+    },
+    {
+      "id": "d25-yo-mikasa-access",
+      "url": "https://www.kinenkan-mikasa.or.jp/en/access.html",
+      "title": "Mikasa: access",
+      "accessedAt": "2026-12-25T17:08:10.383Z",
+      "evidenceFile": "content/research/d25-yo-mikasa-access.json"
+    },
+    {
+      "id": "d25-yo-mikasa-tour",
+      "url": "https://www.kinenkan-mikasa.or.jp/en/tourmap/index.html",
+      "title": "Memorial Ship Mikasa visitor map",
+      "accessedAt": "2026-12-25T17:11:22.564Z",
+      "evidenceFile": "content/research/d25-yo-mikasa-tour.json"
+    },
+    {
+      "id": "d25-yo-mikasa-visitors",
+      "url": "https://www.kinenkan-mikasa.or.jp/en/visitors.html",
+      "title": "Mikasa: visitor information",
+      "accessedAt": "2026-12-25T17:08:09.419Z",
+      "evidenceFile": "content/research/d25-yo-mikasa-visitors.json"
+    },
+    {
+      "id": "d25-yo-verny",
+      "url": "https://www.cocoyoko.net/spot/verny-park.html",
+      "title": "Verny-Oguri Park — Yokosuka City tourism",
+      "accessedAt": "2026-12-25T17:10:26.456Z",
+      "evidenceFile": "content/research/d25-yo-verny.json"
+    }
+  ],
+  "intro": [
+    "Para conocer Yokosuka por primera vez, combiná el buque museo Mikasa, el parque Verny, Dobuita Street, la isla Sarushima y el faro de Kannonzaki. La selección une historia marítima, paseos urbanos y costa sin confundirlos con una visita a una base naval. No todos quedan en el mismo circuito corto: Sarushima depende del barco y Kannonzaki necesita un desplazamiento aparte.",
+    "Esta guía se revisó el 25 de diciembre de 2026 con las páginas de turismo de Yokosuka, los operadores del buque, la isla y el faro. La época del viaje importa: Mikasa anuncia cierre del 28 al 31 de diciembre, Sarushima utiliza un horario de invierno y el faro interrumpe las visitas al mediodía. Los bloques propuestos son una forma de organizarse; no sustituyen avisos de transporte, reservas ni la comprobación del estado del mar."
+  ],
+  "quickFacts": [
+    {
+      "label": "Zona",
+      "value": "Yokosuka, península de Miura, Kanagawa"
+    },
+    {
+      "label": "Lugares",
+      "value": "Mikasa, Verny, Dobuita, Sarushima y Kannonzaki"
+    },
+    {
+      "label": "Plan sugerido",
+      "value": "Elegir prioridades para una jornada; separar la costa si hace falta"
+    },
+    {
+      "label": "Revisión",
+      "value": "25 de diciembre de 2026"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mikasa",
+      "kind": "place",
+      "heading": "1. Buque museo Mikasa: historia marítima con entrada propia",
+      "paragraphs": [
+        "Mikasa es un buque histórico conservado como museo, junto al parque del mismo nombre. La fotografía permite reconocerlo desde el exterior; para recorrer sus espacios visitables hace falta la entrada correspondiente. El mapa del operador distingue puente y cubierta superior, cubierta principal y sala central de exposiciones. Es una visita para relacionar el tamaño y la disposición del barco con su interpretación histórica, sin asumir que todas las zonas estén disponibles en todo momento.",
+        "En el calendario consultado, de noviembre a febrero abre de 9:00 a 16:30 y el último ingreso se permite media hora antes del cierre. La tarifa general individual publicada es de 800 yenes; las categorías reducidas tienen sus propias condiciones. Hay un cierre anual explícito del 28 al 31 de diciembre. Si esos son tus días disponibles, no construyas el itinerario alrededor de una visita interior al buque.",
+        "El operador calcula unos 15 minutos a pie desde Yokosuka Chūō, en la línea Keikyū. Desde la estación JR Yokosuka ofrece como opciones un bus hasta Mikasa Park o una caminata orientativa de 25 minutos. Son estaciones diferentes: elegir la llegada correcta evita sumar un traslado que no esperabas. Comprobá la ruta y tu propia movilidad; esos tiempos no son una promesa de conexión ni una frecuencia ferroviaria."
+      ],
+      "sourceIds": [
+        "d25-yo-mikasa-visitors",
+        "d25-yo-mikasa-access",
+        "d25-yo-mikasa-tour"
+      ],
+      "imageId": "d25-yo-mikasa-photo"
+    },
+    {
+      "id": "verny",
+      "kind": "place",
+      "heading": "2. Parque Verny: jardines y paseo frente al puerto",
+      "paragraphs": [
+        "El parque conocido como Verny aparece en la ficha municipal actual como Verny-Oguri, tras el cambio de nombre de 2026. Mantener ambos nombres ayuda a reconocerlo en mapas, carteles y referencias anteriores. Su interés está en los jardines de inspiración francesa, la fuente, las bancas y el paseo de madera junto al agua, una combinación que permite observar el puerto sin pagar una visita interior.",
+        "La página de turismo indica acceso gratuito, aproximadamente un minuto a pie desde JR Yokosuka y unos cinco desde Shioiri, en Keikyū. Es una parada especialmente útil si tu tren llega a la estación JR: podés empezar por el frente marítimo antes de desplazarte hacia Dobuita o Mikasa. Mirar los barcos desde el paseo público no concede acceso a las instalaciones que se ven enfrente.",
+        "El parque tiene rosales, pero la fotografía de archivo no garantiza floración durante una visita de invierno. Lo mismo ocurre con las listas antiguas de iluminación o celebraciones de Año Nuevo: una noticia de otra temporada no acredita un evento actual. Para esta guía, el paseo y el jardín son la experiencia permanente; cualquier actividad especial se comprueba aparte, sin convertirla en condición para disfrutar el lugar."
+      ],
+      "sourceIds": [
+        "d25-yo-verny"
+      ],
+      "imageId": "d25-yo-verny-photo"
+    },
+    {
+      "id": "dobuita",
+      "kind": "place",
+      "heading": "3. Dobuita Street: comercio y vida urbana en Honchō",
+      "paragraphs": [
+        "Dobuita Street aporta una escala distinta a la del puerto. La entrada de turismo en inglés describe una calle comercial donde se mezclan influencias japonesas y estadounidenses, con restaurantes, tiendas de recuerdos y negocios de sukajan, las chaquetas bordadas asociadas a este ambiente. La referencia de dirección publicada es 2-7 Honchō. Su atractivo es recorrer la calle y observar sus escaparates, no cumplir una lista de compras.",
+        "Dedicá un bloque flexible a caminar, comparar opciones y decidir dónde hacer una pausa. Los horarios y precios pertenecen a cada negocio; no existe una apertura única de toda la calle que garantice encontrar cualquier tienda funcionando. La imagen documental es anterior al viaje y puede mostrar comercios que hayan cambiado. Usala para reconocer el tipo de entorno, no como directorio comercial actualizado.",
+        "La presencia de bares no obliga a organizar una salida nocturna. Una visita diurna permite atender a los detalles de las fachadas y combinar el paseo con otras actividades. Si querés probar un plato o comprar una chaqueta, mirá la carta, el etiquetado y las condiciones reales antes de pagar. Evitamos afirmar que un local sea el mejor o el más barato sin una comparación verificable."
+      ],
+      "sourceIds": [
+        "d25-yo-dobuita"
+      ],
+      "imageId": "d25-yo-dobuita-photo"
+    },
+    {
+      "id": "island",
+      "kind": "place",
+      "heading": "4. Sarushima: una isla con bosque, ladrillo y barco de regreso",
+      "paragraphs": [
+        "Sarushima combina senderos arbolados y restos de fortificaciones históricas, con corredores de ladrillo y antiguos espacios del complejo defensivo. La recomendación es recorrer los caminos públicos habilitados y leer la interpretación del sitio. Un túnel o una abertura que se ve en una fotografía no significa que se pueda entrar en cualquier recinto: seguí barreras, señales y las indicaciones del personal.",
+        "El barco sale de Mikasa Terminal y la travesía se anuncia como aproximadamente diez minutos por sentido, sujeta a condiciones. El horario de invierno, del 1 de noviembre al 28 de febrero, muestra salidas hacia la isla cada hora de 9:30 a 15:30 y un último regreso listado a las 16:00. No conviene organizar una visita completa a partir de la última salida: al comprar, confirmá cuánto tiempo útil queda y cuál es el regreso aplicable ese día.",
+        "El operador distingue tarifa de barco y entrada al parque, y advierte que los importes del transporte varían según la fecha. Comprobá ambos conceptos en vez de suponer un precio combinado único. También señala cancelaciones por meteorología y límites de capacidad. La isla no admite pernocta; no se permite desembarcar desde embarcaciones particulares ni llevar mascotas, salvo las excepciones de animales de asistencia indicadas. Reservá margen para volver y tené una alternativa en tierra si el servicio se suspende."
+      ],
+      "sourceIds": [
+        "d25-yo-island-info",
+        "d25-yo-island-sights"
+      ],
+      "imageId": "d25-yo-island-photo"
+    },
+    {
+      "id": "lighthouse",
+      "kind": "place",
+      "heading": "5. Faro de Kannonzaki: una visita costera que necesita su propio bloque",
+      "paragraphs": [
+        "Kannonzaki queda fuera del paseo más compacto del puerto central. La ficha municipal y el operador indican acceso en bus desde Uraga, en Keikyū, con unos veinte minutos orientativos de trayecto y después una caminata de alrededor de diez; desde JR Yokosuka el bus publicado ronda los cuarenta minutos antes del tramo a pie. Comprobá el servicio del día: esas referencias ayudan a distribuir la jornada, pero no sustituyen un horario de bus.",
+        "El edificio actual es la tercera versión del faro, reconstruida en 1925; no es el inmueble original del siglo XIX. La visita permite relacionar ese patrimonio con el paisaje marítimo. Para subir hay escaleras y la sala de exposición tiene escalones, por lo que no debe describirse como un recorrido accesible sin barreras. Si necesitás una ruta adaptada, consultá las condiciones y decidí qué parte resulta viable antes del desplazamiento.",
+        "El operador cobra una contribución de 300 yenes desde la edad de secundaria; primaria y menores tienen otras condiciones de acceso gratuito especificadas en su página. Desde el 1 de marzo de 2026 existe una pausa de 12:00 a 13:00. En invierno, la mañana empieza a las 9:00 en días laborables y a las 8:30 en fines de semana y días especiales; el bloque de tarde es de 13:00 a 16:00. El último ingreso de cada bloque es veinte minutos antes de su final. No llegues pensando que abre de corrido, y comprobá cierres por mal tiempo o trabajos."
+      ],
+      "sourceIds": [
+        "d25-yo-lighthouse",
+        "d25-yo-lighthouse-operator"
+      ],
+      "imageId": "d25-yo-lighthouse-photo"
+    },
+    {
+      "id": "planning",
+      "kind": "practical",
+      "heading": "Cómo elegir la ruta y las estaciones de llegada",
+      "paragraphs": [
+        "Para una jornada breve, priorizá el área de Verny y Dobuita y elegí entre el interior de Mikasa y una salida a Sarushima. Hacer todas las visitas, incluyendo Kannonzaki, deja menos margen para el barco, el bus y los cierres de tarde. Una segunda jornada o un bloque costero separado permite disfrutar el faro sin tener que abandonar un museo a la mitad para alcanzar otra conexión.",
+        "La estación JR Yokosuka, la de Shioiri y la de Yokosuka Chūō de Keikyū sirven a puntos distintos de la ruta. Compará tu llegada real desde Tokio y la posición del primer lugar que querés visitar antes de elegir un tren. No suponemos que un pase ferroviario cubra cualquier compañía, bus, barco o entrada: revisá las condiciones del título que tengas.",
+        "En invierno, la decisión que más puede cambiar el día es Sarushima. Consultá el estado de navegación antes de desplazarte al embarque y anotá el regreso cuando compres. Si el barco no funciona, mantené las visitas en tierra que estén abiertas, sin buscar un desembarco alternativo. Para el faro, evitá la pausa del mediodía; para Mikasa, respetá el cierre del 28 al 31 de diciembre."
+      ],
+      "sourceIds": [
+        "d25-yo-mikasa-visitors",
+        "d25-yo-mikasa-access",
+        "d25-yo-verny",
+        "d25-yo-island-info",
+        "d25-yo-lighthouse-operator"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Bloque urbano: empezá en Verny si llegás a JR Yokosuka o Shioiri y seguí hacia Dobuita. Reservá después tiempo para Mikasa o el embarque a Sarushima, comprobando apertura, mar y regreso. No pongas una reserva ajustada inmediatamente después del barco.",
+    "Bloque costero: dedicá otra franja a Kannonzaki, con el bus y la caminata incluidos. Evitá llegar al faro entre 12:00 y 13:00 y dejá margen para el último ingreso. Si solo tenés una jornada, elegí entre este desplazamiento y una visita más tranquila al puerto."
+  ],
+  "faq": [
+    {
+      "question": "¿Yokosuka sirve como excursión desde Tokio?",
+      "answer": "Puede organizarse como una salida de día si elegís prioridades y comprobás los trenes de tu fecha. La estación adecuada depende del primer lugar: JR Yokosuka, Shioiri y Yokosuka Chūō no son intercambiables a la hora de calcular la caminata."
+    },
+    {
+      "question": "¿Cuándo cierra el buque museo Mikasa?",
+      "answer": "El calendario consultado anuncia cierre del 28 al 31 de diciembre. En noviembre a febrero publica horario de 9:00 a 16:30 con último ingreso media hora antes. Revisá avisos adicionales antes del viaje."
+    },
+    {
+      "question": "¿Cuál es el último barco de Sarushima en invierno?",
+      "answer": "La tabla consultada para noviembre a febrero lista un regreso final a las 16:00. Confirmalo al comprar y atendé cambios por mar, meteorología o capacidad; el horario publicado no garantiza que el servicio funcione ese día."
+    },
+    {
+      "question": "¿El faro de Kannonzaki abre al mediodía?",
+      "answer": "Desde el 1 de marzo de 2026, el operador interrumpe las visitas de 12:00 a 13:00. Cada bloque tiene un último ingreso veinte minutos antes de terminar, y el acceso a la torre requiere escaleras."
+    },
+    {
+      "question": "¿El paseo incluye entrar a una base naval?",
+      "answer": "No. Las recomendaciones se sitúan en espacios turísticos y públicos o en recintos con entrada propia. Las vistas desde Verny y la visita al buque museo no acreditan permiso para entrar en instalaciones militares."
+    }
+  ],
+  "conclusion": "Yokosuka ofrece una salida marítima variada cuando se separan bien las visitas interiores, los paseos y los transportes. Continuá por nuestras guías de Tokio, Kamakura y Nikko para preparar otras etapas de Kantō con sus propios tiempos, sin convertir varias excursiones distintas en una sola jornada.",
+  "publishedAt": "2026-12-25T17:20:13.512Z",
+  "updatedAt": "2026-12-25T17:20:13.512Z"
+}

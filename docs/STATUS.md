@@ -606,3 +606,8 @@ Pachuca y Nagano: dos originales y cuatro versiones completas, con 17 fuentes of
 ## Dos guías nuevas verificadas: 2026-12-23 — tanda diaria
 
 Genoa y Baltimore: dos originales y cuatro versiones completas, con 17 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 301 originales y 602 versiones. Ambos proyectos Cloudflare completaron `3433a212c1df4bf211f0d0c2905761c660403eae`. Sitemap: 1290 URLs. Guías completas en HTML: 602. CI: 1399 pruebas (1264 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-23-publication.json`.
+
+
+## Dos guías nuevas verificadas: 2026-12-25 — tanda diaria
+
+Tepic y Yokosuka: dos originales y cuatro versiones completas, con 16 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 303 originales y 606 versiones. Ambos proyectos Cloudflare completaron `b93b01a99e7d501721aee4778227aaa167351df3`. Sitemap: 1298 URLs. Guías completas en HTML: 606. CI: 1407 pruebas (1272 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-25-publication.json`.

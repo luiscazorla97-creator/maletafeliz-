@@ -2,19 +2,20 @@
   "id": "2026-12-25",
   "timeZone": "America/New_York",
   "createdAt": "2026-12-25T17:06:50.197Z",
-  "status": "reserved-not-generated",
+  "status": "published",
   "topicIds": [
     "tepic",
     "yokosuka"
   ],
   "requestedCount": 2,
-  "publishedCount": 0,
+  "publishedCount": 2,
   "errors": [],
   "execution": {
     "executionId": "20a1213d-cb6b-4c80-bde3-e3c4f55dabce",
-    "status": "active",
-    "heartbeatAt": "2026-12-25T17:06:50.238064+00:00",
-    "leaseUntil": "2026-12-25T23:06:50.238064+00:00"
+    "status": "completed-verified",
+    "heartbeatAt": "2026-12-25T17:56:20.265Z",
+    "leaseUntil": "2026-12-25T17:56:20.265Z",
+    "completedAt": "2026-12-25T17:56:20.265Z"
   },
   "dailyCensus": {
     "date": "2026-12-25",
@@ -22,5 +23,32 @@
     "priorVerifiedUniqueOriginals": 0,
     "authorizedTarget": 2,
     "checkedAllBatchesAndManualReceipts": true
-  }
+  },
+  "publishedTopicIds": [
+    "tepic",
+    "yokosuka"
+  ],
+  "verifiedTopicCount": 2,
+  "localizedVersionsPublished": 4,
+  "documentaryPhotosPublished": 10,
+  "optimizedPhotoFiles": 50,
+  "citedSourceDocuments": 16,
+  "publishedCommit": "b93b01a99e7d501721aee4778227aaa167351df3",
+  "publiclyVerifiedAt": "2026-12-25T17:56:20.265Z",
+  "firstPublicationNewYorkDate": "2026-12-25",
+  "publicVerification": "editorial/verification/2026-12-25-publication.json",
+  "publicUrls": {
+    "es": [
+      "https://maletafeliz.com/es/guias/que-ver-en-tepic-5-lugares/",
+      "https://maletafeliz.com/es/guias/que-ver-en-yokosuka-5-lugares/"
+    ],
+    "en": [
+      "https://maletafeliz.com/en/guides/things-to-do-tepic-5-places/",
+      "https://maletafeliz.com/en/guides/things-to-do-yokosuka-5-places/"
+    ]
+  },
+  "sameDayUniqueVerifiedTopics": [
+    "tepic",
+    "yokosuka"
+  ]
 }

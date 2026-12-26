@@ -1,0 +1,44 @@
+{
+  "id": "d26-sl-library-location",
+  "url": "https://www.slpl.org/locations/9/",
+  "title": "Central Library location",
+  "requestedAt": "2026-12-26T17:01:21.962Z",
+  "facts": [
+    {
+      "fact": "CentralLibrary1301OliveStreet. OrdinaryMonThu9–20,FriSat9–17,Sun13–17.",
+      "location": "Central branch floors and weekly opening"
+    },
+    {
+      "fact": "ThirdfloorMonThu9–18,FriSat9–17,Sundayclosed. SundaysonlyfirstfloorandComputerCommonspublic;generalhoursnotaccessallfloors. Currentcalendarandrecheckholidayclosures.",
+      "location": "Central branch floors and weekly opening"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-26T17:01:24.042Z",
+  "finalUrl": "https://www.slpl.org/locations/9/",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "1784ffa845190d82eb91f5dcb1f83a2d660e739654290126cfeb8bf9c49bc49a",
+  "contentSha256": "9325e9beedaabf40192c5de4e6b331bb010eca354f95d87e19af8b523ca132c3",
+  "textSha256": "46e6178a621285f1150ce5f4fa9c1a600cc5878706eb478a41d711b8a521ea44",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d26/captures/d26-sl-library-location.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d26/captures/d26-sl-library-location.txt",
+  "responseBytes": 362530,
+  "success": true,
+  "redactions": [
+    {
+      "format": 1,
+      "count": 1
+    }
+  ],
+  "requestedUrl": "https://www.slpl.org/locations/central/",
+  "readExcerpt": {
+    "text": "The First Floor and Computer Commons are the only public spaces in the building on Sundays.",
+    "location": "Central branch floors and weekly opening"
+  },
+  "reviewer": "Codex /root — relevant official text actually read and localized",
+  "reviewedAt": "2026-12-26T17:07:18.210305+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Facts and short excerpt; full sanitized response retained privately."
+}

@@ -1,0 +1,44 @@
+{
+  "id": "d26-ri-useful",
+  "url": "https://www.visitrimini.com/en/useful-info/",
+  "title": "Rimini practical information",
+  "requestedAt": "2026-12-26T17:01:20.929Z",
+  "facts": [
+    {
+      "fact": "Rail connection and Trenitalia planning; Rimini station distinct from airport; Bologna airport connection via Bologna Centrale and onward trains, roadviaA14.",
+      "location": "Getting to Rimini"
+    },
+    {
+      "fact": "Do not reproduce old2025Munich timetable, fixed flight list, driving time or transport prices as current. Actual-date transport planner needed.",
+      "location": "Getting to Rimini"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-26T17:01:21.263Z",
+  "finalUrl": "https://www.visitrimini.com/en/useful-info/",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "70bdcb63f60c8fb96216d2bbd472342ca6580e2ebaec361158f6b16c3f5b3fe8",
+  "contentSha256": "4c5052afb6eab61bdb667eea9b21b1bd8e4890bbb01b0c1660149e38089b03b3",
+  "textSha256": "11254105b050c887d09321fea59055f9e395931351a3782ae3627a373ddbc28c",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d26/captures/d26-ri-useful.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d26/captures/d26-ri-useful.txt",
+  "responseBytes": 59855,
+  "success": true,
+  "redactions": [
+    {
+      "format": 1,
+      "count": 2
+    }
+  ],
+  "requestedUrl": "https://www.visitrimini.com/en/useful-info/",
+  "readExcerpt": {
+    "text": "BY TRAIN",
+    "location": "Getting to Rimini"
+  },
+  "reviewer": "Codex /root — relevant official text actually read and localized",
+  "reviewedAt": "2026-12-26T17:07:18.204559+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Facts and short excerpt; full sanitized response retained privately."
+}

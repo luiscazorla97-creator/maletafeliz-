@@ -611,3 +611,8 @@ Genoa y Baltimore: dos originales y cuatro versiones completas, con 17 fuentes o
 ## Dos guías nuevas verificadas: 2026-12-25 — tanda diaria
 
 Tepic y Yokosuka: dos originales y cuatro versiones completas, con 16 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 303 originales y 606 versiones. Ambos proyectos Cloudflare completaron `b93b01a99e7d501721aee4778227aaa167351df3`. Sitemap: 1298 URLs. Guías completas en HTML: 606. CI: 1407 pruebas (1272 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-25-publication.json`.
+
+
+## Dos guías nuevas verificadas: 2026-12-26 — tanda diaria
+
+Rimini y St. Louis: dos originales y cuatro versiones completas, con 16 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 305 originales y 610 versiones. Ambos proyectos Cloudflare completaron `8ca45154ad66eeddb813b1dc6ea01ce30a6ab6d9`. Sitemap: 1306 URLs. Guías completas en HTML: 610. CI: 1415 pruebas (1280 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-26-publication.json`.

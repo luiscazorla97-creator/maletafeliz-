@@ -2,19 +2,20 @@
   "id": "2026-12-26",
   "timeZone": "America/New_York",
   "createdAt": "2026-12-26T16:59:17.864Z",
-  "status": "reserved-not-generated",
+  "status": "published",
   "topicIds": [
     "rimini",
     "st-louis"
   ],
   "requestedCount": 2,
-  "publishedCount": 0,
+  "publishedCount": 2,
   "errors": [],
   "execution": {
     "executionId": "dd025503-d32f-4853-a816-46a026394460",
-    "status": "active",
-    "heartbeatAt": "2026-12-26T16:59:17.894617+00:00",
-    "leaseUntil": "2026-12-26T22:59:17.894617+00:00"
+    "status": "completed-verified",
+    "heartbeatAt": "2026-12-26T17:42:12.994Z",
+    "leaseUntil": "2026-12-26T17:42:12.994Z",
+    "completedAt": "2026-12-26T17:42:12.994Z"
   },
   "dailyCensus": {
     "date": "2026-12-26",
@@ -22,5 +23,32 @@
     "priorVerifiedUniqueOriginals": 0,
     "authorizedTarget": 2,
     "checkedAllBatchesAndManualReceipts": true
-  }
+  },
+  "publishedTopicIds": [
+    "rimini",
+    "st-louis"
+  ],
+  "verifiedTopicCount": 2,
+  "localizedVersionsPublished": 4,
+  "documentaryPhotosPublished": 10,
+  "optimizedPhotoFiles": 50,
+  "citedSourceDocuments": 16,
+  "publishedCommit": "8ca45154ad66eeddb813b1dc6ea01ce30a6ab6d9",
+  "publiclyVerifiedAt": "2026-12-26T17:42:12.994Z",
+  "firstPublicationNewYorkDate": "2026-12-26",
+  "publicVerification": "editorial/verification/2026-12-26-publication.json",
+  "publicUrls": {
+    "es": [
+      "https://maletafeliz.com/es/guias/que-ver-en-rimini-5-lugares/",
+      "https://maletafeliz.com/es/guias/que-ver-en-st-louis-5-lugares/"
+    ],
+    "en": [
+      "https://maletafeliz.com/en/guides/things-to-do-rimini-5-places/",
+      "https://maletafeliz.com/en/guides/things-to-do-st-louis-5-places/"
+    ]
+  },
+  "sameDayUniqueVerifiedTopics": [
+    "rimini",
+    "st-louis"
+  ]
 }

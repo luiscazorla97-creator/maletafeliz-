@@ -1,0 +1,261 @@
+{
+  "id": "morioka",
+  "destinationId": "morioka",
+  "locale": "es",
+  "intent": "morioka-first-visit-five-history-and-culture-places",
+  "status": "published",
+  "title": "Qué ver en Morioka: 5 lugares entre parques y edificios históricos",
+  "slug": "que-ver-en-morioka-5-lugares",
+  "description": "Conocé 5 lugares que ver en Morioka: parque del castillo, cerezo Ishiwarizakura, banco de ladrillo rojo, santuario y museo, con ruta y horarios prácticos.",
+  "keyword": "qué ver en Morioka",
+  "relatedQueries": [
+    "lugares para visitar en Morioka",
+    "Morioka parque del castillo",
+    "Iwate banco ladrillo rojo",
+    "Morioka museo historia"
+  ],
+  "coverImageId": "d27-mo-bank-photo",
+  "relatedIds": [
+    "sendai",
+    "fukui",
+    "nagano"
+  ],
+  "sources": [
+    {
+      "id": "d27-mo-bank-access",
+      "url": "https://www.iwagin-akarengakan.jp/redbrick/access.html",
+      "title": "Red Brick Building access",
+      "accessedAt": "2026-12-27T17:02:01.125Z",
+      "evidenceFile": "content/research/d27-mo-bank-access.json"
+    },
+    {
+      "id": "d27-mo-bank-history",
+      "url": "https://www.iwagin-akarengakan.jp/redbrick/history.html",
+      "title": "Red Brick Building history",
+      "accessedAt": "2026-12-27T17:02:00.613Z",
+      "evidenceFile": "content/research/d27-mo-bank-history.json"
+    },
+    {
+      "id": "d27-mo-bank-use",
+      "url": "https://www.iwagin-akarengakan.jp/redbrick/usage.html",
+      "title": "Red Brick Building usage and admissions",
+      "accessedAt": "2026-12-27T17:01:59.940Z",
+      "evidenceFile": "content/research/d27-mo-bank-use.json"
+    },
+    {
+      "id": "d27-mo-museum-closure",
+      "url": "https://www.morireki.jp/info/6262/",
+      "title": "Museum December and January official closures",
+      "accessedAt": "2026-12-27T17:02:42.716Z",
+      "evidenceFile": "content/research/d27-mo-museum-closure.json"
+    },
+    {
+      "id": "d27-mo-museum-guide",
+      "url": "https://www.morireki.jp/guide/",
+      "title": "Morioka History Culture Museum official visitor guide",
+      "accessedAt": "2026-12-27T17:02:02.746Z",
+      "evidenceFile": "content/research/d27-mo-museum-guide.json"
+    },
+    {
+      "id": "d27-mo-museum-use",
+      "url": "https://www.morireki.jp/infor/",
+      "title": "Morioka History Culture Museum admissions",
+      "accessedAt": "2026-12-27T17:08:15.730Z",
+      "evidenceFile": "content/research/d27-mo-museum-use.json"
+    },
+    {
+      "id": "d27-mo-park-operator",
+      "url": "https://www.moriokashiroato.jp/",
+      "title": "Castle park maintenance operator",
+      "accessedAt": "2026-12-27T17:08:18.210Z",
+      "evidenceFile": "content/research/d27-mo-park-operator.json"
+    },
+    {
+      "id": "d27-mo-park",
+      "url": "https://iwatetabi.jp/spots/5300/",
+      "title": "Morioka Castle Site Park regional tourism",
+      "accessedAt": "2026-12-27T17:06:19.111Z",
+      "evidenceFile": "content/research/d27-mo-park.json"
+    },
+    {
+      "id": "d27-mo-shrine",
+      "url": "https://iwatetabi.jp/spots/5312/",
+      "title": "Morioka Hachimangu regional tourism",
+      "accessedAt": "2026-12-27T17:06:21.866Z",
+      "evidenceFile": "content/research/d27-mo-shrine.json"
+    },
+    {
+      "id": "d27-mo-tree-bunka",
+      "url": "https://online.bunka.go.jp/heritages/detail/209440",
+      "title": "Agency for Cultural Affairs: Morioka rock-splitting cherry tree",
+      "accessedAt": "2026-12-27T17:14:55.077Z",
+      "evidenceFile": "content/research/d27-mo-tree-bunka.json"
+    }
+  ],
+  "intro": [
+    "Para conocer Morioka por primera vez, elegí cinco paradas que explican distintas capas de la ciudad: el parque del antiguo castillo, el cerezo Ishiwarizakura, el edificio de ladrillo rojo del Banco de Iwate, Morioka Hachimangu y el Museo de Historia y Cultura. La combinación permite relacionar paisaje, patrimonio natural, arquitectura bancaria y tradiciones locales sin depender de que coincida un festival con tu viaje.",
+    "El parque y el museo forman un bloque lógico; los otros lugares se pueden ordenar según aperturas, clima y punto de llegada. Las fuentes oficiales se revisaron el 27 de diciembre de 2026. En estas fechas importa distinguir calendarios: el banco cierra del 29 de diciembre al 3 de enero, mientras que el museo anuncia cierre el 31 de diciembre y el 1 de enero. Confirmá siempre la fecha concreta antes de organizar los interiores."
+  ],
+  "quickFacts": [
+    {
+      "label": "Ubicación",
+      "value": "Morioka, prefectura de Iwate, región de Tohoku, Japón"
+    },
+    {
+      "label": "Selección",
+      "value": "Cinco lugares de historia, patrimonio natural y cultura"
+    },
+    {
+      "label": "Base del recorrido",
+      "value": "Parque del castillo y museo de historia en Uchimaru"
+    },
+    {
+      "label": "En invierno",
+      "value": "Priorizá luz diurna, calzado adecuado y calendarios de cierre"
+    }
+  ],
+  "sections": [
+    {
+      "id": "parque-castillo",
+      "kind": "place",
+      "heading": "1. Parque del castillo de Morioka: entender lo que permanece",
+      "paragraphs": [
+        "El parque del castillo de Morioka, también llamado Iwate Park, conserva restos de la residencia de los señores Nanbu. La ficha turística regional sitúa la terminación del castillo en 1633 y destaca los muros de piedra y los estanques que siguen formando parte del parque. La visita consiste en leer esas huellas dentro de un espacio verde, sin esperar una torre original intacta o un palacio amueblado.",
+        "Observá cómo los muros acompañan el relieve y compará sus superficies desde los caminos habilitados. La página del gestor también identifica un monumento con un poema de Ishikawa Takuboku, que añade una relación literaria al lugar. No necesitás recorrer cada desnivel para entender el conjunto: elegí un tramo que encaje con tu movilidad y respetá la señalización de los sectores a los que se puede acceder.",
+        "La dirección publicada es Uchimaru 1-37. El museo de historia, en Uchimaru 1-50, permite continuar la explicación del castillo bajo techo. Las fotos otoñales de archivo no describen necesariamente el paisaje de tu visita. La información turística menciona temporadas habituales de cerezos y follaje, pero no garantiza floración ni color en una fecha determinada; en invierno, organizá el paseo según las condiciones reales del suelo y la luz."
+      ],
+      "sourceIds": [
+        "d27-mo-park",
+        "d27-mo-park-operator"
+      ],
+      "imageId": "d27-mo-park-photo"
+    },
+    {
+      "id": "ishiwarizakura",
+      "kind": "place",
+      "heading": "2. Ishiwarizakura: un cerezo y una grieta de granito",
+      "paragraphs": [
+        "Ishiwarizakura, el célebre cerezo asociado a una roca partida, ofrece una parada muy distinta de un parque completo. El registro de la Agencia de Asuntos Culturales lo ubica en Uchimaru y lo reconoce como monumento natural desde el 7 de marzo de 1923. Su descripción explica que el árbol creció en una estrecha grieta de granito. Esa formulación es más precisa que imaginar una raíz rompiendo por sí sola una roca inicialmente intacta.",
+        "Lo interesante es observar la relación entre tronco, roca y apoyos desde el espacio permitido para visitantes. No hace falta tocar el árbol ni acercarse fuera del recorrido para entenderla. La fotografía histórica de esta guía lo muestra en flor; no es una promesa de que encontrarás ese aspecto durante un viaje de invierno ni un pronóstico para la próxima primavera.",
+        "Reservá una pausa breve y atenta, en lugar de convertir el árbol en un lugar que haya que ocupar durante mucho tiempo para conseguir una imagen sin personas. La ficha patrimonial consultada no publica un horario de acceso turístico que permita garantizar cualquier momento del día. Comprobá las indicaciones locales y mantené el itinerario flexible si el espacio de observación tiene restricciones. Su valor se aprecia sin inventar una edad exacta o una fecha universal de floración."
+      ],
+      "sourceIds": [
+        "d27-mo-tree-bunka"
+      ],
+      "imageId": "d27-mo-tree-photo"
+    },
+    {
+      "id": "banco-ladrillo-rojo",
+      "kind": "place",
+      "heading": "3. Banco de Iwate: arquitectura histórica con una visita interior diferenciada",
+      "paragraphs": [
+        "El edificio de ladrillo rojo del Banco de Iwate ayuda a reconocer la Morioka de la modernización. Según la cronología de su operador, la obra comenzó en 1908 y terminó en 1911, año en que abrió como sede del Banco de Morioka. Tras cambios institucionales y una etapa como sucursal, la actividad bancaria terminó en 2012. Desde 2016 funciona como espacio patrimonial abierto al público, no como una oficina donde resolver trámites bancarios.",
+        "Mirá primero el contraste del ladrillo con los elementos claros de la fachada, las ventanas y la esquina elevada. Después decidí si querés conocer las exposiciones interiores. La dirección es Nakanohashi-dori 1-2-20. El operador publica un sector de pago cuya tarifa general para personas de 16 años o más es de 300 yenes. Revisá qué incluye tu entrada y las condiciones de reducciones; no toda experiencia se deduce de observar la fachada.",
+        "El horario anunciado es de 10:00 a 17:00, con última entrada a las 16:30. Cierra los martes y del 29 de diciembre al 3 de enero, además de posibles interrupciones de mantenimiento. No ofrece guardaequipaje ni estacionamiento propio, por lo que conviene resolver esas necesidades antes. Si viajás durante el cierre, podés valorar la arquitectura desde el espacio público sin construir el día alrededor de una entrada interior imposible."
+      ],
+      "sourceIds": [
+        "d27-mo-bank-history",
+        "d27-mo-bank-use",
+        "d27-mo-bank-access"
+      ],
+      "imageId": "d27-mo-bank-photo"
+    },
+    {
+      "id": "morioka-hachimangu",
+      "kind": "place",
+      "heading": "4. Morioka Hachimangu: acercarse a un santuario activo",
+      "paragraphs": [
+        "Morioka Hachimangu representa una historia religiosa diferente de la arquitectura del castillo y el banco. La información turística de Iwate sitúa su fundación en 1680 bajo Nanbu Shigenobu. También explica que sufrió incendios y otras destrucciones: el edificio de culto actual fue reconstruido en diciembre de 1997. Es importante distinguir la antigüedad de la institución de la fecha de la construcción que se observa hoy.",
+        "La combinación de superficies rojas, cubiertas y decoración merece una visita pausada. Contemplá el conjunto sin bloquear a quienes llegan para rezar y seguí las indicaciones sobre fotografía y zonas reservadas. Un santuario activo no se interpreta del mismo modo que una sala de museo. Si no conocés un gesto ritual, observá con respeto y evitá asumir que todas las prácticas o servicios están disponibles para una visita casual.",
+        "La dirección publicada es Hachimancho 13-1. Comprobá cómo volver a tu alojamiento o estación y dejá margen para este tramo, en lugar de tratar todos los puntos como si fueran contiguos. En torno a Año Nuevo puede cambiar el funcionamiento habitual, pero las fuentes consultadas no permiten anunciar una ceremonia, un horario especial o una actividad concreta. No dependas de un evento no confirmado para que esta parada tenga sentido."
+      ],
+      "sourceIds": [
+        "d27-mo-shrine"
+      ],
+      "imageId": "d27-mo-shrine-photo"
+    },
+    {
+      "id": "museo-historia-cultura",
+      "kind": "place",
+      "heading": "5. Museo de Historia y Cultura: relacionar el castillo con las tradiciones",
+      "paragraphs": [
+        "El Museo de Historia y Cultura de Morioka está junto al ámbito del parque, en Uchimaru 1-50. Su primera planta presenta información turística y tradiciones festivas mediante audiovisuales, una figura de caballo engalanado y carrozas. Permite acercarse a Chagu Chagu Umakko y a la danza Sansa Odori sin hacer creer que ver una exposición equivale a asistir a la celebración en la calle.",
+        "La segunda planta desarrolla la historia de Morioka, el castillo y la familia Nanbu. Después del paseo entre muros, las salas ayudan a situar lo visto en una secuencia más amplia. La primera planta es gratuita y la entrada general a las salas de la segunda cuesta 450 yenes, según el operador. No confundas este museo con otras instituciones de la ciudad solo porque sus nombres también mencionen historia o casas antiguas.",
+        "De noviembre a marzo abre de 9:00 a 18:00 y admite a la segunda planta hasta las 17:30; de abril a octubre el cierre es a las 19:00, con último acceso a las 18:30. Descansa el tercer martes del mes, o el día siguiente si coincide con festivo, y el 31 de diciembre y el 1 de enero. Su aviso actual añade que la tienda cierra a las 14:00 el 30 de diciembre, sin adelantar por ello el cierre general del museo."
+      ],
+      "sourceIds": [
+        "d27-mo-museum-guide",
+        "d27-mo-museum-use",
+        "d27-mo-museum-closure"
+      ],
+      "imageId": "d27-mo-museum-photo"
+    },
+    {
+      "id": "ordenar-recorrido",
+      "kind": "practical",
+      "heading": "Cómo ordenar el recorrido y los traslados",
+      "paragraphs": [
+        "Usá el parque y el museo como un bloque para alternar exterior e interior. Podés comenzar por las salas si el tiempo obliga y después buscar en los muros lo que acabás de conocer. Para el banco, comprobá la apertura antes de desplazarte. Su operador describe la llegada en autobús desde la estación hasta Morioka Bus Center y un tramo final a pie; esa orientación no garantiza frecuencia, tarifa ni tiempo exacto para tu día.",
+        "Ubicá Ishiwarizakura y el santuario en el mapa antes de salir y elegí el transporte según tu movilidad, el equipaje y el clima. Una ruta con cinco lugares no exige caminar sin pausa entre todos ellos. Si tenés una conexión ferroviaria, conservá margen para volver a la estación y recoger tus pertenencias. No uses la ausencia de guardaequipaje en el banco como un problema a resolver cuando ya estás en su puerta."
+      ],
+      "sourceIds": [
+        "d27-mo-park",
+        "d27-mo-museum-guide",
+        "d27-mo-bank-access",
+        "d27-mo-bank-use",
+        "d27-mo-tree-bunka",
+        "d27-mo-shrine"
+      ]
+    },
+    {
+      "id": "invierno-accesibilidad",
+      "kind": "practical",
+      "heading": "Invierno, accesibilidad y calendarios que no son iguales",
+      "paragraphs": [
+        "En una visita invernal, elegí primero los interiores abiertos y distribuí el aire libre durante la luz diurna. Con hielo o nieve, reducí el tramo que no se ajuste a tu calzado o equilibrio y obedecé las indicaciones locales. Las fotografías primaverales y otoñales son documentación histórica de cada lugar, no un informe meteorológico ni una garantía de superficies despejadas.",
+        "El museo describe rampas, ascensor y aseos adaptados. Eso no implica que los caminos del parque o los accesos a todos los otros lugares tengan las mismas condiciones. Consultá el itinerario de entrada que realmente necesitás. Recordá también que el cierre bancario del 29 de diciembre al 3 de enero es más largo que el cierre de fin de año publicado por el museo; una sola búsqueda de «horarios Morioka» no resuelve las cinco visitas."
+      ],
+      "sourceIds": [
+        "d27-mo-museum-guide",
+        "d27-mo-museum-use",
+        "d27-mo-museum-closure",
+        "d27-mo-bank-use",
+        "d27-mo-park"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Mañana: visitá el parque del castillo y el Museo de Historia y Cultura en el orden que permita el clima. En el museo distinguí la primera planta gratuita de las salas de pago. Reservá tiempo para mirar los muros después de conocer su contexto.",
+    "Segundo bloque: acercate a Ishiwarizakura respetando el espacio habilitado y continuá hacia el edificio del banco si su calendario permite entrar. Hacé una pausa y comprobá el último acceso de las 16:30 antes de posponer esa visita interior.",
+    "Tramo final o segunda jornada: dedicá un bloque a Morioka Hachimangu, con el regreso organizado. Durante el cierre anual del banco, mantené su observación exterior como opción y distribuí el tiempo entre el museo abierto, el parque y el santuario, sin prometer que todos estarán disponibles igual."
+  ],
+  "faq": [
+    {
+      "question": "¿Qué ver en Morioka por primera vez?",
+      "answer": "Parque del castillo, Ishiwarizakura, edificio de ladrillo rojo del Banco de Iwate, santuario Morioka Hachimangu y Museo de Historia y Cultura ofrecen una selección variada. Ordenalos según aperturas y tiempo disponible."
+    },
+    {
+      "question": "¿El castillo de Morioka conserva una torre visitable?",
+      "answer": "La selección se centra en el parque y los restos, especialmente los muros de piedra y estanques. No promete una torre original intacta ni un palacio amueblado."
+    },
+    {
+      "question": "¿Cuánto cuesta el edificio del Banco de Iwate?",
+      "answer": "El operador publica una tarifa general de 300 yenes para personas de 16 años o más en su zona de pago. Abre de 10:00 a 17:00, última entrada 16:30, y cierra los martes y del 29 de diciembre al 3 de enero."
+    },
+    {
+      "question": "¿El Museo de Historia y Cultura de Morioka es gratuito?",
+      "answer": "La primera planta es gratuita; las salas de la segunda tienen una entrada general de 450 yenes. Las reducciones y exenciones requieren comprobar las condiciones publicadas."
+    },
+    {
+      "question": "¿Se ve Ishiwarizakura en flor en invierno?",
+      "answer": "La foto en flor es de archivo y no representa todas las estaciones. Consultá información de floración cercana a tu fecha si ese es el motivo del viaje; no hay una fecha universal garantizada."
+    },
+    {
+      "question": "¿Morioka se puede visitar durante Año Nuevo?",
+      "answer": "Podés planificar una visita, pero los interiores tienen cierres diferentes. El banco cierra del 29 de diciembre al 3 de enero; el museo, el 31 de diciembre y el 1 de enero. Confirmá los demás accesos y ajustá el recorrido al clima."
+    }
+  ],
+  "conclusion": "Morioka se comprende al conectar los muros del castillo con el museo, el árbol protegido con su entorno y los edificios con sus usos actuales. Elegí menos tramos si necesitás más tiempo para mirar. Para continuar por Japón, nuestras guías de Sendai, Fukui y Nagano ofrecen otras etapas culturales; cada ciudad requiere su propia planificación y transporte, sin presentarlas como extensiones a pie de esta ruta.",
+  "publishedAt": "2026-12-27T17:23:42.299Z",
+  "updatedAt": "2026-12-27T17:23:42.299Z"
+}

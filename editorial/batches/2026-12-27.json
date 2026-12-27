@@ -2,19 +2,20 @@
   "id": "2026-12-27",
   "timeZone": "America/New_York",
   "createdAt": "2026-12-27T16:58:48.055Z",
-  "status": "reserved-not-generated",
+  "status": "published",
   "topicIds": [
     "toluca",
     "morioka"
   ],
   "requestedCount": 2,
-  "publishedCount": 0,
+  "publishedCount": 2,
   "errors": [],
   "execution": {
     "executionId": "27c9a5bd-7699-4c36-9a69-3a2652be3261",
-    "status": "active",
-    "heartbeatAt": "2026-12-27T16:58:48.096506+00:00",
-    "leaseUntil": "2026-12-27T22:58:48.096506+00:00"
+    "status": "completed-verified",
+    "heartbeatAt": "2026-12-27T17:55:11.994Z",
+    "leaseUntil": "2026-12-27T17:55:11.994Z",
+    "completedAt": "2026-12-27T17:55:11.994Z"
   },
   "dailyCensus": {
     "date": "2026-12-27",
@@ -22,5 +23,32 @@
     "priorVerifiedUniqueOriginals": 0,
     "authorizedTarget": 2,
     "checkedAllBatchesAndManualReceipts": true
-  }
+  },
+  "publishedTopicIds": [
+    "toluca",
+    "morioka"
+  ],
+  "verifiedTopicCount": 2,
+  "localizedVersionsPublished": 4,
+  "documentaryPhotosPublished": 10,
+  "optimizedPhotoFiles": 50,
+  "citedSourceDocuments": 16,
+  "publishedCommit": "53bf7653653ae958bcc0bb772206ca636059a8f0",
+  "publiclyVerifiedAt": "2026-12-27T17:55:11.994Z",
+  "firstPublicationNewYorkDate": "2026-12-27",
+  "publicVerification": "editorial/verification/2026-12-27-publication.json",
+  "publicUrls": {
+    "es": [
+      "https://maletafeliz.com/es/guias/que-ver-en-toluca-5-lugares/",
+      "https://maletafeliz.com/es/guias/que-ver-en-morioka-5-lugares/"
+    ],
+    "en": [
+      "https://maletafeliz.com/en/guides/things-to-do-toluca-5-places/",
+      "https://maletafeliz.com/en/guides/things-to-do-morioka-5-places/"
+    ]
+  },
+  "sameDayUniqueVerifiedTopics": [
+    "toluca",
+    "morioka"
+  ]
 }

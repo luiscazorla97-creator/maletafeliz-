@@ -616,3 +616,8 @@ Tepic y Yokosuka: dos originales y cuatro versiones completas, con 16 fuentes of
 ## Dos guías nuevas verificadas: 2026-12-26 — tanda diaria
 
 Rimini y St. Louis: dos originales y cuatro versiones completas, con 16 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 305 originales y 610 versiones. Ambos proyectos Cloudflare completaron `8ca45154ad66eeddb813b1dc6ea01ce30a6ab6d9`. Sitemap: 1306 URLs. Guías completas en HTML: 610. CI: 1415 pruebas (1280 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-26-publication.json`.
+
+
+## Dos guías nuevas verificadas: 2026-12-27 — tanda diaria
+
+Toluca y Morioka: dos originales y cuatro versiones completas, con 16 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 307 originales y 614 versiones. Ambos proyectos Cloudflare completaron `53bf7653653ae958bcc0bb772206ca636059a8f0`. Sitemap: 1314 URLs. Guías completas en HTML: 614. CI: 1423 pruebas (1288 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-27-publication.json`.

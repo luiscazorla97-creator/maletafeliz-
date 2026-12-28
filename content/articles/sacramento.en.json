@@ -1,0 +1,251 @@
+{
+  "id": "sacramento",
+  "destinationId": "sacramento",
+  "locale": "en",
+  "intent": "sacramento-first-visit-five-history-and-culture-places",
+  "status": "published",
+  "title": "5 places to visit in Sacramento: history, art and railways",
+  "slug": "things-to-do-sacramento-5-places",
+  "description": "Explore five places to visit in Sacramento: Old Sacramento, the railroad museum, Crocker, State Capitol and Sutter’s Fort, with admission and route advice.",
+  "keyword": "things to do in Sacramento",
+  "relatedQueries": [
+    "places to visit in Sacramento",
+    "Old Sacramento Waterfront",
+    "California State Railroad Museum admission",
+    "Crocker Art Museum opening hours"
+  ],
+  "coverImageId": "d28-sa-water-photo",
+  "relatedIds": [
+    "los-angeles",
+    "san-diego",
+    "tacoma"
+  ],
+  "sources": [
+    {
+      "id": "d28-sa-capitol-hours",
+      "url": "https://capitolmuseum.ca.gov/visiting-the-capitol/?section=hours",
+      "title": "Hours official operator information",
+      "accessedAt": "2026-12-28T17:03:21.178Z",
+      "evidenceFile": "content/research/d28-sa-capitol-hours.json"
+    },
+    {
+      "id": "d28-sa-crocker-about",
+      "url": "https://www.crockerart.org/about",
+      "title": "Crocker museum collection and history",
+      "accessedAt": "2026-12-28T17:02:02.444Z",
+      "evidenceFile": "content/research/d28-sa-crocker-about.json"
+    },
+    {
+      "id": "d28-sa-crocker-access",
+      "url": "https://www.crockerart.org/visit/accessibility",
+      "title": "Crocker museum accessibility",
+      "accessedAt": "2026-12-28T17:02:02.872Z",
+      "evidenceFile": "content/research/d28-sa-crocker-access.json"
+    },
+    {
+      "id": "d28-sa-crocker",
+      "url": "https://www.crockerart.org/visit",
+      "title": "Crocker Art Museum visitor information",
+      "accessedAt": "2026-12-28T16:59:31.802Z",
+      "evidenceFile": "content/research/d28-sa-crocker.json"
+    },
+    {
+      "id": "d28-sa-park",
+      "url": "https://capitolmuseum.ca.gov/about-the-capitol/capitol-park/",
+      "title": "Capitol Park official operator information",
+      "accessedAt": "2026-12-28T17:03:20.192Z",
+      "evidenceFile": "content/research/d28-sa-park.json"
+    },
+    {
+      "id": "d28-sa-rail-info",
+      "url": "https://californiarailroad.museum/visit/general-information",
+      "title": "Railroad museum hours,admission and transport",
+      "accessedAt": "2026-12-28T17:02:01.936Z",
+      "evidenceFile": "content/research/d28-sa-rail-info.json"
+    },
+    {
+      "id": "d28-sa-rail",
+      "url": "https://californiarailroad.museum/visit",
+      "title": "California State Railroad Museum visitor information",
+      "accessedAt": "2026-12-28T16:59:32.729Z",
+      "evidenceFile": "content/research/d28-sa-rail.json"
+    },
+    {
+      "id": "d28-sa-sutter",
+      "url": "https://www.parks.ca.gov/?page_id=485",
+      "title": "California State Parks: Sutter Fort candidate official entry",
+      "accessedAt": "2026-12-28T17:01:42.418Z",
+      "evidenceFile": "content/research/d28-sa-sutter.json"
+    },
+    {
+      "id": "d28-sa-water-history",
+      "url": "https://www.oldsacramento.com/history/",
+      "title": "Old Sacramento Waterfront district history",
+      "accessedAt": "2026-12-28T17:01:43.081Z",
+      "evidenceFile": "content/research/d28-sa-water-history.json"
+    }
+  ],
+  "intro": [
+    "For a first visit to Sacramento, combine Old Sacramento Waterfront with the California State Railroad Museum, allow time for the Crocker Art Museum and explore the State Capitol and its park. Sutter’s Fort adds another historical perspective in Midtown. These five places connect river commerce, railways, art and government without presenting the whole city as one short walk.",
+    "Arrange the route around the interiors you want to see. The Crocker closes on Mondays and Tuesdays, while the Capitol has limited weekday access and a holiday calendar separate from its grounds. Official and operator sources were checked on 28 December 2026. Quoted admission and opening information reflects that check. A current warning about walkway work at Sutter’s Fort also makes allowing extra time worthwhile."
+  ],
+  "quickFacts": [
+    {
+      "label": "Location",
+      "value": "Sacramento, California, United States"
+    },
+    {
+      "label": "First block",
+      "value": "Old Sacramento Waterfront and the railroad museum"
+    },
+    {
+      "label": "Another area",
+      "value": "Sutter’s Fort is in Midtown"
+    },
+    {
+      "label": "Holiday planning",
+      "value": "Check each museum and distinguish the Capitol building from its park"
+    }
+  ],
+  "sections": [
+    {
+      "id": "old-sacramento",
+      "kind": "place",
+      "heading": "1. Old Sacramento Waterfront: understand the city through its streets",
+      "paragraphs": [
+        "Old Sacramento Waterfront is a useful beginning for connecting the river with the city’s commercial growth. The Gold Rush brought merchants and people buying supplies before continuing towards the goldfields. Look at the buildings and pedestrian boardwalks with that role in mind, without assuming the whole district has remained untouched since the nineteenth century.",
+        "The district’s history includes fires, floods and a substantial effort to raise street levels after nineteenth-century flooding. Its operator explains that earlier levels can still be recognised beneath some boardwalks and in basements. That gives you something specific to observe. Rehabilitation from the 1960s also helped shape the landscape visitors encounter today.",
+        "Alternate looking at buildings with a proper break and check what individual businesses actually offer. A historic district does not have one timetable covering every shop, restaurant and attraction. Train and boat activities have their own schedules and tickets. In this guide, the street walk provides a base for the railroad museum visit, without making the day depend on a seasonal activity."
+      ],
+      "sourceIds": [
+        "d28-sa-water-history"
+      ],
+      "imageId": "d28-sa-water-photo"
+    },
+    {
+      "id": "railroad-museum",
+      "kind": "place",
+      "heading": "2. California State Railroad Museum: look beyond the locomotives",
+      "paragraphs": [
+        "The California State Railroad Museum stands at 125 I Street within Old Sacramento Waterfront. Its locomotives, railroad cars and exhibitions introduce rail history in California and the western United States. Rather than simply collecting vehicle photographs, consider what the trains carried, how people travelled and how the network changed the territory.",
+        "Give the interpretation and the vehicles accessible on your date enough attention. A historic car should not automatically be read as a space visitors can always board. Museum admission and excursion trains are different experiences: a collection ticket does not establish that a train is operating, a seat is available or a ride is included that day. Check the actual product if you want to add a journey.",
+        "The operator lists daily opening from 10:00 to 17:00, last admission at 16:30 and closure on Thanksgiving, Christmas and New Year’s Day. Listed admission is USD 12 for adults and USD 6 for ages 6–17, with children aged 5 and under free. Confirm current terms. Nearby Sacramento Valley Station helps plan a train arrival or SacRT Gold Line journey; it is not an airport terminal."
+      ],
+      "sourceIds": [
+        "d28-sa-rail",
+        "d28-sa-rail-info"
+      ],
+      "imageId": "d28-sa-rail-photo"
+    },
+    {
+      "id": "crocker-art-museum",
+      "kind": "place",
+      "heading": "3. Crocker Art Museum: choose a collection and give it time",
+      "paragraphs": [
+        "The Crocker Art Museum at 216 O Street changes the focus after commercial and railroad history. Its collections include California art from the Gold Rush to the present, European paintings, drawings, ceramics and work connected with other world regions. The contrast between its historic and modern buildings also helps identify the institution from outside.",
+        "Choose a collection or theme before moving through the galleries. Comparing Californian landscape representations or ceramic materials can provide more depth than trying to see every display. Temporary exhibitions change, so check what is installed. The guide’s documentary photograph shows the buildings; it does not reproduce gallery artworks or promise a particular exhibition.",
+        "Published opening is Wednesday–Sunday 10:00–17:00, with Monday and Tuesday closure as well as Christmas Day and 1 January. General adult admission is listed at USD 15. The museum describes three lifts serving three floors, accessible facilities and a Spanish map. Guided group visits in other languages require advance arrangements, rather than being a Spanish-language departure available whenever someone buys admission."
+      ],
+      "sourceIds": [
+        "d28-sa-crocker",
+        "d28-sa-crocker-about",
+        "d28-sa-crocker-access"
+      ],
+      "imageId": "d28-sa-crocker-photo"
+    },
+    {
+      "id": "capitol-and-park",
+      "kind": "place",
+      "heading": "4. State Capitol and Capitol Park: separate the building from its grounds",
+      "paragraphs": [
+        "The Capitol complex connects California’s government with a green space in central Sacramento. Capitol Park brings together trees, paths, monuments and references to state history across about 40 acres. You can plan an outdoor walk without making a building visit the main purpose. Plant collections and memorials offer a different scale of observation after the museum galleries.",
+        "Entry to the State Capitol Museum is free, but capacity and opening are limited. The information checked lists ordinary Monday–Friday opening from 09:00 to 17:00, with weekend and most holiday closures. The same page says the park remains open daily. Do not apply the grounds’ availability to a museum room, legislative gallery or guided tour inside the building.",
+        "Entering the building at 1315 10th Street involves security screening, bag checks and restrictions on bag size. Consult them before arriving with luggage. The operator identifies ramps at north and south entrances, lifts and accessible restrooms. The Capitol is a working government building as well as a place to visit, so keep enough time and follow instructions for the entrance in use."
+      ],
+      "sourceIds": [
+        "d28-sa-park",
+        "d28-sa-capitol-hours"
+      ],
+      "imageId": "d28-sa-capitol-photo"
+    },
+    {
+      "id": "sutters-fort",
+      "kind": "place",
+      "heading": "5. Sutter’s Fort: a history being reinterpreted",
+      "paragraphs": [
+        "Sutter’s Fort State Historic Park is in Midtown at 2701 L Street. Its history belongs to the ancestral homeland of the Nisenan and to a nineteenth-century colonial settlement. California State Parks highlights the involvement of different peoples, including Indigenous labourers and Hawaiian builders, and explains the exploitation of Native labour. That perspective is essential to understanding the place beyond a story focused only on John Sutter.",
+        "Gold was discovered at Sutter’s Mill in Coloma in 1848, rather than at the Sacramento fort. The park explains how the process transformed the region and intensified the exploitation of Native peoples. It also announces interpretive renewal developed with Tribal partners and implemented in phases. That does not mean all new exhibitions are complete. The archive courtyard image cannot establish the current arrangement of objects or programmes either.",
+        "Published opening is 10:00–17:00, with closure on Thanksgiving, Christmas and New Year’s Day. Ordinary admission is listed at USD 5 for adults aged 18 and over, USD 3 for ages 6–17 and free for children 5 and under. The current notice says walkway renovations may periodically close entrances and exits, requiring a wait. Confirm the entrance available, allow margin and note that the museum store is listed as temporarily closed."
+      ],
+      "sourceIds": [
+        "d28-sa-sutter"
+      ],
+      "imageId": "d28-sa-fort-photo"
+    },
+    {
+      "id": "areas-and-arrivals",
+      "kind": "practical",
+      "heading": "Organising districts and arrival points",
+      "paragraphs": [
+        "Group Old Sacramento and the railroad museum, then decide whether to continue towards the Crocker and Capitol area that day. Sutter’s Fort requires another segment to Midtown. Locate the points before leaving and choose walking or transport around distance, mobility and luggage. A five-place list cannot establish an identical completion time for every visitor.",
+        "For a rail arrival, museum information identifies nearby Sacramento Valley Station. Check the actual service and final connection. If driving, review parking and restrictions for your chosen venue: the railroad museum does not validate parking, while the Capitol and fort have no public parking of their own. Follow current signage rather than assuming a museum ticket includes somewhere to leave a vehicle."
+      ],
+      "sourceIds": [
+        "d28-sa-rail-info",
+        "d28-sa-crocker",
+        "d28-sa-capitol-hours",
+        "d28-sa-sutter"
+      ]
+    },
+    {
+      "id": "budget-and-holidays",
+      "kind": "practical",
+      "heading": "Budget, access needs and New Year",
+      "paragraphs": [
+        "Budget by institution. The general rates checked are USD 12 for the railroad museum, USD 15 for the Crocker and USD 5 for Sutter’s Fort, with different age bands and concessions. The Capitol interior is free when open. The Crocker has conditional programmes, including Pay What You Wish on the third Sunday, rather than automatic free admission on every Sunday.",
+        "The railroad museum, Crocker and Sutter’s Fort explicitly list closure on 1 January. For the Capitol, check the weekly holiday calendar and distinguish the building from the park. Review the fort’s walkway restrictions too. At the Crocker, group visits in other languages and sign-language interpretation have different notice periods. Request the actual service you need in advance rather than assuming every arrangement can be made at the door."
+      ],
+      "sourceIds": [
+        "d28-sa-rail-info",
+        "d28-sa-crocker",
+        "d28-sa-crocker-access",
+        "d28-sa-capitol-hours",
+        "d28-sa-sutter"
+      ]
+    }
+  ],
+  "itinerary": [
+    "First morning: walk around Old Sacramento Waterfront and give the railroad museum a dedicated block when it is open. Observe buildings and street-level changes before or after the galleries. An excursion train is a separate choice with its own schedule and ticket.",
+    "First afternoon: choose between the Crocker and a longer Capitol complex visit according to interests and calendars. If you want both interiors, allow another day. The park can provide a break between blocks without implying that the building accepts late visits.",
+    "Another block: visit Sutter’s Fort with the entrance confirmed and enough time for possible waits during work. On 1 January, rearrange the proposal around permitted outdoor areas and businesses actually open, rather than depending on the three museums that announce closure."
+  ],
+  "faq": [
+    {
+      "question": "What should I visit on a first trip to Sacramento?",
+      "answer": "Old Sacramento Waterfront, California State Railroad Museum, Crocker Art Museum, State Capitol with Capitol Park and Sutter’s Fort offer five perspectives. Group the historic district and allow a separate transfer to Midtown."
+    },
+    {
+      "question": "Does railroad museum admission include a train ride?",
+      "answer": "Do not assume so. The operator distinguishes the museum collection from excursion trains. Check the product, operating calendar and availability before buying."
+    },
+    {
+      "question": "What is California State Railroad Museum admission?",
+      "answer": "The checked rates are USD 12 for adults and USD 6 for ages 6–17. Children aged 5 and under are free. Confirm current admission conditions before purchasing."
+    },
+    {
+      "question": "When does the Crocker Art Museum open?",
+      "answer": "Published opening is Wednesday–Sunday 10:00–17:00. It closes Mondays, Tuesdays, Christmas Day and 1 January. General adult admission is listed at USD 15."
+    },
+    {
+      "question": "Do the Capitol building and park share opening hours?",
+      "answer": "No. The building has limited weekday opening and weekend and holiday closures. The official visitor page says Capitol Park remains open daily."
+    },
+    {
+      "question": "Is there a practical issue to check at Sutter’s Fort?",
+      "answer": "The current notice describes walkway work that may interrupt entrances and exits periodically. Confirm access and allow time for a wait. The park also lists New Year’s Day closure."
+    }
+  ],
+  "conclusion": "Connect Sacramento’s stories: river commerce, changes brought by railways, art and political life, alongside a critical interpretation of colonisation at Sutter’s Fort. Choose the interiors that interest you and give each district enough time. Our Los Angeles, San Diego and Tacoma guides can support other stages in the western United States, each with its own travel and accommodation plan.",
+  "publishedAt": "2026-12-28T17:18:41.726Z",
+  "updatedAt": "2026-12-28T17:18:41.726Z"
+}

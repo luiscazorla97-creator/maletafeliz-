@@ -1,0 +1,39 @@
+{
+  "id": "d28-sa-capitol-hours",
+  "url": "https://capitolmuseum.ca.gov/visiting-the-capitol/?section=hours",
+  "title": "Hours official operator information",
+  "requestedAt": "2026-12-28T17:03:20.201Z",
+  "facts": [
+    {
+      "fact": "Capitolmuseumfree,ordinarilyMonFri9–17,limitedcapacity,closedweekendsmostholidays;weeklycalendarlistsNewYearsHolidayclosureswithoutdateintext, no inferredspecificthree-daydates. Parkremainsopendaily.",
+      "location": "Capitol current calendar,free entry,security and park"
+    },
+    {
+      "fact": "131510thStreet,securitymetal/bagscreeningandstrictbaglimits,nopublicmuseumparking; north/southramps,elevators. Workinggovernmentbuildingnotguaranteedallchambers/toursavailable.",
+      "location": "Capitol current calendar,free entry,security and park"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-28T17:03:21.178Z",
+  "finalUrl": "https://capitolmuseum.ca.gov/visiting-the-capitol/?section=hours",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "769ebcce74f0172745deeb93f8469ee13cfa599ebb69af0ed665d1fe84d57011",
+  "contentSha256": "769ebcce74f0172745deeb93f8469ee13cfa599ebb69af0ed665d1fe84d57011",
+  "textSha256": "fd9807037ecc07b8f0ef6394723eb645cdd4f6e661e4831ff75cf9106066c5b2",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d28/captures/d28-sa-capitol-hours.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d28/captures/d28-sa-capitol-hours.txt",
+  "responseBytes": 308770,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://capitolmuseum.ca.gov/visiting-the-capitol?section=hours",
+  "readExcerpt": {
+    "text": "Capitol Park remains open daily.",
+    "location": "Capitol current calendar,free entry,security and park"
+  },
+  "reviewer": "Codex /root — relevant official text actually read and localized",
+  "reviewedAt": "2026-12-28T17:11:12.044360+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Facts and short excerpt; full sanitized response retained privately."
+}

@@ -2,19 +2,20 @@
   "id": "2026-12-28",
   "timeZone": "America/New_York",
   "createdAt": "2026-12-28T16:59:52.405Z",
-  "status": "reserved-not-generated",
+  "status": "published",
   "topicIds": [
     "cagliari",
     "sacramento"
   ],
   "requestedCount": 2,
-  "publishedCount": 0,
+  "publishedCount": 2,
   "errors": [],
   "execution": {
     "executionId": "d55c6c6d-8ef7-4355-ae21-7db855654ad8",
-    "status": "active",
-    "heartbeatAt": "2026-12-28T16:59:52.456096+00:00",
-    "leaseUntil": "2026-12-28T22:59:52.456096+00:00"
+    "status": "completed-verified",
+    "heartbeatAt": "2026-12-28T17:48:05.079Z",
+    "leaseUntil": "2026-12-28T17:48:05.079Z",
+    "completedAt": "2026-12-28T17:48:05.079Z"
   },
   "dailyCensus": {
     "date": "2026-12-28",
@@ -22,5 +23,32 @@
     "priorVerifiedUniqueOriginals": 0,
     "authorizedTarget": 2,
     "checkedAllBatchesAndManualReceipts": true
-  }
+  },
+  "publishedTopicIds": [
+    "cagliari",
+    "sacramento"
+  ],
+  "verifiedTopicCount": 2,
+  "localizedVersionsPublished": 4,
+  "documentaryPhotosPublished": 10,
+  "optimizedPhotoFiles": 50,
+  "citedSourceDocuments": 16,
+  "publishedCommit": "aa4676d644fc5852a7369842b3693df3794ea2d0",
+  "publiclyVerifiedAt": "2026-12-28T17:48:05.079Z",
+  "firstPublicationNewYorkDate": "2026-12-28",
+  "publicVerification": "editorial/verification/2026-12-28-publication.json",
+  "publicUrls": {
+    "es": [
+      "https://maletafeliz.com/es/guias/que-ver-en-cagliari-5-lugares/",
+      "https://maletafeliz.com/es/guias/que-ver-en-sacramento-5-lugares/"
+    ],
+    "en": [
+      "https://maletafeliz.com/en/guides/things-to-do-cagliari-5-places/",
+      "https://maletafeliz.com/en/guides/things-to-do-sacramento-5-places/"
+    ]
+  },
+  "sameDayUniqueVerifiedTopics": [
+    "cagliari",
+    "sacramento"
+  ]
 }

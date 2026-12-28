@@ -621,3 +621,8 @@ Rimini y St. Louis: dos originales y cuatro versiones completas, con 16 fuentes 
 ## Dos guías nuevas verificadas: 2026-12-27 — tanda diaria
 
 Toluca y Morioka: dos originales y cuatro versiones completas, con 16 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 307 originales y 614 versiones. Ambos proyectos Cloudflare completaron `53bf7653653ae958bcc0bb772206ca636059a8f0`. Sitemap: 1314 URLs. Guías completas en HTML: 614. CI: 1423 pruebas (1288 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-27-publication.json`.
+
+
+## Dos guías nuevas verificadas: 2026-12-28 — tanda diaria
+
+Cagliari y Sacramento: dos originales y cuatro versiones completas, con 16 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 309 originales y 618 versiones. Ambos proyectos Cloudflare completaron `aa4676d644fc5852a7369842b3693df3794ea2d0`. Sitemap: 1322 URLs. Guías completas en HTML: 618. CI: 1431 pruebas (1296 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-28-publication.json`.

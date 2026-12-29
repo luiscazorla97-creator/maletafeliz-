@@ -626,3 +626,8 @@ Toluca y Morioka: dos originales y cuatro versiones completas, con 16 fuentes of
 ## Dos guías nuevas verificadas: 2026-12-28 — tanda diaria
 
 Cagliari y Sacramento: dos originales y cuatro versiones completas, con 16 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 309 originales y 618 versiones. Ambos proyectos Cloudflare completaron `aa4676d644fc5852a7369842b3693df3794ea2d0`. Sitemap: 1322 URLs. Guías completas en HTML: 618. CI: 1431 pruebas (1296 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-28-publication.json`.
+
+
+## Dos guías nuevas verificadas: 2026-12-29 — tanda diaria
+
+Mazatlán y Niigata: dos originales y cuatro versiones completas, con 18 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 311 originales y 622 versiones. Ambos proyectos Cloudflare completaron `9fd74148d96a8c6f1769eed9602e2eb81f7e22c0`. Sitemap: 1330 URLs. Guías completas en HTML: 622. CI: 1439 pruebas (1304 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-29-publication.json`.

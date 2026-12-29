@@ -1,0 +1,267 @@
+{
+  "id": "niigata",
+  "destinationId": "niigata",
+  "locale": "es",
+  "intent": "niigata-first-visit-five-history-and-culture-places",
+  "status": "published",
+  "title": "Qué ver en Niigata: 5 lugares entre jardines, historia y río",
+  "slug": "que-ver-en-niigata-5-lugares",
+  "description": "Qué ver en Niigata: cinco lugares entre el río Shinano, Minatopia y antiguas villas, con jardines, transporte y cierres que conviene revisar.",
+  "keyword": "qué ver en Niigata",
+  "relatedQueries": [
+    "lugares turísticos de Niigata ciudad",
+    "Villa Saito Niigata",
+    "Museo de la Cultura del Norte Niigata"
+  ],
+  "coverImageId": "d29-ni-bridge-photo",
+  "relatedIds": [
+    "toyama",
+    "nagano",
+    "kanazawa"
+  ],
+  "sources": [
+    {
+      "id": "d29-ni-bridge",
+      "url": "https://discover-niigata.com/things-to-do/15353/",
+      "title": "Prefectural tourism Bandai Bridge",
+      "accessedAt": "2026-12-29T17:10:05.668Z",
+      "evidenceFile": "content/research/d29-ni-bridge.json"
+    },
+    {
+      "id": "d29-ni-feature",
+      "url": "https://www.nvcb.or.jp/feature/detail_176.html",
+      "title": "Niigata first visit official guide",
+      "accessedAt": "2026-12-29T17:09:20.946Z",
+      "evidenceFile": "content/research/d29-ni-feature.json"
+    },
+    {
+      "id": "d29-ni-loop",
+      "url": "https://www.nvcb.or.jp/course/detail_8.html",
+      "title": "Niigata visitor loop bus itinerary",
+      "accessedAt": "2026-12-29T17:09:21.562Z",
+      "evidenceFile": "content/research/d29-ni-loop.json"
+    },
+    {
+      "id": "d29-ni-museum",
+      "url": "https://discover-niigata.com/things-to-do/5609/",
+      "title": "Prefectural tourism Minatopia City History Museum",
+      "accessedAt": "2026-12-29T17:10:09.607Z",
+      "evidenceFile": "content/research/d29-ni-museum.json"
+    },
+    {
+      "id": "d29-ni-northern-guide",
+      "url": "https://discover-niigata.com/things-to-do/5559/",
+      "title": "Prefectural Northern Culture Museum and Ito Estate",
+      "accessedAt": "2026-12-29T17:11:26.253Z",
+      "evidenceFile": "content/research/d29-ni-northern-guide.json"
+    },
+    {
+      "id": "d29-ni-park",
+      "url": "https://discover-niigata.com/things-to-do/16002/",
+      "title": "Prefectural tourism Hakusan Park",
+      "accessedAt": "2026-12-29T17:10:07.809Z",
+      "evidenceFile": "content/research/d29-ni-park.json"
+    },
+    {
+      "id": "d29-ni-saito-garden",
+      "url": "https://saitouke.jp/about/teien/",
+      "title": "Saito Villa garden design and seasonal notices",
+      "accessedAt": "2026-12-29T17:11:28.642Z",
+      "evidenceFile": "content/research/d29-ni-saito-garden.json"
+    },
+    {
+      "id": "d29-ni-saito-history",
+      "url": "https://saitouke.jp/about/raireki/",
+      "title": "Saito villa history",
+      "accessedAt": "2026-12-29T17:08:07.074Z",
+      "evidenceFile": "content/research/d29-ni-saito-history.json"
+    },
+    {
+      "id": "d29-ni-saito-photo",
+      "url": "https://saitouke.jp/notes/photo/",
+      "title": "Saito Villa photography rules",
+      "accessedAt": "2026-12-29T17:05:26.943Z",
+      "evidenceFile": "content/research/d29-ni-saito-photo.json"
+    },
+    {
+      "id": "d29-ni-saito",
+      "url": "https://saitouke.jp/",
+      "title": "Former Saito family villa operator",
+      "accessedAt": "2026-12-29T17:03:07.797Z",
+      "evidenceFile": "content/research/d29-ni-saito.json"
+    }
+  ],
+  "intro": [
+    "Para una primera visita a Niigata ciudad, cinco lugares permiten conectar su paisaje con su historia: el puente Bandai, el Museo de Historia Minatopia, la antigua Villa Saitō, el parque Hakusan y el Museo de la Cultura del Norte. El hilo conductor es el agua: el río, el puerto y la riqueza que el comercio y la agricultura dejaron en edificios y jardines. No se trata de una lista de excursiones por toda la prefectura.",
+    "Cuatro paradas pueden organizarse alrededor del centro; la finca Itō, sede del Museo de la Cultura del Norte, requiere un traslado propio al distrito de Kōnan. Esta diferencia evita el error de intentar enlazarlo todo caminando. La información se revisó el 29 de diciembre de 2026: la Villa Saitō tiene cierre de Año Nuevo del 28 de diciembre al 3 de enero. Leé esta ruta como guía permanente y adaptá cada interior al calendario de tu viaje."
+  ],
+  "quickFacts": [
+    {
+      "label": "Destino",
+      "value": "Niigata ciudad, en la costa del mar de Japón"
+    },
+    {
+      "label": "Recorrido",
+      "value": "Cuatro paradas urbanas y una finca en el distrito de Kōnan"
+    },
+    {
+      "label": "Llegada",
+      "value": "Estación de Niigata, terminal del Jōetsu Shinkansen"
+    },
+    {
+      "label": "Fechas",
+      "value": "Comprobar cierres semanales, festivos y horarios de invierno"
+    }
+  ],
+  "sections": [
+    {
+      "id": "bridge",
+      "kind": "place",
+      "heading": "1. Puente Bandai: entender la ciudad desde el Shinano",
+      "paragraphs": [
+        "El puente Bandai, o Bandai-bashi, cruza el Shinano y sirve como referencia para orientarse en Niigata. El actual es el tercero: se reconstruyó en 1929 y fue declarado Bien Cultural Importante en 2004. Sus seis arcos y el revestimiento de granito convierten una infraestructura cotidiana en una buena introducción al paisaje urbano, sin necesidad de empezar el día dentro de un museo.",
+        "Combina dos maneras de observarlo: cruzar por la zona peatonal y bajar a los paseos de la ribera para mirar el perfil completo. Desde el tablero se entiende su función de enlace; desde la orilla se reconocen los arcos y la relación con el río. La oficina turística indica una caminata orientativa de unos quince minutos desde la salida Bandai de la estación, pero sumá tu tiempo real para salir del edificio y orientarte.",
+        "La historia del puente incluye su supervivencia al terremoto de Niigata de 1964. Ese dato ayuda a entender su importancia local, pero no es una garantía sobre las condiciones de circulación del día. Seguí la señalización y no invadas las zonas de tráfico para fotografiarlo. Con viento, lluvia o superficies resbaladizas, reducí el paseo y utilizá la vista de la ribera que puedas alcanzar con comodidad."
+      ],
+      "sourceIds": [
+        "d29-ni-bridge",
+        "d29-ni-feature"
+      ],
+      "imageId": "d29-ni-bridge-photo"
+    },
+    {
+      "id": "museum",
+      "kind": "place",
+      "heading": "2. Minatopia: agua, puerto y memoria urbana",
+      "paragraphs": [
+        "El Museo de Historia de Niigata, conocido como Minatopia, se inauguró en marzo de 2004 junto al Shinano. Su tema es la relación de la población con el agua: un enfoque que permite comprender por qué el río y el puerto aparecen continuamente al recorrer la ciudad. Es una visita apropiada para dar contexto al paseo, más allá de coleccionar edificios bonitos en una fotografía.",
+        "La arquitectura también requiere una distinción útil. El edificio principal moderno evoca el diseño del segundo ayuntamiento de Niigata; no es ese ayuntamiento trasladado ni una construcción antigua conservada sin cambios. El conjunto incluye otros edificios históricos, entre ellos la antigua aduana. Observá cómo dialogan el museo, la ribera y las construcciones del recinto, sin dar por hecho que cada interior tenga el mismo horario o acceso.",
+        "La oficina turística publica apertura regular desde las 9:30, hasta las 18:00 en la temporada amplia y hasta las 17:00 de octubre a marzo. Enumera cierres los lunes, después de festivos, en Año Nuevo y por otros trabajos. Como las excepciones importan, comprobá el día concreto antes de ir; no anunciamos una entrada ni una exposición temporal que no se haya confirmado. El autobús turístico circular incluye una parada de Minatopia en su itinerario urbano."
+      ],
+      "sourceIds": [
+        "d29-ni-museum",
+        "d29-ni-loop",
+        "d29-ni-feature"
+      ],
+      "imageId": "d29-ni-museum-photo"
+    },
+    {
+      "id": "saito",
+      "kind": "place",
+      "heading": "3. Villa Saitō: una casa abierta al jardín",
+      "paragraphs": [
+        "La antigua Villa Saitō fue construida en 1918 por la cuarta generación de la familia, vinculada al comercio y al transporte marítimo. Sus espacios abiertos y el jardín que aprovecha la topografía de dunas explican una forma de recibir y mostrar prosperidad en el Niigata moderno. La conservación de la propiedad también tiene una historia ciudadana: una campaña de protección precedió a su adquisición municipal en 2009.",
+        "La visita invita a alternar la mirada entre los interiores y el jardín, en lugar de recorrer habitaciones sin detenerse. El diseño utiliza pendientes, piedras, pinos, arces y agua para sugerir un paisaje más amplio. No conviene prometer el mismo aspecto durante todo el año: el operador comunica protecciones de invierno y ajustes en los espacios interiores. La fotografía de esta guía muestra la entrada, no una confirmación de flores, follaje o circulación libre por todos los senderos.",
+        "El operador publica entrada general de 300 yenes para adultos y 100 para escolares de primaria y secundaria básica. El horario regular es de 9:30 a 18:00 entre abril y septiembre y hasta las 17:00 de octubre a marzo; pide entrar al menos media hora antes del cierre. Cierra los lunes con excepciones ligadas a festivos y del 28 de diciembre al 3 de enero. Para fotografías personales, seguí las reglas: no se permiten libremente trípodes, palos de selfi, vídeo ni sesiones comerciales; respetá las indicaciones y el recorrido autorizado."
+      ],
+      "sourceIds": [
+        "d29-ni-saito",
+        "d29-ni-saito-history",
+        "d29-ni-saito-garden",
+        "d29-ni-saito-photo"
+      ],
+      "imageId": "d29-ni-saito-photo"
+    },
+    {
+      "id": "park",
+      "kind": "place",
+      "heading": "4. Parque Hakusan: una pausa con paisaje y memoria",
+      "paragraphs": [
+        "El parque Hakusan introduce otra escala de jardín: la de un espacio público con estanques, pequeñas elevaciones, árboles y senderos de paseo. La oficina turística lo sitúa entre los primeros parques públicos abiertos en Japón. Su interés es ver cómo se compone el paisaje y cómo lo usa la ciudad, sin confundirlo con un jardín privado de acceso idéntico al de las villas.",
+        "La vegetación cambia con las estaciones. Las fuentes mencionan cerezos en primavera, lotos en verano, colores otoñales y paisaje invernal; estas referencias no fijan una fecha de floración ni garantizan nieve. Elegí el paseo por lo que realmente puedas observar durante tu visita. Las zonas de juego permiten introducir una pausa familiar, mientras que los estanques y los árboles ofrecen otra forma de mirar el vínculo local con el agua.",
+        "En el parque está Enkinkan, construido con una parte trasladada de la antigua residencia principal de los Saitō. Es importante no confundir ese origen con la Villa Saitō de 1918: son espacios distintos. Aquí lo mencionamos como contexto del conjunto, no como una entrada interior incluida. Para llegar, la información turística señala la estación Hakusan de la línea JR Echigo y autobuses locales; elegí la opción que encaje con el resto de tu jornada, sin asumir que todos los servicios salen de la estación central."
+      ],
+      "sourceIds": [
+        "d29-ni-park",
+        "d29-ni-saito-history"
+      ],
+      "imageId": "d29-ni-park-photo"
+    },
+    {
+      "id": "northern",
+      "kind": "place",
+      "heading": "5. Museo de la Cultura del Norte: la finca Itō fuera del centro",
+      "paragraphs": [
+        "El Museo de la Cultura del Norte, también llamado Northern Culture Museum, ocupa la antigua finca de la familia Itō en Sōmi, distrito de Kōnan. No es su anexo del centro de Niigata. La diferencia de ubicación es decisiva: esta visita amplía el recorrido hacia la historia de los grandes propietarios agrícolas y necesita transporte separado del paseo urbano.",
+        "La información de la prefectura describe unas tres hectáreas con casa principal, gran sala de tatami, espacios para el té, almacenes, jardín con estanque y colecciones familiares. El conjunto permite relacionar la arquitectura doméstica con la concentración de riqueza y la recepción de invitados. Observá las transiciones entre las salas y el jardín; la foto documental muestra esta relación desde el borde de la casa, sin convertir una imagen antigua en prueba de las condiciones presentes.",
+        "La oficina turística publica una tarifa regular de 800 yenes para adultos y apertura de 9:00 a 17:00 de abril a noviembre, reducida hasta las 16:30 de diciembre a marzo. Tratá estos datos como referencia publicada y confirmá excepciones antes de desplazarte. Las glicinas de finales de abril y comienzos de mayo y los colores de noviembre corresponden a temporadas distintas; no prometemos iluminación ni flores en invierno. Planificá también el regreso: el circuito turístico del centro no debe confundirse con un servicio a esta finca suburbana."
+      ],
+      "sourceIds": [
+        "d29-ni-northern-guide",
+        "d29-ni-feature"
+      ],
+      "imageId": "d29-ni-northern-photo"
+    },
+    {
+      "id": "transport",
+      "kind": "practical",
+      "heading": "Cómo llegar y moverse sin mezclar recorridos",
+      "paragraphs": [
+        "La estación de Niigata es terminal del Jōetsu Shinkansen y un punto lógico para empezar a orientarse. Consultá horarios ferroviarios y reservas para tu fecha; esta guía no fija un tiempo de viaje desde Tokio ni presupone que un abono cubra cualquier tren. Desde allí, separá el área del puente y el centro histórico de la visita a Sōmi. Un mismo nombre de ciudad no implica que todas las atracciones queden a distancia peatonal.",
+        "El itinerario oficial describe un autobús turístico circular desde la terminal de autobuses de la estación y un pase adulto de un día de 500 yenes. Puede ayudar a enlazar visitas urbanas, pero revisá sentido, paradas y último servicio. No lo presentamos como transporte hasta el Museo de la Cultura del Norte ni como entrada a todos los museos. Si elegís taxi o vehículo para la finca Itō, calculá el regreso y cualquier espera antes de contratar."
+      ],
+      "sourceIds": [
+        "d29-ni-loop",
+        "d29-ni-feature",
+        "d29-ni-northern-guide"
+      ]
+    },
+    {
+      "id": "calendar",
+      "kind": "practical",
+      "heading": "Calendario, presupuesto y necesidades de acceso",
+      "paragraphs": [
+        "La primera comprobación del viaje debería ser el calendario de los interiores. La Villa Saitō tiene un cierre navideño definido del 28 de diciembre al 3 de enero; Minatopia publica cierres de Año Nuevo y otras excepciones, sin que esta guía extienda automáticamente las mismas fechas a todos los recintos. Un puente y un parque ofrecen alternativas de paseo, siempre sujetas al tiempo y a las indicaciones locales.",
+        "Diferenciá entrada, transporte y servicios opcionales. Las tarifas de referencia de la Villa Saitō y la finca Itō no forman un billete combinado. Para movilidad reducida o necesidades concretas, comprobá pendientes, pavimentos, escalones y zonas habilitadas con cada recinto. Ver un jardín en una foto no acredita un recorrido sin barreras. Para comparar otras visitas culturales en Japón, las guías relacionadas de Toyama, Nagano y Kanazawa aportan opciones distintas, no excursiones breves garantizadas desde Niigata."
+      ],
+      "sourceIds": [
+        "d29-ni-saito",
+        "d29-ni-loop",
+        "d29-ni-northern-guide"
+      ]
+    },
+    {
+      "id": "season",
+      "kind": "practical",
+      "heading": "Qué cambia entre estaciones",
+      "paragraphs": [
+        "El recorrido funciona mejor cuando aceptás el paisaje de la estación en la que viajás. La nieve puede modificar las superficies, las tareas de protección y el acceso a ciertos espacios; las flores y el follaje requieren otra época. Revisá la previsión y las comunicaciones del operador, y dejá margen para abreviar una ribera o trasladar una visita exterior si las condiciones resultan incómodas.",
+        "Niigata también se presenta a través de su comercio portuario y su cultura agrícola. Las dos residencias de esta selección muestran expresiones distintas de esa riqueza: Saitō en el tejido urbano e Itō en una gran finca. Conocer ambas tiene sentido si te interesa esa comparación y disponés del traslado. Si tu tiempo es corto, priorizá una casa y Minatopia en lugar de atravesar la ciudad con el único objetivo de completar cinco casillas."
+      ],
+      "sourceIds": [
+        "d29-ni-feature",
+        "d29-ni-saito-history",
+        "d29-ni-northern-guide"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Recorrido urbano — Río, museo y antigua villa: Empezá por el puente Bandai y un tramo de ribera. Consultá el calendario de Minatopia y la Villa Saitō antes de enlazarlos mediante paseo y transporte urbano. Hakusan puede ser una pausa exterior; no fuerces tres interiores cuando uno esté cerrado.",
+    "Extensión a Sōmi — La finca Itō con traslado planificado: Dedicá un bloque independiente al Museo de la Cultura del Norte. Confirmá apertura y transporte de ida y vuelta; después elegí una visita urbana pendiente según el tiempo disponible, en lugar de contar con un enlace automático del autobús circular."
+  ],
+  "faq": [
+    {
+      "question": "¿Qué cinco lugares ver en Niigata ciudad?",
+      "answer": "Puente Bandai, Minatopia, Villa Saitō, parque Hakusan y Museo de la Cultura del Norte en Sōmi. Son cinco lugares distintos, con cuatro paradas urbanas y una finca que requiere otro traslado."
+    },
+    {
+      "question": "¿La Villa Saitō abre en Año Nuevo?",
+      "answer": "Su operador publica cierre del 28 de diciembre al 3 de enero. Comprobá además los lunes, las excepciones por festivos y cualquier cierre temporal antes de fijar una visita interior."
+    },
+    {
+      "question": "¿El Museo de la Cultura del Norte está en el centro?",
+      "answer": "La finca principal está en Sōmi, distrito de Kōnan. Existe un anexo urbano distinto, por lo que conviene verificar el nombre y la dirección al organizar el transporte."
+    },
+    {
+      "question": "¿Puedo recorrer los cinco lugares en el autobús circular?",
+      "answer": "El itinerario turístico circular incluye atracciones del centro como Minatopia. No confirma transporte a la finca Itō de Sōmi. Prepará ese desplazamiento por separado."
+    },
+    {
+      "question": "¿Cuándo ver glicinas o colores de otoño?",
+      "answer": "La información turística sitúa las glicinas de la finca Itō hacia finales de abril y comienzos de mayo, y el follaje otoñal en noviembre. El clima cambia cada temporada; una referencia habitual no garantiza la floración o la iluminación en tu fecha."
+    }
+  ],
+  "conclusion": "Niigata se disfruta mejor relacionando el río con los edificios que ayudó a hacer posibles. El puente y Minatopia explican la ciudad portuaria; los jardines y antiguas residencias añaden otra escala. Separar Sōmi del centro y revisar los cierres te permite construir una visita realista, con tiempo para observar, en lugar de un recorrido que solo funciona sobre el papel.",
+  "publishedAt": "2026-12-29T17:29:51.724Z",
+  "updatedAt": "2026-12-29T17:29:51.724Z"
+}

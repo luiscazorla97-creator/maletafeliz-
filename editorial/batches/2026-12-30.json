@@ -2,19 +2,20 @@
   "id": "2026-12-30",
   "timeZone": "America/New_York",
   "createdAt": "2026-12-30T17:05:55.841Z",
-  "status": "reserved-not-generated",
+  "status": "published",
   "topicIds": [
     "siracusa",
     "cincinnati"
   ],
   "requestedCount": 2,
-  "publishedCount": 0,
+  "publishedCount": 2,
   "errors": [],
   "execution": {
     "executionId": "994edadc-2f77-4a07-917b-16a57685a6c5",
-    "status": "active",
-    "heartbeatAt": "2026-12-30T17:05:55.956985+00:00",
-    "leaseUntil": "2026-12-30T23:05:55.956985+00:00"
+    "status": "completed-verified",
+    "heartbeatAt": "2026-12-30T17:59:01.786Z",
+    "leaseUntil": "2026-12-30T17:59:01.786Z",
+    "completedAt": "2026-12-30T17:59:01.786Z"
   },
   "dailyCensus": {
     "date": "2026-12-30",
@@ -22,5 +23,32 @@
     "priorVerifiedUniqueOriginals": 0,
     "authorizedTarget": 2,
     "checkedAllBatchesAndManualReceipts": true
-  }
+  },
+  "publishedTopicIds": [
+    "siracusa",
+    "cincinnati"
+  ],
+  "verifiedTopicCount": 2,
+  "localizedVersionsPublished": 4,
+  "documentaryPhotosPublished": 10,
+  "optimizedPhotoFiles": 50,
+  "citedSourceDocuments": 16,
+  "publishedCommit": "85ef126c27773db62dff0c37ed0d9d1ab36a2332",
+  "publiclyVerifiedAt": "2026-12-30T17:59:01.786Z",
+  "firstPublicationNewYorkDate": "2026-12-30",
+  "publicVerification": "editorial/verification/2026-12-30-publication.json",
+  "publicUrls": {
+    "es": [
+      "https://maletafeliz.com/es/guias/que-ver-ortigia-siracusa-5-lugares/",
+      "https://maletafeliz.com/es/guias/que-ver-en-cincinnati-5-lugares/"
+    ],
+    "en": [
+      "https://maletafeliz.com/en/guides/things-to-do-ortigia-syracuse-5-places/",
+      "https://maletafeliz.com/en/guides/things-to-do-cincinnati-5-places/"
+    ]
+  },
+  "sameDayUniqueVerifiedTopics": [
+    "siracusa",
+    "cincinnati"
+  ]
 }

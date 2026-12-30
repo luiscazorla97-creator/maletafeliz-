@@ -631,3 +631,8 @@ Cagliari y Sacramento: dos originales y cuatro versiones completas, con 16 fuent
 ## Dos guías nuevas verificadas: 2026-12-29 — tanda diaria
 
 Mazatlán y Niigata: dos originales y cuatro versiones completas, con 18 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 311 originales y 622 versiones. Ambos proyectos Cloudflare completaron `9fd74148d96a8c6f1769eed9602e2eb81f7e22c0`. Sitemap: 1330 URLs. Guías completas en HTML: 622. CI: 1439 pruebas (1304 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-29-publication.json`.
+
+
+## Dos guías nuevas verificadas: 2026-12-30 — tanda diaria
+
+Siracusa y Cincinnati: dos originales y cuatro versiones completas, con 16 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 313 originales y 626 versiones. Ambos proyectos Cloudflare completaron `85ef126c27773db62dff0c37ed0d9d1ab36a2332`. Sitemap: 1338 URLs. Guías completas en HTML: 626. CI: 1447 pruebas (1312 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2026-12-30-publication.json`.

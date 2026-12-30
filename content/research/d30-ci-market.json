@@ -1,0 +1,39 @@
+{
+  "id": "d30-ci-market",
+  "url": "https://www.findlaymarket.org/",
+  "title": "Findlay Market operator",
+  "requestedAt": "2026-12-30T17:03:10.610Z",
+  "facts": [
+    {
+      "fact": "Findlay Market is at 1801 Race Street in Over-the-Rhine; it is a working food market with individual merchants, not an all-inclusive restaurant booking.",
+      "location": "Visitor information and market overview"
+    },
+    {
+      "fact": "The operator lists weekday and weekend trading hours and separate farmers market activity; individual business opening and spending vary.",
+      "location": "Visitor information and market overview"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-30T17:03:11.059Z",
+  "finalUrl": "https://www.findlaymarket.org/",
+  "httpStatus": 200,
+  "contentType": "text/html;charset=utf-8",
+  "retryAfter": null,
+  "responseContentSha256": "86742c3a1782e9da0f61bff6c3311f783251b98390596764d4151317c016b581",
+  "contentSha256": "86742c3a1782e9da0f61bff6c3311f783251b98390596764d4151317c016b581",
+  "textSha256": "ebc53fa9925a7e8bc6d56cb3ca1ba19847a65a97d92ce445a83312a9839c51f4",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d30/captures/d30-ci-market.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d30/captures/d30-ci-market.txt",
+  "responseBytes": 201901,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://www.findlaymarket.org/",
+  "readExcerpt": {
+    "text": "1801 Race Street",
+    "location": "Visitor information and market overview"
+  },
+  "reviewer": "Codex /root — relevant official text actually read and localized",
+  "reviewedAt": "2026-12-30T17:14:39.415069+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Facts and short excerpt; full sanitized response retained privately."
+}

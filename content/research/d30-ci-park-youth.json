@@ -1,0 +1,43 @@
+{
+  "id": "d30-ci-park-youth",
+  "url": "https://www.cincinnati-oh.gov/cincyparks/news/new-park-hours-for-minors-under-18/",
+  "title": "City parks current rules for minors",
+  "requestedAt": "2026-12-30T17:06:07.003Z",
+  "facts": [
+    {
+      "fact": "The city publishes a general 11 p.m.–6 a.m. closure for Smale and Washington parks, subject to authorized exceptions.",
+      "location": "Published park closure and minor supervision rules"
+    },
+    {
+      "fact": "For Smale and Washington, unaccompanied under-18s have a 9 p.m.–6 a.m. restriction; accompanying parent, guardian or supervising adult and supervised official activity exceptions are distinguished.",
+      "location": "Published park closure and minor supervision rules"
+    },
+    {
+      "fact": "The park board may close parts of parks for maintenance, health or safety; no unconditional access guarantee.",
+      "location": "Published park closure and minor supervision rules"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-30T17:06:07.760Z",
+  "finalUrl": "https://www.cincinnati-oh.gov/cincyparks/news/new-park-hours-for-minors-under-18/",
+  "httpStatus": 200,
+  "contentType": "text/html;charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "d46a440e2862fe07b199297fbe0e91896461c61821de49203eb60fb641d1b516",
+  "contentSha256": "d46a440e2862fe07b199297fbe0e91896461c61821de49203eb60fb641d1b516",
+  "textSha256": "2107008bc86c0662581f5b8ab1d83645ae66041aff1057279d32983f41d0b2f2",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d30/captures/d30-ci-park-youth.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d30/captures/d30-ci-park-youth.txt",
+  "responseBytes": 59760,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://www.cincinnati-oh.gov/cincyparks/news/new-park-hours-for-minors-under-18/",
+  "readExcerpt": {
+    "text": "This restriction does not apply to any minor who is attending an official activity",
+    "location": "Published park closure and minor supervision rules"
+  },
+  "reviewer": "Codex /root — relevant official text actually read and localized",
+  "reviewedAt": "2026-12-30T17:14:39.424909+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Facts and short excerpt; full sanitized response retained privately."
+}

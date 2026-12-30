@@ -1,0 +1,43 @@
+{
+  "id": "d30-ci-museum-visit",
+  "url": "https://www.cincymuseum.org/visit/",
+  "title": "Cincinnati Museum Center plan a visit",
+  "requestedAt": "2026-12-30T17:06:02.191Z",
+  "facts": [
+    {
+      "fact": "Cincinnati Museum Center is at 1301 Western Avenue and lists separate admission options including museum admission, special exhibitions and OMNIMAX.",
+      "location": "Museum hours, location, arriving, accessibility and tickets"
+    },
+    {
+      "fact": "Regular hours are 10 a.m.–5 p.m. daily, with Thanksgiving and Christmas closures and date-specific exceptions; no universal holiday opening promise.",
+      "location": "Museum hours, location, arriving, accessibility and tickets"
+    },
+    {
+      "fact": "The museum page identifies Metro Route 49 from downtown and separately charged parking, plus accessibility and sensory maps. Current schedules and fares must be checked.",
+      "location": "Museum hours, location, arriving, accessibility and tickets"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-30T17:06:02.830Z",
+  "finalUrl": "https://www.cincymuseum.org/visit/",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "5dea144b0a2f4de0b2955150c9ecf0b1964990705229916ed1c179033713cef5",
+  "contentSha256": "5dea144b0a2f4de0b2955150c9ecf0b1964990705229916ed1c179033713cef5",
+  "textSha256": "11d5e480bf2689363533fa90d8e86d75001b92d9bd7da0ba8f217cbc5236cb58",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d30/captures/d30-ci-museum-visit.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d30/captures/d30-ci-museum-visit.txt",
+  "responseBytes": 211080,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://www.cincymuseum.org/visit/",
+  "readExcerpt": {
+    "text": "The Cincinnati Metro Route 49 bus connects downtown to Cincinnati Museum Center.",
+    "location": "Museum hours, location, arriving, accessibility and tickets"
+  },
+  "reviewer": "Codex /root — relevant official text actually read and localized",
+  "reviewedAt": "2026-12-30T17:14:39.411252+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Facts and short excerpt; full sanitized response retained privately."
+}

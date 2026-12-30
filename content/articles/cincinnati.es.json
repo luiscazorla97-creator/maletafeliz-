@@ -1,0 +1,254 @@
+{
+  "id": "cincinnati",
+  "destinationId": "cincinnati",
+  "locale": "es",
+  "intent": "cincinnati-first-visit-five-history-and-culture-places",
+  "status": "published",
+  "title": "Qué ver en Cincinnati: 5 lugares entre historia, mercado y río",
+  "slug": "que-ver-en-cincinnati-5-lugares",
+  "description": "Qué ver en Cincinnati: cinco lugares entre Union Terminal, Findlay Market y el río Ohio, con ruta de dos días, horarios contrastados y consejos prácticos.",
+  "keyword": "qué ver en Cincinnati",
+  "relatedQueries": [
+    "Cincinnati en dos días",
+    "qué visitar en Cincinnati",
+    "Findlay Market y Union Terminal"
+  ],
+  "coverImageId": "d30-ci-terminal-photo",
+  "relatedIds": [
+    "columbus",
+    "pittsburgh",
+    "st-louis"
+  ],
+  "sources": [
+    {
+      "id": "d30-ci-bridge",
+      "url": "https://roeblingbridge.org/",
+      "title": "Roebling Bridge preservation organisation",
+      "accessedAt": "2026-12-30T17:03:12.250Z",
+      "evidenceFile": "content/research/d30-ci-bridge.json"
+    },
+    {
+      "id": "d30-ci-market-history",
+      "url": "https://www.findlaymarket.org/history",
+      "title": "Findlay Market history",
+      "accessedAt": "2026-12-30T17:06:04.205Z",
+      "evidenceFile": "content/research/d30-ci-market-history.json"
+    },
+    {
+      "id": "d30-ci-market-hours",
+      "url": "https://www.findlaymarket.org/hours",
+      "title": "Findlay Market hours",
+      "accessedAt": "2026-12-30T17:06:03.668Z",
+      "evidenceFile": "content/research/d30-ci-market-hours.json"
+    },
+    {
+      "id": "d30-ci-market",
+      "url": "https://www.findlaymarket.org/",
+      "title": "Findlay Market operator",
+      "accessedAt": "2026-12-30T17:03:11.059Z",
+      "evidenceFile": "content/research/d30-ci-market.json"
+    },
+    {
+      "id": "d30-ci-museum-visit",
+      "url": "https://www.cincymuseum.org/visit/",
+      "title": "Cincinnati Museum Center plan a visit",
+      "accessedAt": "2026-12-30T17:06:02.830Z",
+      "evidenceFile": "content/research/d30-ci-museum-visit.json"
+    },
+    {
+      "id": "d30-ci-park-youth",
+      "url": "https://www.cincinnati-oh.gov/cincyparks/news/new-park-hours-for-minors-under-18/",
+      "title": "City parks current rules for minors",
+      "accessedAt": "2026-12-30T17:06:07.760Z",
+      "evidenceFile": "content/research/d30-ci-park-youth.json"
+    },
+    {
+      "id": "d30-ci-smale",
+      "url": "https://www.cincinnati-oh.gov/cincyparks/visit-a-park/find-a-parkfacility/smale-riverfront-park/",
+      "title": "Cincinnati Smale Riverfront Park",
+      "accessedAt": "2026-12-30T17:06:06.998Z",
+      "evidenceFile": "content/research/d30-ci-smale.json"
+    },
+    {
+      "id": "d30-ci-terminal",
+      "url": "https://www.cincymuseum.org/union-terminal/",
+      "title": "Cincinnati Union Terminal history",
+      "accessedAt": "2026-12-30T17:06:03.160Z",
+      "evidenceFile": "content/research/d30-ci-terminal.json"
+    },
+    {
+      "id": "d30-ci-wash-history",
+      "url": "https://washingtonpark.org/history/",
+      "title": "Washington Park — History",
+      "accessedAt": "2026-12-30T17:12:12.761Z",
+      "evidenceFile": "content/research/d30-ci-wash-history.json"
+    },
+    {
+      "id": "d30-ci-wash-rules",
+      "url": "https://washingtonpark.org/park-rules/",
+      "title": "Washington Park — Park Rules",
+      "accessedAt": "2026-12-30T17:12:13.385Z",
+      "evidenceFile": "content/research/d30-ci-wash-rules.json"
+    },
+    {
+      "id": "d30-ci-washington",
+      "url": "https://washingtonpark.org/",
+      "title": "Washington Park — Official park site",
+      "accessedAt": "2026-12-30T17:11:34.329Z",
+      "evidenceFile": "content/research/d30-ci-washington.json"
+    }
+  ],
+  "intro": [
+    "Cincinnati permite combinar historia ferroviaria, un mercado en funcionamiento y espacios públicos junto al río Ohio sin convertir cada parada en una compra de entradas. Para una primera visita, una selección útil incluye Cincinnati Museum Center en Union Terminal, Findlay Market, Washington Park, el puente John A. Roebling y Smale Riverfront Park. Son cinco lugares distintos que ayudan a entender tanto los edificios como la vida cotidiana de la ciudad.",
+    "La mejor forma de organizar esta propuesta es distribuirla en dos días y dejar medio día amplio para el museo si sus colecciones te interesan. No todo queda en un único paseo corto: Union Terminal requiere su propio desplazamiento, mientras que el mercado y Washington Park forman un grupo y el puente y Smale otro. Los tiempos de recorrido son orientativos; elegí el orden definitivo después de comprobar aperturas, clima y transporte."
+  ],
+  "quickFacts": [
+    {
+      "label": "Ubicación",
+      "value": "Cincinnati, Ohio, Estados Unidos; el puente cruza a Covington, Kentucky."
+    },
+    {
+      "label": "Duración orientativa",
+      "value": "Dos días para combinar museos, mercado y ribera sin correr."
+    },
+    {
+      "label": "Grupos para la ruta",
+      "value": "Union Terminal por separado; Over-the-Rhine; puente y parque ribereño."
+    },
+    {
+      "label": "Horario que condiciona",
+      "value": "Findlay Market cierra los lunes y tiene excepciones festivas."
+    },
+    {
+      "label": "Presupuesto",
+      "value": "Entradas y extras del museo, transporte, aparcamiento si corresponde y comida por separado."
+    }
+  ],
+  "sections": [
+    {
+      "id": "terminal",
+      "kind": "place",
+      "heading": "Cincinnati Museum Center y Union Terminal: elegir la visita dentro del edificio",
+      "paragraphs": [
+        "Union Terminal abrió en 1933 y su arquitectura art déco convierte la llegada en parte de la visita. Hoy alberga Cincinnati Museum Center. La información del propio centro destaca la rotonda y los mosaicos de Winold Reiss, además de la restauración terminada en 2018. El edificio no es solo un contenedor anónimo de exposiciones: su pasado ferroviario ayuda a leer la historia de la ciudad.",
+        "Antes de comprar, decidí qué querés ver. El complejo presenta el Cincinnati History Museum, el Museum of Natural History & Science y The Children’s Museum, además de exposiciones especiales y cine OMNIMAX. Quien busque historia de la ciudad puede dar prioridad al primero; una familia puede elegir según la edad y los intereses de los niños. Los productos de entrada son distintos: comprobá las inclusiones antes de añadir actividades que quizá no quepan en el tiempo disponible.",
+        "La sede está en 1301 Western Avenue. El horario habitual publicado es de 10 a 17, con cierres en Acción de Gracias y Navidad y posibles excepciones concretas. La página también identifica el autobús Metro 49 desde el centro y mapas de accesibilidad. Comprobá el servicio del día; ni una fotografía del edificio ni un horario semanal prueban que cada sala o actividad esté disponible."
+      ],
+      "sourceIds": [
+        "d30-ci-terminal",
+        "d30-ci-museum-visit"
+      ],
+      "imageId": "d30-ci-terminal-photo"
+    },
+    {
+      "id": "market",
+      "kind": "place",
+      "heading": "Findlay Market: visitar un mercado vivo en Over-the-Rhine",
+      "paragraphs": [
+        "Findlay Market está en 1801 Race Street. Su historia combina un edificio levantado en 1852 con una apertura que se demoró hasta 1855. Esa diferencia importa: la fecha de construcción y el comienzo de la actividad no son exactamente lo mismo. El operador explica también la estructura de hierro y la incorporación posterior de la torre central.",
+        "El interés para el visitante está en observar cómo la arquitectura sigue sirviendo a la compra de alimentos y a los pequeños comercios. Recorré primero los puestos y después elegí qué comprar o comer según tus preferencias, presupuesto y necesidades alimentarias. No presupongas que todos los vendedores ofrecen la misma carta, aceptan las mismas reservas o mantienen idénticos horarios.",
+        "El horario regular es de martes a viernes de 9 a 18, sábado de 8 a 18 y domingo de 10 a 16; los lunes cierra. El mercado de productores tiene su propio calendario de fin de semana. Para la transición de año consultada, el aviso establece 31 de diciembre de 2026 de 9 a 15 y cierre el 1 de enero de 2027. Estas excepciones prevalecen sobre la tabla semanal: no planifiques la comida del feriado suponiendo que estará abierto."
+      ],
+      "sourceIds": [
+        "d30-ci-market",
+        "d30-ci-market-history",
+        "d30-ci-market-hours"
+      ],
+      "imageId": "d30-ci-market-photo"
+    },
+    {
+      "id": "washington",
+      "kind": "place",
+      "heading": "Washington Park: una pausa para entender el barrio",
+      "paragraphs": [
+        "Washington Park, en 1230 Elm Street, permite pasar de la actividad comercial de Over-the-Rhine a un espacio público de encuentro. La historia del operador sitúa la adquisición municipal en 1855 y la reapertura tras la renovación y ampliación en julio de 2012. Es una parada útil para observar cómo un parque participa en la transformación de un barrio, sin reducirlo a un simple fondo para fotografías.",
+        "La propuesta es descansar y mirar el espacio abierto y sus bordes urbanos. La fotografía documental muestra el césped con Music Hall al fondo: ese edificio ayuda a situar el parque, pero la ruta no presupone una visita interior o una entrada a un espectáculo. La programación cambia y debe consultarse aparte; una imagen de buen tiempo no garantiza fuentes de agua o actividades disponibles en invierno.",
+        "El operador anuncia apertura habitual de 6 a 23. También corresponde revisar la norma municipal específica para menores sin un adulto responsable, que restringe su presencia desde las 21. Las áreas infantiles requieren supervisión y los perros deben ir con correa fuera del espacio habilitado para ellos. Quien solo quiera una pausa puede disfrutar el parque sin incluir consumos de la zona de bebidas ni contratar un evento."
+      ],
+      "sourceIds": [
+        "d30-ci-washington",
+        "d30-ci-wash-history",
+        "d30-ci-wash-rules",
+        "d30-ci-park-youth"
+      ],
+      "imageId": "d30-ci-washington-photo"
+    },
+    {
+      "id": "bridge",
+      "kind": "place",
+      "heading": "Puente John A. Roebling: mirar la ciudad entre Ohio y Kentucky",
+      "paragraphs": [
+        "El puente colgante John A. Roebling conecta Cincinnati con Covington a través del río Ohio. La sociedad dedicada a su conservación sitúa la inauguración oficial el 1 de enero de 1867. Es una referencia para entender la relación de la ciudad con la orilla opuesta, además de un lugar para observar torres, cables y perspectivas sobre el agua.",
+        "No hace falta convertir el cruce completo en una obligación. Si el tiempo es limitado, el clima es incómodo o alguna acera está restringida, se puede priorizar la vista desde la ribera. Cruzar implica entrar en Kentucky y volver a organizar el regreso; evitá asumir que toda la actividad turística termina en la misma orilla o que un taxi o autobús estará esperando al otro lado.",
+        "Los avisos de mantenimiento necesitan una lectura cuidadosa. La sociedad publicó una restricción de la acera este en noviembre de 2026 con una fecha estimada de finalización que ya pasó. Ese dato no confirma por sí solo ni un cierre actual ni una reapertura. Revisá los avisos vigentes y la señalización, usá únicamente la acera habilitada y mantené despejada la circulación. La foto nocturna es de archivo y no constituye una promesa sobre iluminación, acceso o eventos."
+      ],
+      "sourceIds": [
+        "d30-ci-bridge"
+      ],
+      "imageId": "d30-ci-bridge-photo"
+    },
+    {
+      "id": "smale",
+      "kind": "place",
+      "heading": "Smale Riverfront Park: terminar con tiempo junto al río",
+      "paragraphs": [
+        "Smale Riverfront Park permite continuar la lectura del paisaje desde el nivel de la ribera. La página municipal muestra espacios ajardinados, una cascada, un área de juegos y un laberinto. La utilidad de esta parada está en cambiar de ritmo después de los interiores o del mercado: sentarse, caminar por el tramo permitido y observar la relación entre puente, ciudad y río.",
+        "No planifiques el parque como si todas sus instalaciones funcionaran siempre. Los elementos de agua pueden tener condiciones estacionales y las actividades dependen de fechas concretas. En invierno conviene pensar primero en un paseo ajustado al tiempo real y después comprobar qué servicios están disponibles. Si hay zonas cerradas por mantenimiento o seguridad, respetá las barreras y adaptá el recorrido.",
+        "La norma municipal citada establece un cierre general de 23 a 6 para este parque, con excepciones autorizadas. Para menores de 18 años sin padre, tutor u otro adulto responsable, la restricción comienza a las 21, salvo las actividades oficiales supervisadas previstas por la norma. Una familia acompañada no está en la misma situación que un grupo de menores solos. Revisá las reglas publicadas y las indicaciones del lugar antes de organizar una visita nocturna."
+      ],
+      "sourceIds": [
+        "d30-ci-smale",
+        "d30-ci-park-youth"
+      ],
+      "imageId": "d30-ci-smale-photo"
+    },
+    {
+      "id": "planning",
+      "kind": "practical",
+      "heading": "Cómo repartir traslados, entradas y horarios",
+      "paragraphs": [
+        "Organizá el viaje por grupos en lugar de unir cinco puntos con una línea engañosamente corta. Union Terminal tiene una dirección y un acceso propios al oeste del centro; Findlay Market y Washington Park forman el bloque de Over-the-Rhine; el puente y Smale corresponden al río. Compará caminar, transporte público o un traslado contratado según tu alojamiento y el tiempo disponible.",
+        "El Museum Center identifica Metro 49 como conexión desde el centro, pero eso no establece su frecuencia actual ni una tarifa. Revisá la información vigente antes de depender de una salida concreta. Si llevás coche, el aparcamiento del museo se gestiona aparte; no extrapoles una tarifa a todos los estacionamientos de la ciudad ni des por hecho que una entrada incluya el vehículo.",
+        "Para un presupuesto realista, separá museos, exposiciones o películas opcionales, comida, traslados y estacionamiento. En los parques la propuesta es el paseo público; una bebida, un espectáculo reservado o una actividad comercial no forman parte de una supuesta tarifa única. Tampoco se ofrece una cifra diaria cerrada que ignore tus elecciones.",
+        "En temporada festiva, comprobá primero el mercado y después acomodá el resto. También conviene revisar desvíos de calles, condiciones del río y avisos de seguridad si el clima empeora. Para movilidad reducida, consultá los mapas del Museum Center y cada tramo exterior: que dos puntos estén próximos en un mapa no demuestra que el recorrido sea continuo, llano o libre de escalones."
+      ],
+      "sourceIds": [
+        "d30-ci-museum-visit",
+        "d30-ci-market-hours",
+        "d30-ci-wash-rules",
+        "d30-ci-park-youth",
+        "d30-ci-bridge"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Día 1, primera parte: dedicar la mañana y el tiempo adicional necesario al Museum Center. Elegir antes las colecciones o actividades y confirmar qué incluye la entrada. Reservar el traslado como parte de la jornada, sin convertirlo en minutos de visita.",
+    "Día 1, segunda parte: ir a Findlay Market si está abierto y continuar a Washington Park. Si viajás un lunes o el 1 de enero de 2027, mover el mercado a otro día; un cierre publicado no se resuelve cambiando simplemente la hora de llegada.",
+    "Día 2: combinar el puente Roebling con Smale Riverfront Park según el estado de las aceras y el clima. Hacer el cruce solo si está habilitado y encaja con el regreso; mantener un plan de observación desde la ribera como alternativa."
+  ],
+  "faq": [
+    {
+      "question": "¿Se puede ver esta selección en un día?",
+      "answer": "Es posible reducirla a una selección de exteriores, pero una visita con contenido al Museum Center necesita tiempo propio. Dos días permiten combinar el museo con el mercado y la ribera. Si solo tenés uno, elegí entre profundizar en el museo o hacer una ruta principalmente urbana."
+    },
+    {
+      "question": "¿Findlay Market abre todos los días?",
+      "answer": "No. El calendario regular cierra los lunes y hay excepciones festivas. El aviso consultado cierra el 1 de enero de 2027 y reduce el 31 de diciembre de 2026 a 9–15. Para otras fechas, volvé a comprobar la página del operador."
+    },
+    {
+      "question": "¿La entrada al Museum Center incluye todas las actividades?",
+      "answer": "No conviene asumirlo. El centro presenta distintos productos de museos, exhibiciones y OMNIMAX. Revisá el contenido del billete que elijas y añadí aparcamiento u otros extras solo si los necesitás."
+    },
+    {
+      "question": "¿Hay que cruzar el puente para disfrutarlo?",
+      "answer": "No. Observarlo desde la ribera también tiene sentido. Un cruce depende del acceso peatonal habilitado y de tus condiciones de movilidad y tiempo. Una fecha de fin de obra estimada en un aviso antiguo no acredita la situación actual."
+    },
+    {
+      "question": "¿Qué otras ciudades comparar para un viaje por Estados Unidos?",
+      "answer": "Las guías de Columbus, Pittsburgh y St. Louis ayudan a comparar historia urbana, museos y paisajes fluviales. Son opciones para diseñar otra etapa; no se presentan como una excursión inmediata ni se prometen conexiones sin revisar."
+    }
+  ],
+  "conclusion": "Cincinnati resulta más interesante cuando el museo, el mercado y la ribera tienen tiempo propio. Confirmá las excepciones de calendario, elegí entradas con un objetivo y dejá margen para un paseo que se adapte al día real.",
+  "publishedAt": "2026-12-30T17:22:06.359Z",
+  "updatedAt": "2026-12-30T17:22:06.359Z"
+}

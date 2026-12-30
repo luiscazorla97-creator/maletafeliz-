@@ -1,0 +1,39 @@
+{
+  "id": "d30-ci-market-history",
+  "url": "https://www.findlaymarket.org/history",
+  "title": "Findlay Market history",
+  "requestedAt": "2026-12-30T17:06:03.681Z",
+  "facts": [
+    {
+      "fact": "The market building was erected in 1852 but opened in 1855 after construction disputes; do not equate construction with opening.",
+      "location": "A Brief History"
+    },
+    {
+      "fact": "The market uses cast and wrought iron framing; the central masonry tower was added in 1902. The guide treats it as active commerce as well as historic architecture.",
+      "location": "A Brief History"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-30T17:06:04.205Z",
+  "finalUrl": "https://www.findlaymarket.org/history",
+  "httpStatus": 200,
+  "contentType": "text/html;charset=utf-8",
+  "retryAfter": null,
+  "responseContentSha256": "33af8e41bb5b94c0a7d3708ccc232ef51edf81f7f711a73fd25cae0ea9cd9c65",
+  "contentSha256": "33af8e41bb5b94c0a7d3708ccc232ef51edf81f7f711a73fd25cae0ea9cd9c65",
+  "textSha256": "5a054564e2161d53000c18f1791fce06024a32f8aa80b129c7b56b46d7b5a46c",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d30/captures/d30-ci-market-history.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d30/captures/d30-ci-market-history.txt",
+  "responseBytes": 167778,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://www.findlaymarket.org/history",
+  "readExcerpt": {
+    "text": "delayed its opening until 1855.",
+    "location": "A Brief History"
+  },
+  "reviewer": "Codex /root — relevant official text actually read and localized",
+  "reviewedAt": "2026-12-30T17:14:39.419091+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Facts and short excerpt; full sanitized response retained privately."
+}

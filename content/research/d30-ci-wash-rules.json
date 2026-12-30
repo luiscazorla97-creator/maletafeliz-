@@ -1,0 +1,43 @@
+{
+  "id": "d30-ci-wash-rules",
+  "url": "https://washingtonpark.org/park-rules/",
+  "title": "Washington Park — Park Rules",
+  "requestedAt": "2026-12-30T17:12:12.766Z",
+  "facts": [
+    {
+      "fact": "The operator states regular Washington Park opening 6 a.m.–11 p.m., with closures subject to permits and current rules.",
+      "location": "Park Rules and child supervision rules"
+    },
+    {
+      "fact": "Dogs must be leashed outside the dog park, children need responsible adult supervision, and swimming is prohibited; seasonal water-play features should not be treated as open all year.",
+      "location": "Park Rules and child supervision rules"
+    },
+    {
+      "fact": "The operator page links an older rule PDF, so the more specific city notice on unaccompanied minors must also be consulted.",
+      "location": "Park Rules and child supervision rules"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-30T17:12:13.385Z",
+  "finalUrl": "https://washingtonpark.org/park-rules/",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "3d27eb179bd9996e4b12365f25db4598ce0974a94a0c00943f08ee8ef07aea52",
+  "contentSha256": "3d27eb179bd9996e4b12365f25db4598ce0974a94a0c00943f08ee8ef07aea52",
+  "textSha256": "734950f118b7fe53c0869e0e467e56608efce9cd11e8e8c2884400f5c23d37a8",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d30/captures/d30-ci-wash-rules.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d30/captures/d30-ci-wash-rules.txt",
+  "responseBytes": 80350,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://washingtonpark.org/park-rules/",
+  "readExcerpt": {
+    "text": "Children must be supervised by a responsible adult",
+    "location": "Park Rules and child supervision rules"
+  },
+  "reviewer": "Codex /root — relevant official text actually read and localized",
+  "reviewedAt": "2026-12-30T17:14:39.427980+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Facts and short excerpt; full sanitized response retained privately."
+}

@@ -1,0 +1,39 @@
+{
+  "id": "d30-ci-washington",
+  "url": "https://washingtonpark.org/",
+  "title": "Washington Park — Official park site",
+  "requestedAt": "2026-12-30T17:11:33.160Z",
+  "facts": [
+    {
+      "fact": "Washington Park is in Over-the-Rhine at 1230 Elm Street; the operator lists lawns, playground, dog park, water park and seasonal programming.",
+      "location": "Official visitor overview and address"
+    },
+    {
+      "fact": "Current activities are calendar-specific; ordinary park visits need not include a paid drink or a reserved event.",
+      "location": "Official visitor overview and address"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-30T17:11:34.329Z",
+  "finalUrl": "https://washingtonpark.org/",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "e38c334a897c142136030b1831b6acec6b6f57b22452cdb18352669dce97770d",
+  "contentSha256": "e38c334a897c142136030b1831b6acec6b6f57b22452cdb18352669dce97770d",
+  "textSha256": "de8cfac519d7da7ed28c44eb0688b7a081dab86b6e01a7628522ce9662bf8a53",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d30/captures/d30-ci-washington.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d30/captures/d30-ci-washington.txt",
+  "responseBytes": 85685,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://washingtonpark.org/",
+  "readExcerpt": {
+    "text": "1230 Elm Street",
+    "location": "Official visitor overview and address"
+  },
+  "reviewer": "Codex /root — relevant official text actually read and localized",
+  "reviewedAt": "2026-12-30T17:14:39.426124+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Facts and short excerpt; full sanitized response retained privately."
+}

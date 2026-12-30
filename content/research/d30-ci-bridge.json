@@ -1,0 +1,43 @@
+{
+  "id": "d30-ci-bridge",
+  "url": "https://roeblingbridge.org/",
+  "title": "Roebling Bridge preservation organisation",
+  "requestedAt": "2026-12-30T17:03:11.064Z",
+  "facts": [
+    {
+      "fact": "The preservation society identifies the John A. Roebling Suspension Bridge as linking Cincinnati, Ohio and Covington, Kentucky across the Ohio River; official opening 1 January 1867.",
+      "location": "Roebling Bridge Society history and dated maintenance notice"
+    },
+    {
+      "fact": "A notice dated 18 November 2026 describes east-sidewalk closure and west-side pedestrian access with anticipated completion 24 November; that elapsed estimate does not establish present reopening or current closure.",
+      "location": "Roebling Bridge Society history and dated maintenance notice"
+    },
+    {
+      "fact": "The source is the preservation society, not the government bridge owner; current onsite signs and transport notices take precedence.",
+      "location": "Roebling Bridge Society history and dated maintenance notice"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-30T17:03:12.250Z",
+  "finalUrl": "https://roeblingbridge.org/",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=utf-8",
+  "retryAfter": null,
+  "responseContentSha256": "31d4ed84a6c1e7b591f17209020f18541bda94adb8f45ed49d1de9a360c8deff",
+  "contentSha256": "31d4ed84a6c1e7b591f17209020f18541bda94adb8f45ed49d1de9a360c8deff",
+  "textSha256": "ebba00a8a02760c236584291eb4eedd0cd7ebed9715b43f5cc0f34905b693348",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d30/captures/d30-ci-bridge.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d30/captures/d30-ci-bridge.txt",
+  "responseBytes": 138534,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://roeblingbridge.org/",
+  "readExcerpt": {
+    "text": "January 1, 1867",
+    "location": "Roebling Bridge Society history and dated maintenance notice"
+  },
+  "reviewer": "Codex /root — relevant official text actually read and localized",
+  "reviewedAt": "2026-12-30T17:14:39.420300+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Facts and short excerpt; full sanitized response retained privately."
+}

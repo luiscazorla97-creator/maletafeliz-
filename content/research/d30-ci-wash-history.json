@@ -1,0 +1,39 @@
+{
+  "id": "d30-ci-wash-history",
+  "url": "https://washingtonpark.org/history/",
+  "title": "Washington Park — History",
+  "requestedAt": "2026-12-30T17:12:11.790Z",
+  "facts": [
+    {
+      "fact": "The city acquired Washington Park in 1855; redevelopment involved the city, Park Board and 3CDC.",
+      "location": "Renovation and Expansion; The Park Today"
+    },
+    {
+      "fact": "The renovated and expanded park reopened in July 2012; it is a public gathering space in Over-the-Rhine. No visitor-volume claims used.",
+      "location": "Renovation and Expansion; The Park Today"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-30T17:12:12.761Z",
+  "finalUrl": "https://washingtonpark.org/history/",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "6b9e5e5fe1924ac4efd467a0741df83bff596f1bc8f3f1ccadfa0b974b1e6925",
+  "contentSha256": "6b9e5e5fe1924ac4efd467a0741df83bff596f1bc8f3f1ccadfa0b974b1e6925",
+  "textSha256": "3aee82b89ab8b5c0329d60954484ef0bd98848744af7804941abba9a778b6271",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d30/captures/d30-ci-wash-history.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d30/captures/d30-ci-wash-history.txt",
+  "responseBytes": 73391,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://washingtonpark.org/history/",
+  "readExcerpt": {
+    "text": "Washington Park reopened to the public in July 2012.",
+    "location": "Renovation and Expansion; The Park Today"
+  },
+  "reviewer": "Codex /root — relevant official text actually read and localized",
+  "reviewedAt": "2026-12-30T17:14:39.426905+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Facts and short excerpt; full sanitized response retained privately."
+}

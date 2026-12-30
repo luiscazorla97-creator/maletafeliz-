@@ -1,0 +1,39 @@
+{
+  "id": "d30-si-ztl",
+  "url": "https://www.comune.siracusa.it/area_tematica/ztl-zona-a-traffico-limitato",
+  "title": "Comune di Siracusa — ZTL",
+  "requestedAt": "2026-12-30T17:10:21.446Z",
+  "facts": [
+    {
+      "fact": "The municipal ZTL page controls unauthorized vehicle access in Ortigia and publishes schedules and guest transit procedures.",
+      "location": "General information and lodging-guest vehicle permissions"
+    },
+    {
+      "fact": "Connect Pass was activated experimentally on 11 June 2026; accommodation guest permission concerns transit and unloading, not parking. Visitors should contact lodging and check current rules rather than assume booking permits driving.",
+      "location": "General information and lodging-guest vehicle permissions"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-30T17:10:21.845Z",
+  "finalUrl": "https://www.comune.siracusa.it/area_tematica/ztl-zona-a-traffico-limitato",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "cc014af3a4a5043839ed24575e3c03af56c46d1f4ca1f01208cdee4dc3024654",
+  "contentSha256": "cc014af3a4a5043839ed24575e3c03af56c46d1f4ca1f01208cdee4dc3024654",
+  "textSha256": "6531dbaf89316f2172e1abd480351fe15b2e3d32054e269c9859ee2c668fa534",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d30/captures/d30-si-ztl.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d30/captures/d30-si-ztl.txt",
+  "responseBytes": 190154,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://www.comune.siracusa.it/area_tematica/ztl-zona-a-traffico-limitato",
+  "readExcerpt": {
+    "text": "Solo transito:",
+    "location": "General information and lodging-guest vehicle permissions"
+  },
+  "reviewer": "Codex /root — relevant official text actually read and localized",
+  "reviewedAt": "2026-12-30T17:14:39.408104+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Facts and short excerpt; full sanitized response retained privately."
+}

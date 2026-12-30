@@ -1,0 +1,254 @@
+{
+  "id": "cincinnati",
+  "destinationId": "cincinnati",
+  "locale": "en",
+  "intent": "cincinnati-first-visit-five-history-and-culture-places",
+  "status": "published",
+  "title": "5 places to visit in Cincinnati: history, market and riverfront",
+  "slug": "things-to-do-cincinnati-5-places",
+  "description": "Plan five Cincinnati stops around Union Terminal, Findlay Market and the Ohio River, with a two-day itinerary, checked visitor information and practical FAQs.",
+  "keyword": "things to do in Cincinnati",
+  "relatedQueries": [
+    "Cincinnati two day itinerary",
+    "places to visit in Cincinnati",
+    "Findlay Market and Union Terminal"
+  ],
+  "coverImageId": "d30-ci-terminal-photo",
+  "relatedIds": [
+    "columbus",
+    "pittsburgh",
+    "st-louis"
+  ],
+  "sources": [
+    {
+      "id": "d30-ci-bridge",
+      "url": "https://roeblingbridge.org/",
+      "title": "Roebling Bridge preservation organisation",
+      "accessedAt": "2026-12-30T17:03:12.250Z",
+      "evidenceFile": "content/research/d30-ci-bridge.json"
+    },
+    {
+      "id": "d30-ci-market-history",
+      "url": "https://www.findlaymarket.org/history",
+      "title": "Findlay Market history",
+      "accessedAt": "2026-12-30T17:06:04.205Z",
+      "evidenceFile": "content/research/d30-ci-market-history.json"
+    },
+    {
+      "id": "d30-ci-market-hours",
+      "url": "https://www.findlaymarket.org/hours",
+      "title": "Findlay Market hours",
+      "accessedAt": "2026-12-30T17:06:03.668Z",
+      "evidenceFile": "content/research/d30-ci-market-hours.json"
+    },
+    {
+      "id": "d30-ci-market",
+      "url": "https://www.findlaymarket.org/",
+      "title": "Findlay Market operator",
+      "accessedAt": "2026-12-30T17:03:11.059Z",
+      "evidenceFile": "content/research/d30-ci-market.json"
+    },
+    {
+      "id": "d30-ci-museum-visit",
+      "url": "https://www.cincymuseum.org/visit/",
+      "title": "Cincinnati Museum Center plan a visit",
+      "accessedAt": "2026-12-30T17:06:02.830Z",
+      "evidenceFile": "content/research/d30-ci-museum-visit.json"
+    },
+    {
+      "id": "d30-ci-park-youth",
+      "url": "https://www.cincinnati-oh.gov/cincyparks/news/new-park-hours-for-minors-under-18/",
+      "title": "City parks current rules for minors",
+      "accessedAt": "2026-12-30T17:06:07.760Z",
+      "evidenceFile": "content/research/d30-ci-park-youth.json"
+    },
+    {
+      "id": "d30-ci-smale",
+      "url": "https://www.cincinnati-oh.gov/cincyparks/visit-a-park/find-a-parkfacility/smale-riverfront-park/",
+      "title": "Cincinnati Smale Riverfront Park",
+      "accessedAt": "2026-12-30T17:06:06.998Z",
+      "evidenceFile": "content/research/d30-ci-smale.json"
+    },
+    {
+      "id": "d30-ci-terminal",
+      "url": "https://www.cincymuseum.org/union-terminal/",
+      "title": "Cincinnati Union Terminal history",
+      "accessedAt": "2026-12-30T17:06:03.160Z",
+      "evidenceFile": "content/research/d30-ci-terminal.json"
+    },
+    {
+      "id": "d30-ci-wash-history",
+      "url": "https://washingtonpark.org/history/",
+      "title": "Washington Park — History",
+      "accessedAt": "2026-12-30T17:12:12.761Z",
+      "evidenceFile": "content/research/d30-ci-wash-history.json"
+    },
+    {
+      "id": "d30-ci-wash-rules",
+      "url": "https://washingtonpark.org/park-rules/",
+      "title": "Washington Park — Park Rules",
+      "accessedAt": "2026-12-30T17:12:13.385Z",
+      "evidenceFile": "content/research/d30-ci-wash-rules.json"
+    },
+    {
+      "id": "d30-ci-washington",
+      "url": "https://washingtonpark.org/",
+      "title": "Washington Park — Official park site",
+      "accessedAt": "2026-12-30T17:11:34.329Z",
+      "evidenceFile": "content/research/d30-ci-washington.json"
+    }
+  ],
+  "intro": [
+    "Cincinnati combines railway history, a working food market and public spaces beside the Ohio River without requiring an admission purchase at every stop. For a first visit, a useful selection is Cincinnati Museum Center at Union Terminal, Findlay Market, Washington Park, the John A. Roebling Suspension Bridge and Smale Riverfront Park. These five places introduce both the city’s buildings and its everyday public life.",
+    "Spread the selection across two days, allowing a generous half-day or longer for the museum if its collections interest you. The stops do not form one short continuous walk: Union Terminal needs its own journey, the market and Washington Park make one group, and the bridge and Smale make another. Suggested durations are planning estimates. Decide the final order after checking opening arrangements, transport and the weather."
+  ],
+  "quickFacts": [
+    {
+      "label": "Location",
+      "value": "Cincinnati, Ohio, United States; the bridge crosses to Covington, Kentucky."
+    },
+    {
+      "label": "Suggested duration",
+      "value": "Two days to combine museums, market and riverfront at a comfortable pace."
+    },
+    {
+      "label": "Route groups",
+      "value": "Union Terminal separately; Over-the-Rhine; bridge and riverside park."
+    },
+    {
+      "label": "Key opening constraint",
+      "value": "Findlay Market closes Mondays and has holiday exceptions."
+    },
+    {
+      "label": "Budget structure",
+      "value": "Museum admission and optional extras, transport, any parking and food separately."
+    }
+  ],
+  "sections": [
+    {
+      "id": "terminal",
+      "kind": "place",
+      "heading": "Cincinnati Museum Center and Union Terminal: choose your visit within the landmark",
+      "paragraphs": [
+        "Union Terminal opened in 1933, and its Art Deco architecture makes arrival part of the experience. Today it houses Cincinnati Museum Center. The centre’s own information highlights the rotunda and Winold Reiss mosaics, as well as the restoration completed in 2018. The building is more than an anonymous container for exhibitions: its railway past provides a way into the city’s history.",
+        "Decide what you want to see before buying. The complex lists Cincinnati History Museum, the Museum of Natural History & Science and The Children’s Museum, alongside special exhibitions and an OMNIMAX theatre. Visitors interested in the city’s past can prioritize the first; families can choose according to children’s ages and interests. Admission products differ, so review the inclusions before adding activities that may not fit into the available time.",
+        "The address is 1301 Western Avenue. Regular published hours are 10 a.m.–5 p.m., with Thanksgiving and Christmas closures and possible date-specific exceptions. The visitor page also identifies Metro Route 49 from downtown and provides accessibility maps. Check the day’s service and arrangements. Neither a photograph of the building nor its weekly hours proves that every room or activity will be available."
+      ],
+      "sourceIds": [
+        "d30-ci-terminal",
+        "d30-ci-museum-visit"
+      ],
+      "imageId": "d30-ci-terminal-photo"
+    },
+    {
+      "id": "market",
+      "kind": "place",
+      "heading": "Findlay Market: experience a working market in Over-the-Rhine",
+      "paragraphs": [
+        "Findlay Market stands at 1801 Race Street. Its history distinguishes a building erected in 1852 from an opening delayed until 1855. That distinction matters: construction and the start of trading were not the same event. The operator also explains the iron framing and the later addition of the central tower.",
+        "For visitors, the interest lies in seeing historic architecture continue to support food shopping and individual businesses. Explore the stalls before choosing what to buy or eat according to your preferences, budget and dietary requirements. Do not assume that every vendor serves the same menu, takes the same bookings or keeps identical hours.",
+        "Regular hours are Tuesday–Friday 9 a.m.–6 p.m., Saturday 8 a.m.–6 p.m. and Sunday 10 a.m.–4 p.m.; the market closes Mondays. The farmers market has its own weekend timetable. For the New Year period checked, the notice lists December 31, 2026 as 9 a.m.–3 p.m. and January 1, 2027 as closed. Those exceptions override the weekly table, so do not depend on the market for a holiday meal without checking."
+      ],
+      "sourceIds": [
+        "d30-ci-market",
+        "d30-ci-market-history",
+        "d30-ci-market-hours"
+      ],
+      "imageId": "d30-ci-market-photo"
+    },
+    {
+      "id": "washington",
+      "kind": "place",
+      "heading": "Washington Park: pause and read the neighbourhood",
+      "paragraphs": [
+        "Washington Park, at 1230 Elm Street, shifts the visit from Over-the-Rhine’s commercial activity to a public gathering space. The operator’s history places municipal acquisition in 1855 and reopening after renovation and expansion in July 2012. It is a useful place to consider how a park contributes to neighbourhood change rather than treating it only as a photograph background.",
+        "The suggestion here is to rest and observe the open space and surrounding streetscape. The documentary photograph shows the lawn with Music Hall in the background: the building helps locate the park, but this route assumes no interior visit or performance ticket. Programming changes and needs a separate check. A fine-weather photograph does not establish that water features or particular activities operate in winter.",
+        "The operator lists regular opening from 6 a.m.–11 p.m. Also consult the specific municipal rule restricting unaccompanied under-18s from 9 p.m. Children’s areas require responsible adult supervision, and dogs must be leashed outside the designated dog park. Visitors wanting a simple break can enjoy the public space without including drinks from the Porch or booking an event."
+      ],
+      "sourceIds": [
+        "d30-ci-washington",
+        "d30-ci-wash-history",
+        "d30-ci-wash-rules",
+        "d30-ci-park-youth"
+      ],
+      "imageId": "d30-ci-washington-photo"
+    },
+    {
+      "id": "bridge",
+      "kind": "place",
+      "heading": "John A. Roebling Suspension Bridge: see the city between Ohio and Kentucky",
+      "paragraphs": [
+        "The John A. Roebling Suspension Bridge links Cincinnati with Covington across the Ohio River. The society dedicated to its preservation gives the official opening as January 1, 1867. It is a landmark for understanding the city’s relationship with the opposite bank, as well as a place to observe towers, cables and perspectives over the water.",
+        "A complete crossing is optional. If time is short, the weather is uncomfortable or a sidewalk is restricted, concentrate on the view from the riverbank. Crossing means entering Kentucky and organizing a return journey. Avoid assuming that every visitor activity ends on the same bank or that a taxi or bus will be waiting on the other side.",
+        "Maintenance notices need careful reading. The society published an east-sidewalk restriction in November 2026 with an estimated completion date that has already passed. That estimate alone establishes neither a current closure nor a reopening. Review current notices and signs, use only the available pedestrian route and keep circulation clear. The night photograph is an archive image, not a promise about lighting, access or events during your visit."
+      ],
+      "sourceIds": [
+        "d30-ci-bridge"
+      ],
+      "imageId": "d30-ci-bridge-photo"
+    },
+    {
+      "id": "smale",
+      "kind": "place",
+      "heading": "Smale Riverfront Park: leave time beside the water",
+      "paragraphs": [
+        "Smale Riverfront Park continues the city view from riverbank level. The municipal page shows landscaped space, a cascading waterfall, a playground and a labyrinth. The value of this stop is the change of pace after interiors or market browsing: sit down, walk along the permitted section and observe the relationship between bridge, city and river.",
+        "Do not arrange the day as though every park feature operates constantly. Water installations can have seasonal arrangements, and activities depend on particular dates. In winter, plan first for a walk suited to the actual conditions, then check which facilities are available. Respect maintenance or safety barriers and adapt the route when parts are closed.",
+        "The cited city rule sets a general closure from 11 p.m.–6 a.m., with authorized exceptions. For under-18s without a parent, guardian or other responsible adult, restrictions begin at 9 p.m., apart from the supervised official activities specified in the rule. An accompanied family is not in the same position as a group of minors on their own. Review published rules and onsite instructions before arranging an evening visit."
+      ],
+      "sourceIds": [
+        "d30-ci-smale",
+        "d30-ci-park-youth"
+      ],
+      "imageId": "d30-ci-smale-photo"
+    },
+    {
+      "id": "planning",
+      "kind": "practical",
+      "heading": "Plan journeys, admission and opening times together",
+      "paragraphs": [
+        "Arrange the trip in groups instead of drawing a misleadingly short line between five pins. Union Terminal has a separate address and approach west of downtown; Findlay Market and Washington Park form the Over-the-Rhine group; the bridge and Smale belong to the riverfront. Compare walking, public transport or a booked ride according to where you stay and how much time you have.",
+        "The Museum Center identifies Metro Route 49 as a downtown connection, but that does not establish its current frequency or fare. Check live information before depending on a particular departure. If you drive, museum parking is handled separately. Do not apply one parking charge to every facility in the city or assume an admission ticket includes the vehicle.",
+        "For a realistic budget, separate museums, optional exhibitions or films, food, journeys and parking. The recommendation at the parks is the public walk; a drink, reserved performance or commercial activity is not part of an imagined all-inclusive price. No fixed daily figure is supplied that would ignore your own choices.",
+        "During holidays, check the market first and arrange other stops around that constraint. Review street diversions, river conditions and safety notices if weather deteriorates. For reduced mobility, consult Museum Center maps and each outdoor section. Two points being close on a map does not prove that the route between them is continuous, level or free of steps."
+      ],
+      "sourceIds": [
+        "d30-ci-museum-visit",
+        "d30-ci-market-hours",
+        "d30-ci-wash-rules",
+        "d30-ci-park-youth",
+        "d30-ci-bridge"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Day 1, first part: devote the morning and any additional time needed to Museum Center. Choose collections or activities beforehand and confirm admission inclusions. Treat the journey there as part of the day rather than counting it as visiting time.",
+    "Day 1, second part: visit Findlay Market when open, then continue to Washington Park. If travelling on a Monday or January 1, 2027, move the market to another day; a published closure cannot be solved by simply changing your arrival hour.",
+    "Day 2: combine Roebling Bridge and Smale Riverfront Park according to sidewalk access and weather. Cross only if a pedestrian route is available and the return fits your plans. Keep a riverbank observation stop as an alternative."
+  ],
+  "faq": [
+    {
+      "question": "Can these five stops fit into one day?",
+      "answer": "You can reduce the selection to mostly exterior observation, but a meaningful Museum Center visit needs time of its own. Two days make it easier to combine the museum with the market and riverfront. With one day, choose between a deeper museum visit and a mainly urban route."
+    },
+    {
+      "question": "Does Findlay Market open every day?",
+      "answer": "No. Regular hours exclude Mondays, and holidays bring exceptions. The checked notice closes January 1, 2027 and shortens December 31, 2026 to 9 a.m.–3 p.m. For other dates, check the operator’s page again."
+    },
+    {
+      "question": "Does Museum Center admission include every activity?",
+      "answer": "Do not assume so. The centre lists different museum, exhibition and OMNIMAX products. Review the inclusions of your selected ticket and add parking or other extras only when needed."
+    },
+    {
+      "question": "Must I cross the bridge to enjoy it?",
+      "answer": "No. Observing it from the riverbank is worthwhile too. A crossing depends on the pedestrian route being available and on your own time and mobility. An estimated end date in an old maintenance notice does not confirm current conditions."
+    },
+    {
+      "question": "Which other US cities could I compare for a longer trip?",
+      "answer": "Our Columbus, Pittsburgh and St. Louis guides offer ways to compare urban history, museums and river landscapes. They are options for another stage of a trip, without being presented as immediate excursions or promising unchecked transport connections."
+    }
+  ],
+  "conclusion": "Cincinnati becomes more rewarding when the museum, market and riverfront each receive time of their own. Confirm holiday exceptions, choose admission with a purpose and leave room for a walk that fits the actual day.",
+  "publishedAt": "2026-12-30T17:22:06.359Z",
+  "updatedAt": "2026-12-30T17:22:06.359Z"
+}

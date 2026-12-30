@@ -1,0 +1,43 @@
+{
+  "id": "d30-ci-market-hours",
+  "url": "https://www.findlaymarket.org/hours",
+  "title": "Findlay Market hours",
+  "requestedAt": "2026-12-30T17:06:03.166Z",
+  "facts": [
+    {
+      "fact": "The normal market schedule is Tuesday–Friday 9 a.m.–6 p.m., Saturday 8 a.m.–6 p.m., Sunday 10 a.m.–4 p.m.; closed Mondays.",
+      "location": "Regular and New Year holiday hours"
+    },
+    {
+      "fact": "The actual holiday notice lists 31 December 2026 9 a.m.–3 p.m. and 1 January 2027 closed; ordinary weekly hours do not override these exceptions.",
+      "location": "Regular and New Year holiday hours"
+    },
+    {
+      "fact": "The farmers market is separately listed for Saturday and Sunday in the Farm Shed.",
+      "location": "Regular and New Year holiday hours"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-30T17:06:03.668Z",
+  "finalUrl": "https://www.findlaymarket.org/hours",
+  "httpStatus": 200,
+  "contentType": "text/html;charset=utf-8",
+  "retryAfter": null,
+  "responseContentSha256": "cbfc5a05f1de2070ebb48cffd5f87f5b8ca434183694a05fa9125a34202db81a",
+  "contentSha256": "cbfc5a05f1de2070ebb48cffd5f87f5b8ca434183694a05fa9125a34202db81a",
+  "textSha256": "42a3d3784298ad63fee74fb23f4bbb0571e414b7bf1ba97475eb916ab5fceea7",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d30/captures/d30-ci-market-hours.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d30/captures/d30-ci-market-hours.txt",
+  "responseBytes": 145542,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://www.findlaymarket.org/hours",
+  "readExcerpt": {
+    "text": "Friday, January 1, 2027: CLOSED",
+    "location": "Regular and New Year holiday hours"
+  },
+  "reviewer": "Codex /root — relevant official text actually read and localized",
+  "reviewedAt": "2026-12-30T17:14:39.416607+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Facts and short excerpt; full sanitized response retained privately."
+}

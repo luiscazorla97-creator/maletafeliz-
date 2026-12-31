@@ -2,19 +2,20 @@
   "id": "2026-12-31",
   "timeZone": "America/New_York",
   "createdAt": "2026-12-31T17:06:19.344Z",
-  "status": "reserved-not-generated",
+  "status": "published",
   "topicIds": [
     "chihuahua",
     "kochi-japan"
   ],
   "requestedCount": 2,
-  "publishedCount": 0,
+  "publishedCount": 2,
   "errors": [],
   "execution": {
     "executionId": "ab20ee95-e778-4ae8-82f2-65ac7729cdd2",
-    "status": "active",
-    "heartbeatAt": "2026-12-31T17:06:19.386286+00:00",
-    "leaseUntil": "2026-12-31T23:06:19.386286+00:00"
+    "status": "completed-verified",
+    "heartbeatAt": "2026-12-31T18:05:09.218Z",
+    "leaseUntil": "2026-12-31T18:05:09.218Z",
+    "completedAt": "2026-12-31T18:05:09.218Z"
   },
   "dailyCensus": {
     "date": "2026-12-31",
@@ -22,5 +23,32 @@
     "priorVerifiedUniqueOriginals": 0,
     "authorizedTarget": 2,
     "checkedAllBatchesAndManualReceipts": true
-  }
+  },
+  "publishedTopicIds": [
+    "chihuahua",
+    "kochi-japan"
+  ],
+  "verifiedTopicCount": 2,
+  "localizedVersionsPublished": 4,
+  "documentaryPhotosPublished": 10,
+  "optimizedPhotoFiles": 50,
+  "citedSourceDocuments": 16,
+  "publishedCommit": "14b123ae3a5cd56dddb81b0c602189f66040fdc1",
+  "publiclyVerifiedAt": "2026-12-31T18:05:09.218Z",
+  "firstPublicationNewYorkDate": "2026-12-31",
+  "publicVerification": "editorial/verification/2026-12-31-publication.json",
+  "publicUrls": {
+    "es": [
+      "https://maletafeliz.com/es/guias/que-ver-chihuahua-capital-5-lugares/",
+      "https://maletafeliz.com/es/guias/que-ver-kochi-japon-5-lugares/"
+    ],
+    "en": [
+      "https://maletafeliz.com/en/guides/things-to-do-chihuahua-city-5-places/",
+      "https://maletafeliz.com/en/guides/things-to-do-kochi-japan-5-places/"
+    ]
+  },
+  "sameDayUniqueVerifiedTopics": [
+    "chihuahua",
+    "kochi-japan"
+  ]
 }

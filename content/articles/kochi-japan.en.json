@@ -1,0 +1,247 @@
+{
+  "id": "kochi-japan",
+  "destinationId": "kochi-japan",
+  "locale": "en",
+  "intent": "kochi-japan-first-visit-five-castle-garden-coastal-places",
+  "status": "published",
+  "title": "5 places to visit in Kochi, Japan: castle, gardens and coast",
+  "slug": "things-to-do-kochi-japan-5-places",
+  "description": "Explore five places in Kochi, Japan, from the castle and Hirome Market to Godaisan and Katsurahama, with transport advice and checked New Year closures.",
+  "keyword": "things to do in Kochi Japan",
+  "relatedQueries": [
+    "Kochi Japan places to visit",
+    "Kochi Castle and Hirome Market",
+    "Godaisan and Katsurahama itinerary"
+  ],
+  "coverImageId": "d31-ko-castle-photo",
+  "relatedIds": [
+    "takamatsu",
+    "matsuyama",
+    "okayama"
+  ],
+  "sources": [
+    {
+      "id": "d31-ko-castle-visit",
+      "url": "https://kochipark.jp/kochijyo/usage-fee/",
+      "title": "Kochi Castle — admission and opening hours",
+      "accessedAt": "2026-12-31T17:07:08.260Z",
+      "evidenceFile": "content/research/d31-ko-castle-visit.json"
+    },
+    {
+      "id": "d31-ko-castle",
+      "url": "https://kochipark.jp/kochijyo/",
+      "title": "Kochi Castle — official visitor site",
+      "accessedAt": "2026-12-31T17:05:34.683Z",
+      "evidenceFile": "content/research/d31-ko-castle.json"
+    },
+    {
+      "id": "d31-ko-coast",
+      "url": "https://visitkochijapan.com/en/see-and-do/10011",
+      "title": "Kochi official tourism — Katsurahama",
+      "accessedAt": "2026-12-31T17:07:02.928Z",
+      "evidenceFile": "content/research/d31-ko-coast.json"
+    },
+    {
+      "id": "d31-ko-garden-en",
+      "url": "https://www.makino.or.jp/multilingual/?lang=en",
+      "title": "Makino Botanical Garden — official English visitor guide",
+      "accessedAt": "2026-12-31T17:07:04.610Z",
+      "evidenceFile": "content/research/d31-ko-garden-en.json"
+    },
+    {
+      "id": "d31-ko-garden-holiday",
+      "url": "https://www.makino.or.jp/news/detail.php?id=991",
+      "title": "Makino Botanical Garden — year-end closure notice",
+      "accessedAt": "2026-12-31T17:07:05.520Z",
+      "evidenceFile": "content/research/d31-ko-garden-holiday.json"
+    },
+    {
+      "id": "d31-ko-market-holiday",
+      "url": "https://www.hirome.co.jp/notice.php",
+      "title": "Hirome Market — official year-end and New Year notices",
+      "accessedAt": "2026-12-31T17:12:37.602Z",
+      "evidenceFile": "content/research/d31-ko-market-holiday.json"
+    },
+    {
+      "id": "d31-ko-market-operator",
+      "url": "https://www.hirome.co.jp/",
+      "title": "Hirome Market — official operator",
+      "accessedAt": "2026-12-31T17:09:09.387Z",
+      "evidenceFile": "content/research/d31-ko-market-operator.json"
+    },
+    {
+      "id": "d31-ko-market",
+      "url": "https://visitkochijapan.com/en/see-and-do/10024",
+      "title": "Kochi official tourism — Hirome Market",
+      "accessedAt": "2026-12-31T17:07:02.337Z",
+      "evidenceFile": "content/research/d31-ko-market.json"
+    },
+    {
+      "id": "d31-ko-temple",
+      "url": "https://visitkochijapan.com/en/see-and-do/10056",
+      "title": "Kochi official tourism — Chikurin-ji",
+      "accessedAt": "2026-12-31T17:07:03.498Z",
+      "evidenceFile": "content/research/d31-ko-temple.json"
+    },
+    {
+      "id": "d31-ko-transport",
+      "url": "https://visitkochijapan.com/en/transport",
+      "title": "Kochi official tourism — Transport",
+      "accessedAt": "2026-12-31T17:09:07.947Z",
+      "evidenceFile": "content/research/d31-ko-transport.json"
+    }
+  ],
+  "intro": [
+    "Kochi on Japan’s Shikoku island brings together a historic castle, local food, a pilgrimage temple, a botanical garden and an open Pacific coastline. A coherent first selection is Kochi Castle, Hirome Market, Chikurin-ji, Makino Botanical Garden and Katsurahama. Combining the stops by area and understanding their access arrangements makes the visit easier to enjoy.",
+    "The castle and market form the urban group. The temple and garden stand on Godaisan, while Katsurahama adds a journey towards the coast. Allow two days if you want castle interiors and meaningful time among the plants and temple buildings. Around New Year, the calendar matters: the castle and garden close through January 1, and Hirome Market also closes on that day."
+  ],
+  "quickFacts": [
+    {
+      "label": "Destination",
+      "value": "Kochi City, Kochi Prefecture, Shikoku, Japan."
+    },
+    {
+      "label": "Five stops",
+      "value": "Castle, Hirome Market, Chikurin-ji, Makino Botanical Garden and Katsurahama."
+    },
+    {
+      "label": "Suggested time",
+      "value": "Two days to combine interiors, garden and coast with some flexibility."
+    },
+    {
+      "label": "Transport to consider",
+      "value": "City trams and the MY-YU sightseeing bus; check routes and final departures."
+    },
+    {
+      "label": "Calendar",
+      "value": "Opening times are local; New Year exceptions affect the itinerary."
+    }
+  ],
+  "sections": [
+    {
+      "id": "castle",
+      "kind": "place",
+      "heading": "Kochi Castle: understand the complex before climbing",
+      "paragraphs": [
+        "The castle was built under Yamauchi Kazutoyo in the early seventeenth century. The operator’s history dates the start to 1601 and completion to 1611, but also explains that the 1727 fire destroyed most buildings and reconstruction was completed by 1753. That chronology makes it possible to appreciate a historic complex without confusing its age with the intact survival of every original structure.",
+        "Begin by observing the gates, stone walls and position above the city. Then decide how much time to give the tower interior and other rooms open to visitors. The interest goes beyond reaching a viewpoint: relationships between buildings help explain architecture conceived for defensive and residential purposes.",
+        "The operator publishes regular interior hours of 9 a.m.–5 p.m., with last entry at 4:30 p.m. General admission for adults aged 18 and over is 500 yen; other options and combination tickets exist. The annual December 26–January 1 closure applies to the specified visitor interiors. Check park access separately, and establish any stair limitations before planning the climb."
+      ],
+      "sourceIds": [
+        "d31-ko-castle",
+        "d31-ko-castle-visit"
+      ],
+      "imageId": "d31-ko-castle-photo"
+    },
+    {
+      "id": "market",
+      "kind": "place",
+      "heading": "Hirome Market: choose food and share a table",
+      "paragraphs": [
+        "Hirome Market is in Obiyamachi near the castle and operates as a collection of vendors with shared seating. Its appeal is being able to assemble dishes from different businesses in one meal. The tourism board highlights katsuo no tataki, flame-seared bonito, alongside other local specialties.",
+        "Find somewhere to sit, buy from the shops that interest you and pay for each order at its vendor. Sharing tables with other people is part of how the market works. Keep passages clear and check ingredients if you have allergies or dietary requirements. Payment options vary between businesses, so carrying cash and asking each vendor is more useful than assuming identical card acceptance.",
+        "Entry to the market is free; food, drinks and purchases are separate. The operator’s year-end notice confirms that all shops close on January 1, 2027. It lists venue hours of 10 a.m.–11 p.m. on December 31 and January 2, and 9 a.m.–11 p.m. on January 3, with individual-shop exceptions. Building hours do not guarantee that your preferred vendor will trade that day."
+      ],
+      "sourceIds": [
+        "d31-ko-market",
+        "d31-ko-market-operator",
+        "d31-ko-market-holiday"
+      ],
+      "imageId": "d31-ko-market-photo"
+    },
+    {
+      "id": "temple",
+      "kind": "place",
+      "heading": "Chikurin-ji: a stop on Shikoku’s pilgrimage",
+      "paragraphs": [
+        "Chikurin-ji is temple number 31 on the Shikoku 88 Temple Pilgrimage. Its Godaisan setting changes the atmosphere from the city centre: the approach includes stone steps, vegetation and religious buildings. The five-storey pagoda provides a landmark, but the paths and contemplative spaces also deserve attention.",
+        "Tourism information distinguishes free admission to the main grounds from the garden and treasure hall, which have separate arrangements. Looking at the buildings, allowing time for their setting and respecting people who come to worship gives the visit a clear purpose. Guided experiences and Buddhist practice sessions require specific conditions and should not be confused with ordinary entry.",
+        "The listing gives main hours of 8 a.m.–5 p.m., and 8:30 a.m.–5 p.m. for the garden and treasury. Check current instructions, particularly near closing. MY-YU serves a temple stop. If you need to avoid steps, establish the accessible approach in advance: two places being close on Godaisan does not guarantee an easy route for every visitor."
+      ],
+      "sourceIds": [
+        "d31-ko-temple",
+        "d31-ko-transport"
+      ],
+      "imageId": "d31-ko-temple-photo"
+    },
+    {
+      "id": "garden",
+      "kind": "place",
+      "heading": "Makino Botanical Garden: allow time for plants and research",
+      "paragraphs": [
+        "Makino Botanical Garden opened on Godaisan in April 1958 to honour botanist Makino Tomitaro, a native of the prefecture. Its work combines plant collections, conservation, research and exhibition spaces. It makes a natural continuation from Chikurin-ji, but deserves its own visiting block rather than being treated only as a way between the temple and the bus.",
+        "Use the garden map to select outdoor areas and buildings that interest you, and check which plants are notable on your actual date. Undulating paths and resting areas are part of the experience. The photograph shows a courtyard and buildings within the garden; it is not used to promise a particular flowering display or the weather you will encounter.",
+        "Regular hours are 9 a.m.–5 p.m., with last entry at 4:30 p.m., and ordinary adult admission is 850 yen. Charges may change during special exhibitions, and maintenance closures apply. The notice dated December 20 confirms closure December 27–January 1 and reopening at 9 a.m. on January 2, 2027. The operator warns of possible road and parking congestion on January 2–3, so leave some flexibility."
+      ],
+      "sourceIds": [
+        "d31-ko-garden-en",
+        "d31-ko-garden-holiday"
+      ],
+      "imageId": "d31-ko-garden-photo"
+    },
+    {
+      "id": "coast",
+      "kind": "place",
+      "heading": "Katsurahama: view the Pacific from the shore",
+      "paragraphs": [
+        "Katsurahama introduces the coastal landscape to a Kochi visit. The beach and wooded headland form a setting linked with local songs and stories; official information mentions yosakoi bushi and the statue of Sakamoto Ryoma facing the Pacific. After interiors and gardens, this stop changes the scale and gives you time to observe the coast.",
+        "The swimming prohibition is an essential detail in the tourism listing: strong currents and large waves affect this beach. The recommendation is therefore a landscape walk from permitted areas, respecting barriers, notices and conditions on the day. A photograph of apparently quiet water does not establish that swimming is safe or remove the prohibition.",
+        "MY-YU serves Katsurahama. Check the return departure before spending extra time on photographs or a break, since a coastal visit should not depend on an assumed bus. Businesses and other park venues have separate hours and arrangements. For this selection, the aim is to enjoy the shore; additional admissions require another decision about time, money and access."
+      ],
+      "sourceIds": [
+        "d31-ko-coast",
+        "d31-ko-transport"
+      ],
+      "imageId": "d31-ko-coast-photo"
+    },
+    {
+      "id": "planning",
+      "kind": "practical",
+      "heading": "Organize the route, transport and spending",
+      "paragraphs": [
+        "One day can focus on the castle and market, another on Godaisan and the coast. The tourism board identifies MY-YU as a sightseeing bus starting at JR Kochi Station and connecting places including Makino and Katsurahama. It also describes ticket benefits on trams within the flat-fare area and reductions at certain venues. Check current conditions and timetables before buying.",
+        "Look at exact stops, walking connections and the last departure for each leg. If you prefer a private transfer, compare the cost and pickup point without assuming a fixed fare. Garden and temple visits can reasonably take a substantial part of a day; add Katsurahama only when transport and available time let you enjoy it with a margin.",
+        "As a reference for ordinary adult admissions, castle and garden together cost 1,350 yen using the checked charges of 500 and 850. That is not a full daily budget: transport, meals and optional experiences or other admissions remain separate. Garden admission can rise during special exhibitions, while the temple garden and its experiences have their own conditions.",
+        "For January 1, 2027, do not base the itinerary on entering the castle, Makino or Hirome Market: all three announce closures. The garden explicitly reopens January 2, and the market publishes its hours for that date with vendor exceptions. In other seasons, check maintenance calendars and the forecast, and choose footwear suitable for steps, slopes and outdoor sections."
+      ],
+      "sourceIds": [
+        "d31-ko-castle-visit",
+        "d31-ko-market-holiday",
+        "d31-ko-garden-en",
+        "d31-ko-garden-holiday",
+        "d31-ko-temple",
+        "d31-ko-transport"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Urban day: visit the castle when interior access is available, then continue to Hirome Market for a meal from the open vendors. Allow time for the gates, walls and setting before concentrating on the tower.",
+    "Godaisan and coast day: reach Chikurin-ji, leave a generous block for Makino and continue to Katsurahama only after checking the connection and return. Adapt the order to the bus schedule and your mobility needs.",
+    "At New Year: rearrange interiors around verified openings. January 1 is not a suitable date for completing this entire itinerary as written; the closure information lets you choose another day without paying for unproductive journeys."
+  ],
+  "faq": [
+    {
+      "question": "Is this Kochi in Japan or Kochi in India?",
+      "answer": "This guide covers Kochi on Shikoku island in Kochi Prefecture, Japan. Check the country when searching for hotels, transport and maps, so destinations sharing the same Roman-letter name do not become mixed together."
+    },
+    {
+      "question": "Can all five stops fit into one day?",
+      "answer": "Two days are more realistic for time inside the castle and garden. With one day, choose the urban group or prioritize Godaisan and the coast according to confirmed schedules. There is no need to make five places into a race."
+    },
+    {
+      "question": "Can I swim at Katsurahama?",
+      "answer": "No. Official information prohibits swimming because of strong currents and large waves. This guide recommends a landscape walk in permitted areas, paying attention to notices and actual sea conditions."
+    },
+    {
+      "question": "Do the venues open on January 1, 2027?",
+      "answer": "The castle, Makino Botanical Garden and Hirome Market announce closures that day. Makino confirms reopening at 9 a.m. on January 2; Hirome publishes its calendar with individual-vendor exceptions. Check other entrances and services separately."
+    },
+    {
+      "question": "Where could I continue a trip around Shikoku?",
+      "answer": "Our Takamatsu and Matsuyama guides help compare other island cities; Okayama offers ideas for a stage outside Shikoku. Choose the next leg after checking actual connections, without treating these options as guaranteed short excursions."
+    }
+  ],
+  "conclusion": "Kochi makes sense through a combination of architecture, food, spirituality, botany and coastal scenery. Two groups of visits and a checked calendar turn these five stops into a manageable route with time to notice what distinguishes each place.",
+  "publishedAt": "2026-12-31T17:23:53.644Z",
+  "updatedAt": "2026-12-31T17:23:53.644Z"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "d31-ch-palace-retry",
+  "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=927",
+  "title": "Federal Cultural Information System — Museo Hidalgo in the Government Palace, same-URL retry after transient503",
+  "requestedAt": "2026-12-31T17:09:56.209Z",
+  "facts": [
+    {
+      "fact": "The federal cultural record places MuseoHidalgo on the ground floor of GovernmentPalace near the AltaralaPatria site commemorating MiguelHidalgo’s execution30July1811.",
+      "location": "MuseoHidalgo in GovernmentPalace; sameURL retry after transient503"
+    },
+    {
+      "fact": "The displays interpret MexicanIndependence with dioramas,audiovisuals and representativeobjects. This is not thePanchoVilla/RevolutionMuseum orCasaChihuahua building.",
+      "location": "MuseoHidalgo in GovernmentPalace; sameURL retry after transient503"
+    },
+    {
+      "fact": "The directory listsTuesday–Sunday9–17,Mondayclosed,freeadmission. Statebuilding access/holiday arrangements should be confirmed; no access to every governmentoffice promised.",
+      "location": "MuseoHidalgo in GovernmentPalace; sameURL retry after transient503"
+    },
+    {
+      "fact": "Firstrequest failed503 dueupstreamconnectiontermination withnoRetryAfter. Same exactURL retried once after a multi-minuteinterval,returned200; no alternatehostname,parameters,proxy or accessrestriction bypass.",
+      "location": "MuseoHidalgo in GovernmentPalace; sameURL retry after transient503"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2026-12-31T17:09:57.641Z",
+  "finalUrl": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=927",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "0c6c8c052950654dc6dfd93ded5394386215efccceec21ee36ca880ca11ccd2c",
+  "contentSha256": "0c6c8c052950654dc6dfd93ded5394386215efccceec21ee36ca880ca11ccd2c",
+  "textSha256": "25931162f093e6c3a5b46a7c00ad930b2feb97f15bfa44e15cef3327fb802fca",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d31/captures/d31-ch-palace-retry.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d31/captures/d31-ch-palace-retry.txt",
+  "responseBytes": 42959,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=927",
+  "readExcerpt": {
+    "text": "Martes a domingo de 9 a 17 h",
+    "location": "MuseoHidalgo in GovernmentPalace; sameURL retry after transient503"
+  },
+  "reviewer": "Codex /root — relevant official text actually read and localized",
+  "reviewedAt": "2026-12-31T17:14:41.572906+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Facts and short excerpt; full sanitized response retained privately."
+}

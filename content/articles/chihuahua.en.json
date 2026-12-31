@@ -1,0 +1,213 @@
+{
+  "id": "chihuahua",
+  "destinationId": "chihuahua",
+  "locale": "en",
+  "intent": "chihuahua-city-first-visit-five-history-places",
+  "status": "published",
+  "title": "5 places to visit in Chihuahua City: history and architecture",
+  "slug": "things-to-do-chihuahua-city-5-places",
+  "description": "Explore five historic places in Chihuahua City, from Quinta Gameros to Casa Chihuahua, with a practical route, museum planning and New Year closures.",
+  "keyword": "things to do in Chihuahua City",
+  "relatedQueries": [
+    "Chihuahua City historic places",
+    "Chihuahua City museums",
+    "Quinta Gameros and Casa Chihuahua"
+  ],
+  "coverImageId": "d31-ch-gameros-photo",
+  "relatedIds": [
+    "durango",
+    "saltillo",
+    "mazatlan"
+  ],
+  "sources": [
+    {
+      "id": "d31-ch-casa-history",
+      "url": "https://www.casachihuahua.org.mx/Conocenos/casa_historia_01.php",
+      "title": "Casa Chihuahua — official history",
+      "accessedAt": "2026-12-31T17:07:00.039Z",
+      "evidenceFile": "content/research/d31-ch-casa-history.json"
+    },
+    {
+      "id": "d31-ch-casa-visit",
+      "url": "https://www.casachihuahua.org.mx/Planea/casa_horario_01.php",
+      "title": "Casa Chihuahua — official visitor information",
+      "accessedAt": "2026-12-31T17:07:00.332Z",
+      "evidenceFile": "content/research/d31-ch-casa-visit.json"
+    },
+    {
+      "id": "d31-ch-cathedral",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=catedral&table_id=81",
+      "title": "Federal Cultural Information System — Chihuahua Cathedral",
+      "accessedAt": "2026-12-31T17:07:53.468Z",
+      "evidenceFile": "content/research/d31-ch-cathedral.json"
+    },
+    {
+      "id": "d31-ch-gameros",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=922",
+      "title": "Federal Cultural Information System — Quinta Gameros",
+      "accessedAt": "2026-12-31T17:06:58.982Z",
+      "evidenceFile": "content/research/d31-ch-gameros.json"
+    },
+    {
+      "id": "d31-ch-palace-retry",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=927",
+      "title": "Federal Cultural Information System — Museo Hidalgo in the Government Palace, same-URL retry after transient503",
+      "accessedAt": "2026-12-31T17:09:57.641Z",
+      "evidenceFile": "content/research/d31-ch-palace-retry.json"
+    },
+    {
+      "id": "d31-ch-revolution",
+      "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=926",
+      "title": "Federal Cultural Information System — Historical Museum of the Revolution",
+      "accessedAt": "2026-12-31T17:06:58.460Z",
+      "evidenceFile": "content/research/d31-ch-revolution.json"
+    }
+  ],
+  "intro": [
+    "Chihuahua City has a cultural route that can be read through its buildings. The cathedral introduces the colonial city; Quinta Gameros connects a mining family’s residence with Art Nouveau taste; Casa Chihuahua explains the changing uses of the former Federal Palace. The Government Palace and Quinta Luz complete a selection in which Mexican Independence and the Mexican Revolution belong to different settings.",
+    "These five stops provide a worthwhile first visit within the state capital. Allow two days if you want several museum interiors, and check opening days before arranging the route. The Historical Museum of the Revolution’s midday break and Casa Chihuahua’s year-end exceptions have a greater effect on planning than the precise order in which you take photographs."
+  ],
+  "quickFacts": [
+    {
+      "label": "Location",
+      "value": "Chihuahua City, capital of Chihuahua state, Mexico."
+    },
+    {
+      "label": "Selection",
+      "value": "Cathedral, Quinta Gameros, Casa Chihuahua, Government Palace and Historical Museum of the Revolution."
+    },
+    {
+      "label": "Suggested time",
+      "value": "Two days for a choice of interiors; a shorter visit requires clear priorities."
+    },
+    {
+      "label": "Route structure",
+      "value": "Group the historic centre and allow a separate journey to Quinta Luz."
+    },
+    {
+      "label": "Special dates",
+      "value": "Casa Chihuahua closes at noon on December 31 and remains closed January 1."
+    }
+  ],
+  "sections": [
+    {
+      "id": "cathedral",
+      "kind": "place",
+      "heading": "Chihuahua Cathedral: begin with stonework and the colonial city",
+      "paragraphs": [
+        "Chihuahua Cathedral, dedicated to Our Lady of Regla, stands at Libertad 814 in the centre. The federal Cultural Information System dates the temple’s construction to 1725–1760 and describes a pink-stone Baroque facade decorated with foliage, flowers and fruit. Take time to look at the twin towers and carved entrance before deciding whether to go inside.",
+        "A useful approach is to compare the whole building from the square, then move closer to examine the reliefs. If entry is available, the three-nave interior helps explain its scale. Giving the visit a focus—the facade and the arrangement of the naves—can be more rewarding than trying to turn every object into a checklist.",
+        "The cathedral remains a place of worship. Published Mass and parish-office times do not establish continuous tourist admission. Respect services, dress instructions and any photography restrictions onsite. The statue in front of the cathedral in our photograph belongs to the square’s setting; the archive image does not establish a current event or opening arrangement."
+      ],
+      "sourceIds": [
+        "d31-ch-cathedral"
+      ],
+      "imageId": "d31-ch-cathedral-photo"
+    },
+    {
+      "id": "gameros",
+      "kind": "place",
+      "heading": "Quinta Gameros: look closely at an Art Nouveau residence",
+      "paragraphs": [
+        "Manuel Gameros commissioned this residence in 1907 from Colombian architect Julio Corredor La Torre. The cultural record describes French influence and highlights Art Nouveau furnishings from the Requena collection. Compared with the cathedral, the focus changes to a private early-twentieth-century house and a different expression of wealth, comfort and artistic taste.",
+        "The property served various purposes during the Revolution and was sold to the state government in 1926. Today it belongs to the cultural offering of the Autonomous University of Chihuahua. Observe how the house and furnishings work together while distinguishing the owners’ history from the collection’s provenance. The commissioning date should also be kept separate from the date the museum opened.",
+        "The directory lists regular hours Tuesday–Sunday 11 a.m.–7 p.m. It also states that interior photography is prohibited, a rule to plan around even if you only carry a phone. The photograph accompanying this section is a licensed archive exterior. Confirm holiday exceptions and current admission before organizing the rest of the day around entry."
+      ],
+      "sourceIds": [
+        "d31-ch-gameros"
+      ],
+      "imageId": "d31-ch-gameros-photo"
+    },
+    {
+      "id": "casa",
+      "kind": "place",
+      "heading": "Casa Chihuahua: from Federal Palace to the state’s cultural heritage",
+      "paragraphs": [
+        "Casa Chihuahua occupies the former Federal Palace, also known as the Post Office building, at Libertad 901. Its official history distinguishes the start of construction in 1908, inauguration in September 1910 and the beginning of federal office operations in March 1911. Those dates place the facade within a specific period of the city’s development.",
+        "The cultural centre opened in November 2006 following restoration. Its scope includes Chihuahua’s historic, archaeological, ethnographic, artistic and natural heritage. The cell associated with Miguel Hidalgo belongs to the earlier complex on these grounds: the present federal building came later. Keeping that distinction in mind avoids imagining the independence leader imprisoned in a building constructed almost a century afterwards.",
+        "Use the dedicated current visitor page for entry planning: Tuesday–Sunday 9 a.m.–5 p.m., ticket office closing at 4:30 p.m., closed Mondays. December 24 and 31 close at noon; January 1 is closed. The site lists free admission on Sundays. The bookshop and photographic archive operate under separate arrangements, so their availability does not prove that the entire centre is open."
+      ],
+      "sourceIds": [
+        "d31-ch-casa-history",
+        "d31-ch-casa-visit"
+      ],
+      "imageId": "d31-ch-casa-photo"
+    },
+    {
+      "id": "palace",
+      "kind": "place",
+      "heading": "Government Palace and Museo Hidalgo: place Independence in context",
+      "paragraphs": [
+        "The Government Palace offers another reading of the historic centre. Its ground floor houses Museo Hidalgo, which interprets episodes of Mexican Independence. The federal record connects the museum with the nearby site of Miguel Hidalgo’s execution on July 30, 1811 and the Altar to the Homeland commemorating it.",
+        "This stop links nearby spaces telling different parts of a story: Hidalgo’s imprisonment in the earlier complex and the commemoration of his execution around the palace. Dioramas and audiovisual displays are interpretive tools; an object in a recreated room should not automatically be understood as an original personal possession. That distinction makes the historical visit more informative.",
+        "The Cultural Information System lists free museum admission Tuesday–Sunday 9 a.m.–5 p.m., closed Mondays. This is visitor information for the cultural venue, not authorization to explore every state-government office. Check the available entrance, security arrangements and calendar changes on arrival. Observing the facade can remain part of the urban walk when an interior visit does not fit."
+      ],
+      "sourceIds": [
+        "d31-ch-palace-retry",
+        "d31-ch-casa-history"
+      ],
+      "imageId": "d31-ch-palace-photo"
+    },
+    {
+      "id": "revolution",
+      "kind": "place",
+      "heading": "Historical Museum of the Revolution: understand Quinta Luz",
+      "paragraphs": [
+        "Quinta Luz, at Décima 3010 in Santa Rosa, moves the route into a different period. Francisco Villa acquired the property in 1911, and the house became associated with his family life with Luz Corral. The federal record explains the property’s donation to the defence ministry in 1981 and the opening of the Historical Museum of the Revolution in November 1982.",
+        "The visit includes domestic rooms and objects associated with Villa. One described item is the 1922 Dodge connected with his assassination in Parral in 1923. Preserve that geographical distinction: the vehicle is displayed in Chihuahua City, but the attack happened elsewhere. The family environments complement political history with an everyday scale.",
+        "The midday break matters. The directory lists Tuesday–Saturday 9 a.m.–1 p.m. and 3–7 p.m., with Sundays and holidays 9 a.m.–5 p.m. Contact the venue when travelling on a special date; a general holiday table is not separate confirmation of every holiday. Allow a journey of its own for this stop. The exterior photograph dates from 1992 and is identified as archival, without presenting its facade colours or conditions as current verification."
+      ],
+      "sourceIds": [
+        "d31-ch-revolution"
+      ],
+      "imageId": "d31-ch-revolution-photo"
+    },
+    {
+      "id": "practical",
+      "kind": "practical",
+      "heading": "Combine visits around the actual opening calendar",
+      "paragraphs": [
+        "Choose your priority interiors before fixing the order. The cathedral, Casa Chihuahua and Government Palace form a useful central group. Quinta Gameros deserves time focused on architecture and furnishings, while Quinta Luz needs a separate journey. Compare addresses on a map using your accommodation as the starting point rather than assuming every stop is adjacent.",
+        "Mondays need particular care on a museum itinerary: Casa Chihuahua, Quinta Gameros and Museo Hidalgo publish regular schedules beginning on Tuesday. Casa Chihuahua’s historical narrative retains an older weekly schedule; this guide follows the current dedicated visitor page. Its December 31 noon closure and January 1 closure require a different arrangement at New Year.",
+        "Build a budget from admission, journeys, any parking and meals. Free entry listed for Museo Hidalgo and Casa Chihuahua on Sundays does not make the whole selection free. For other venues, confirm current charges and eligibility for reductions, including any identification you will need to show.",
+        "The route involves walking and standing, and each historic building handles access differently. If you require a step-free visit, ask about the entrance, lift and specific rooms rather than relying on a ramp visible at the facade. Check the forecast before setting out and leave time for a meal between museum groups. A comfortable pace gives you room to notice details instead of spending the day watching the clock."
+      ],
+      "sourceIds": [
+        "d31-ch-gameros",
+        "d31-ch-casa-visit",
+        "d31-ch-palace-retry",
+        "d31-ch-revolution"
+      ]
+    }
+  ],
+  "itinerary": [
+    "Day 1: begin with the cathedral, then devote a generous block to Casa Chihuahua and Museo Hidalgo if their hours and entrances are confirmed. Choose exhibitions that interest you beforehand and leave a meal break.",
+    "Day 2: allow time for Quinta Gameros and arrange the journey to Quinta Luz. When visiting the Historical Museum of the Revolution Tuesday–Saturday, account for its 1–3 p.m. closure before choosing which stop comes first.",
+    "With one day: choose two interiors and complement them with exterior observation. On December 31 and January 1, rearrange the route around Casa Chihuahua’s exceptions rather than trying to compensate for one closed venue by rushing every other stop."
+  ],
+  "faq": [
+    {
+      "question": "Does this guide cover all of Chihuahua state?",
+      "answer": "It focuses on the capital and five buildings and museums. Other landscapes, towns and distances within the state require their own itinerary. Avoid adding long journeys as though they were part of the same urban walk."
+    },
+    {
+      "question": "Are Casa Chihuahua and Government Palace the same building?",
+      "answer": "They are separate stops linked through the history of the earlier complex. Casa Chihuahua occupies the former Federal Palace; Museo Hidalgo is on the ground floor of Government Palace. Check each entrance and opening arrangement separately."
+    },
+    {
+      "question": "Can I photograph the interior of Quinta Gameros?",
+      "answer": "The Cultural Information System states that interior photography is not permitted. Respect the venue’s signs. This guide uses a documentary exterior photograph and does not imply permission for an indoor photography session."
+    },
+    {
+      "question": "What changes at New Year?",
+      "answer": "Casa Chihuahua announces a noon closure on December 31 and closure on January 1. Check specific exceptions at the other venues before buying or travelling. Regular hours do not replace that check."
+    },
+    {
+      "question": "Which Mexican cities could help extend the trip?",
+      "answer": "Our Durango, Saltillo and Mazatlán guides let you compare architecture, urban history and the coast. Use them to choose another stage according to your interests and verified connections; no journey durations or immediate day trips are promised here."
+    }
+  ],
+  "conclusion": "This route introduces Chihuahua City through buildings that changed purpose and stories belonging to different periods. Choose interiors carefully, respect their rules and arrange the visits around the opening times actually available.",
+  "publishedAt": "2026-12-31T17:23:53.644Z",
+  "updatedAt": "2026-12-31T17:23:53.644Z"
+}

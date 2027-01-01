@@ -1,0 +1,255 @@
+{
+  "id": "prato",
+  "destinationId": "prato",
+  "locale": "en",
+  "intent": "prato-first-visit-five-art-textile-and-castle-places",
+  "status": "published",
+  "title": "5 places to visit in Prato: art, textiles and a medieval castle",
+  "slug": "things-to-do-prato-5-places",
+  "description": "Explore five places in Prato, from its cathedral and castle to textile and art museums, with checked tickets, transport and holiday opening details.",
+  "keyword": "things to do in Prato",
+  "relatedQueries": [
+    "places to visit in Prato",
+    "Prato day trip from Florence",
+    "Prato museums and Prato Card"
+  ],
+  "coverImageId": "d32-pr-cathedral-photo",
+  "relatedIds": [
+    "florence",
+    "pisa",
+    "lucca"
+  ],
+  "sources": [
+    {
+      "id": "d32-pr-castle-official",
+      "url": "https://www.pratoturismo.it/en/what/places-to-see/Fortresses/Emperors-Castle/",
+      "title": "Prato tourism: Emperor castle current",
+      "accessedAt": "2027-01-01T17:08:35.660Z",
+      "evidenceFile": "content/research/d32-pr-castle-official.json"
+    },
+    {
+      "id": "d32-pr-cathedral-city",
+      "url": "https://www.pratoturismo.it/en/what/places-to-see/Churches/Cathedral-of-S-Stefano/",
+      "title": "Prato tourism: cathedral",
+      "accessedAt": "2027-01-01T17:07:58.472Z",
+      "evidenceFile": "content/research/d32-pr-cathedral-city.json"
+    },
+    {
+      "id": "d32-pr-itinerary",
+      "url": "https://www.pratoturismo.it/en/what/itineraries/City-break-in-Prato/",
+      "title": "Prato city tourism: city-break route",
+      "accessedAt": "2027-01-01T17:07:03.258Z",
+      "evidenceFile": "content/research/d32-pr-itinerary.json"
+    },
+    {
+      "id": "d32-pr-pecci-history",
+      "url": "https://centropecci.it/il-centro-pecci/",
+      "title": "Centro Pecci: institution and building",
+      "accessedAt": "2027-01-01T17:08:37.438Z",
+      "evidenceFile": "content/research/d32-pr-pecci-history.json"
+    },
+    {
+      "id": "d32-pr-pecci-visit",
+      "url": "https://centropecci.it/visita/",
+      "title": "Centro Pecci: current visit information",
+      "accessedAt": "2027-01-01T17:07:06.312Z",
+      "evidenceFile": "content/research/d32-pr-pecci-visit.json"
+    },
+    {
+      "id": "d32-pr-pret-history",
+      "url": "https://www.palazzopretorio.prato.it/en/explore-the-museum/the-history-of-palazzo-pretorio/",
+      "title": "Palazzo Pretorio: history",
+      "accessedAt": "2027-01-01T17:05:58.129Z",
+      "evidenceFile": "content/research/d32-pr-pret-history.json"
+    },
+    {
+      "id": "d32-pr-pret-visit",
+      "url": "https://www.palazzopretorio.prato.it/en/plan-your-visit/opening-hours-tickets-and-guided-tours/",
+      "title": "Palazzo Pretorio: current visitor information",
+      "accessedAt": "2027-01-01T17:05:56.681Z",
+      "evidenceFile": "content/research/d32-pr-pret-visit.json"
+    },
+    {
+      "id": "d32-pr-textile-site",
+      "url": "https://www.museodeltessuto.it/la-sede/",
+      "title": "Textile museum: former factory building",
+      "accessedAt": "2027-01-01T17:05:16.996Z",
+      "evidenceFile": "content/research/d32-pr-textile-site.json"
+    },
+    {
+      "id": "d32-pr-textile-visit",
+      "url": "https://www.museodeltessuto.it/orari-biglietti-location/",
+      "title": "Textile museum: hours tickets access",
+      "accessedAt": "2027-01-01T17:05:12.785Z",
+      "evidenceFile": "content/research/d32-pr-textile-visit.json"
+    },
+    {
+      "id": "d32-pr-transport",
+      "url": "https://www.pratoturismo.it/en/useful-info/how-to-reach-us/",
+      "title": "Prato city tourism: transport",
+      "accessedAt": "2027-01-01T17:07:04.443Z",
+      "evidenceFile": "content/research/d32-pr-transport.json"
+    }
+  ],
+  "intro": [
+    "For a first visit to Prato, combine Santo Stefano Cathedral, Castello dell’Imperatore, Palazzo Pretorio and the Textile Museum in the historic centre, then set aside a separate part of your trip for Centro Pecci. These five places reveal different sides of the city: religious life, medieval authority, civic collections, industrial work and contemporary creativity. Four fit a walking route; Pecci needs a planned transfer.",
+    "The point is to connect those stories and leave room to look. With a single day from Florence, choose your museum interiors carefully and enjoy the squares between them. With two days available, Pecci can have a proper place of its own. Practical information was checked on January 1, 2027, when special holiday arrangements differ from normal weekly hours and individual museum services follow separate schedules."
+  ],
+  "quickFacts": [
+    {
+      "label": "Location",
+      "value": "Prato, Tuscany, Italy."
+    },
+    {
+      "label": "Route shape",
+      "value": "Four historic-centre visits plus a separate transfer to Pecci."
+    },
+    {
+      "label": "Train arrival",
+      "value": "Check whether your service calls at Prato Centrale or Porta al Serraglio."
+    },
+    {
+      "label": "Admission distinction",
+      "value": "The cathedral nave and castle are listed as free; museums have separate tickets."
+    },
+    {
+      "label": "Calendar",
+      "value": "Weekly closures differ, and holiday notices can change normal hours."
+    }
+  ],
+  "sections": [
+    {
+      "id": "cathedral",
+      "kind": "place",
+      "heading": "1. Santo Stefano Cathedral: read the facade and distinguish the entrances",
+      "paragraphs": [
+        "Start in Piazza del Duomo with a material detail that runs through Prato’s architecture: pale alberese stone alternating with green local serpentine. The present facade was built between 1385 and 1457, in front of an older architectural history. Look beyond the central doorway to the external pulpit associated with Donatello and Michelozzo. Its position helps explain the cathedral’s relationship with the square and public religious ceremonies.",
+        "Inside, the main chapel’s frescoes were painted by Filippo Lippi and his workshop between 1452 and 1465. The stories of Saint Stephen and Saint John the Baptist connect the city’s patron with the patron of nearby Florence. Original pulpit pieces and other works belong to the separate Cathedral Museum visit, so the square, church and museum offer related experiences with different access arrangements.",
+        "City tourism lists cathedral entry as free, while access to the Lippi fresco chapel is included in the Cathedral Museum ticket and follows its timetable. General church opening does not guarantee access to every chapel or museum area. Check the fresco arrangements before planning around them, respect services and avoid assuming that the visible bell tower is open for climbing."
+      ],
+      "sourceIds": [
+        "d32-pr-cathedral-city"
+      ],
+      "imageId": "d32-pr-cathedral-photo"
+    },
+    {
+      "id": "castle",
+      "kind": "place",
+      "heading": "2. Castello dell’Imperatore: a fortress experienced at different levels",
+      "paragraphs": [
+        "In Piazza Santa Maria delle Carceri, the castle introduces a different history from the familiar Tuscan palace. City tourism dates construction to 1237–1248 and attributes it to Frederick II’s architect Riccardo da Lentini. Frederick never came to Prato; his vicar in Tuscany occupied the fortress. It is more accurate to understand the building through imperial authority than to imagine a documented personal residence of the emperor.",
+        "The courtyard, square towers and pale walls make the plan easy to study. The upper walkway provides another perspective on the enclosure and the city, but an internal staircase leads to it. The swallow-tail battlements were restored in 1933, a useful reminder that the present outline combines medieval construction with later work.",
+        "The city lists free admission and Tuesday closure, with ordinary winter hours of 10 a.m.–4 p.m. and summer hours of 10 a.m.–1 p.m. and 4–8 p.m. Treat these as seasonal references and check your actual date. If step-free access matters, ask specifically about the upper route: a general accessibility label does not remove its staircase."
+      ],
+      "sourceIds": [
+        "d32-pr-castle-official"
+      ],
+      "imageId": "d32-pr-castle-photo"
+    },
+    {
+      "id": "pret",
+      "kind": "place",
+      "heading": "3. Palazzo Pretorio: the museum building is part of the collection",
+      "paragraphs": [
+        "Palazzo Pretorio overlooks Piazza del Comune with contrasting brick and pale-stone sections. Before entering, compare its different parts and external staircase. The building’s early civic functions included courts and a prison; it later housed grand-ducal offices. Its changing fabric makes more sense when understood as an institution repeatedly adapted to new uses.",
+        "The collection takes that civic story into art, from late Gothic and Renaissance works through the twentieth century. Historic rooms also deserve attention rather than serving merely as a backdrop. A municipal museum was established here in 1912, and the museum reopened in 2014 after a restoration begun in 1998. Allow a proper visit instead of treating the facade photograph as the whole attraction.",
+        "Published hours are 10:30 a.m.–6:30 p.m., with the ticket office closing at 6 p.m. Tuesday is normally closed except on public holidays. The listed standard ticket for ages 19–65 is €8, with a €2 online booking fee. Audio guides, guided services and group arrangements are separate; groups and schools require reservations. The published Christmas closure is not confirmation of every other holiday’s opening."
+      ],
+      "sourceIds": [
+        "d32-pr-pret-visit",
+        "d32-pr-pret-history",
+        "d32-pr-itinerary"
+      ],
+      "imageId": "d32-pr-pret-photo"
+    },
+    {
+      "id": "textile",
+      "kind": "place",
+      "heading": "4. Textile Museum: understand Prato through its former factory",
+      "paragraphs": [
+        "The Museo del Tessuto occupies part of the former Campolmi textile-finishing factory at Via Puccetti 3. It connects the city’s fabrics with the work that shaped its industrial life. The Lazzerini municipal library occupies another part of the complex; the two names do not describe an interchangeable exhibition entrance. Check the museum entrance on Via Puccetti when planning visits within the complex.",
+        "In 1863, three local entrepreneurs bought the former mill and developed a textile-finishing business. Production ended in 1994. Conservation retained industrial traces, including the boiler room and structural features. Reading the building alongside the textiles makes the experience broader than a quick look at attractive clothes or patterns.",
+        "Normal opening is Tuesday–Thursday 10 a.m.–3 p.m., Friday–Saturday 10 a.m.–7 p.m. and Sunday 3–7 p.m.; Monday is closed. Last admission is half an hour before closing. The listed standard ticket for ages 26–65 is €12 and covers exhibitions and the permanent route. The current holiday notice gives January 1 opening as 3–7 p.m. and January 6 as 10 a.m.–7 p.m. A holiday falling on Friday does not necessarily follow the usual Friday pattern."
+      ],
+      "sourceIds": [
+        "d32-pr-textile-visit",
+        "d32-pr-textile-site"
+      ],
+      "imageId": "d32-pr-textile-photo"
+    },
+    {
+      "id": "pecci",
+      "kind": "place",
+      "heading": "5. Centro Pecci: give contemporary Prato time of its own",
+      "paragraphs": [
+        "Centro per l’arte contemporanea Luigi Pecci takes the route beyond the historic centre and older collections. It has organised contemporary-art exhibitions and activities since 1988; the architectural extension of 2016 added another presence to the site. Give this stop time of its own if you want to explore art of the present and choose between the collection and exhibitions.",
+        "Choose between the collection, current exhibitions and other activities according to your interests. Cinema screenings, library access and educational events have their own arrangements rather than automatically following museum opening. The address is Viale della Repubblica 277. This is a separate transfer, not an adjacent stop to add casually to a castle-area walking loop.",
+        "Ordinary museum hours are Wednesday–Sunday 10 a.m.–7 p.m., with the ticket office closing at 6:30 p.m. Standard admission is listed at €10, reduced admission at €7. January 1, 2027 has special 3–7 p.m. opening; Tuesday, January 5 has an extraordinary 10 a.m.–7 p.m. opening. Sunday guided visits require booking and paid exhibition admission even when the guiding service is free. From Prato Centrale, the operator recommends AT bus 1+ towards Centro Pecci/Repubblica, subject to current service information."
+      ],
+      "sourceIds": [
+        "d32-pr-pecci-visit",
+        "d32-pr-pecci-history"
+      ],
+      "imageId": "d32-pr-pecci-photo"
+    },
+    {
+      "id": "arrival",
+      "kind": "practical",
+      "heading": "Getting there and separating the centre from the Pecci transfer",
+      "paragraphs": [
+        "Municipal tourism places Prato Centrale on the Florence–Bologna and Florence–Viareggio railway lines, with Porta al Serraglio also on the latter. Check the exact station when choosing your train and make a return plan. Services do not all call at every Prato station. No fixed railway fare, frequency or journey time is assumed here.",
+        "The city itinerary confirms that its central sights can be linked on foot and identifies Pecci as the exception. Check bus 1+ with Autolinee Toscane for that transfer. Drivers can approach via the A11’s Prato Est or Prato Ovest exits, but motorway access does not establish permission to drive into every historic street. Use permitted parking and organise the centre as a walking visit."
+      ],
+      "sourceIds": [
+        "d32-pr-transport",
+        "d32-pr-itinerary",
+        "d32-pr-pecci-visit"
+      ]
+    },
+    {
+      "id": "tickets",
+      "kind": "practical",
+      "heading": "Tickets and opening days: decide before buying",
+      "paragraphs": [
+        "For an adult aged 26–65 without concessions, the three standard tickets quoted here—Pretorio, Textile Museum and Pecci—total €30 before online fees, transport or a possible Lippi chapel ticket. Pecci also lists Prato Card 4 at €16 for four museums over four days, covering those three and the Diocesan Museums. Compare current terms, dates and exhibitions before choosing the pass.",
+        "Weekly differences matter. Pretorio and the castle normally close on Tuesday, the Textile Museum closes on Monday, and Pecci normally opens Wednesday–Sunday. The Textile Museum starts in the afternoon on Sunday and closes at 3 p.m. on Wednesday and Thursday. Allocate the shortest opening window first, then arrange the walks. Holiday announcements need individual checking; holding a pass cannot guarantee that a building is open."
+      ],
+      "sourceIds": [
+        "d32-pr-pret-visit",
+        "d32-pr-textile-visit",
+        "d32-pr-pecci-visit",
+        "d32-pr-castle-official"
+      ]
+    }
+  ],
+  "itinerary": [
+    "First day, historic centre: choose the Textile Museum slot according to the weekday, then connect the castle and central squares, visit the cathedral around services and give Palazzo Pretorio another substantial block. If Lippi’s frescoes are your priority, confirm their separate access before fixing the order.",
+    "Second day, contemporary art: allow for the transfer and an unhurried Pecci visit. Check the current exhibitions and return bus. Keep the remaining time available to revisit a collection or continue your trip rather than automatically adding more museums.",
+    "With one day only, prioritise the four central sights and choose how many interiors you want to explore. If Pecci is your main interest, replace a central visit and organise its transfer. The plan follows your interests and actual opening, without promising all five interiors in a few hours."
+  ],
+  "faq": [
+    {
+      "question": "Can I visit Prato from Florence?",
+      "answer": "Yes. Municipal information includes rail services between Florence and Prato. Check your particular train, arrival station and useful return service. A car is unnecessary for a visit concentrated in the historic centre."
+    },
+    {
+      "question": "Are the cathedral and castle free?",
+      "answer": "The city lists free entry to both. Lippi’s fresco chapel is part of a separate paid museum arrangement, while castle access depends on opening and available areas. Free admission does not mean round-the-clock access."
+    },
+    {
+      "question": "Is Prato Card worth considering?",
+      "answer": "It can be useful for several museums: Pecci lists the four-museums-in-four-days option at €16. Check conditions and your dates first. It serves a different purpose from an itinerary spent mainly looking at exteriors."
+    },
+    {
+      "question": "Is Pecci part of the castle-area walking route?",
+      "answer": "The municipal itinerary separates Pecci from the walkable historic-centre sights. Its operator recommends AT bus 1+ from Prato Centrale. Treat the journey as a separate part of your day and verify the current service."
+    },
+    {
+      "question": "Do the sights share New Year’s Day opening?",
+      "answer": "No. The notices consulted announce Textile Museum and Pecci opening from 3–7 p.m. on January 1, 2027. That does not confirm the same hours for Pretorio, the castle, cathedral or future years; check each institution separately."
+    }
+  ],
+  "conclusion": "Prato rewards comparisons: stone and brick, painting and manufacturing, historic squares and contemporary art. Choose interiors that interest you, respect separate access arrangements and give the Pecci transfer time of its own. The related MaletaFeliz guides to Florence, Pisa and Lucca offer further researched options for continuing through Tuscany.",
+  "publishedAt": "2027-01-01T17:24:40.084Z",
+  "updatedAt": "2027-01-01T17:24:40.084Z"
+}

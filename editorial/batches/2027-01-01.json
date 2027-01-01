@@ -2,19 +2,20 @@
   "id": "2027-01-01",
   "timeZone": "America/New_York",
   "createdAt": "2027-01-01T17:03:54.761Z",
-  "status": "reserved-not-generated",
+  "status": "published",
   "topicIds": [
     "prato",
     "milwaukee"
   ],
   "requestedCount": 2,
-  "publishedCount": 0,
+  "publishedCount": 2,
   "errors": [],
   "execution": {
     "executionId": "42eef069-ee94-4f29-aa47-fb08f7e52edf",
-    "status": "active",
-    "heartbeatAt": "2027-01-01T17:03:54.803733+00:00",
-    "leaseUntil": "2027-01-01T23:03:54.803733+00:00"
+    "status": "completed-verified",
+    "heartbeatAt": "2027-01-01T18:07:33.640Z",
+    "leaseUntil": "2027-01-01T18:07:33.640Z",
+    "completedAt": "2027-01-01T18:07:33.640Z"
   },
   "dailyCensus": {
     "date": "2027-01-01",
@@ -22,5 +23,32 @@
     "priorVerifiedUniqueOriginals": 0,
     "authorizedTarget": 2,
     "checkedAllBatchesAndManualReceipts": true
-  }
+  },
+  "publishedTopicIds": [
+    "prato",
+    "milwaukee"
+  ],
+  "verifiedTopicCount": 2,
+  "localizedVersionsPublished": 4,
+  "documentaryPhotosPublished": 10,
+  "optimizedPhotoFiles": 50,
+  "citedSourceDocuments": 17,
+  "publishedCommit": "c2c9533c9ee08466a785587c046d1e77cb929cda",
+  "publiclyVerifiedAt": "2027-01-01T18:07:33.640Z",
+  "firstPublicationNewYorkDate": "2027-01-01",
+  "publicVerification": "editorial/verification/2027-01-01-publication.json",
+  "publicUrls": {
+    "es": [
+      "https://maletafeliz.com/es/guias/que-ver-en-prato-5-lugares/",
+      "https://maletafeliz.com/es/guias/que-ver-en-milwaukee-5-lugares/"
+    ],
+    "en": [
+      "https://maletafeliz.com/en/guides/things-to-do-prato-5-places/",
+      "https://maletafeliz.com/en/guides/things-to-do-milwaukee-5-places/"
+    ]
+  },
+  "sameDayUniqueVerifiedTopics": [
+    "prato",
+    "milwaukee"
+  ]
 }

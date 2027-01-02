@@ -2,19 +2,20 @@
   "id": "2027-01-02",
   "timeZone": "America/New_York",
   "createdAt": "2027-01-02T17:06:37.547Z",
-  "status": "reserved-not-generated",
+  "status": "published",
   "topicIds": [
     "villahermosa",
     "onomichi"
   ],
   "requestedCount": 2,
-  "publishedCount": 0,
+  "publishedCount": 2,
   "errors": [],
   "execution": {
     "executionId": "e2a0faf9-291f-4cd6-a54e-f2afebda9b13",
-    "status": "active",
-    "heartbeatAt": "2027-01-02T17:06:37.586981+00:00",
-    "leaseUntil": "2027-01-02T23:06:37.586981+00:00"
+    "status": "completed-verified",
+    "heartbeatAt": "2027-01-02T17:52:08.817Z",
+    "leaseUntil": "2027-01-02T17:52:08.817Z",
+    "completedAt": "2027-01-02T17:52:08.817Z"
   },
   "dailyCensus": {
     "date": "2027-01-02",
@@ -22,5 +23,32 @@
     "priorVerifiedUniqueOriginals": 0,
     "authorizedTarget": 2,
     "checkedAllBatchesAndManualReceipts": true
-  }
+  },
+  "publishedTopicIds": [
+    "villahermosa",
+    "onomichi"
+  ],
+  "verifiedTopicCount": 2,
+  "localizedVersionsPublished": 4,
+  "documentaryPhotosPublished": 10,
+  "optimizedPhotoFiles": 50,
+  "citedSourceDocuments": 16,
+  "publishedCommit": "975b72b83ceeb7328ff9ef9ce00d7cfc28a86f9b",
+  "publiclyVerifiedAt": "2027-01-02T17:52:08.817Z",
+  "firstPublicationNewYorkDate": "2027-01-02",
+  "publicVerification": "editorial/verification/2027-01-02-publication.json",
+  "publicUrls": {
+    "es": [
+      "https://maletafeliz.com/es/guias/que-ver-en-villahermosa-5-lugares/",
+      "https://maletafeliz.com/es/guias/que-ver-en-onomichi-5-lugares/"
+    ],
+    "en": [
+      "https://maletafeliz.com/en/guides/things-to-do-villahermosa-5-places/",
+      "https://maletafeliz.com/en/guides/things-to-do-onomichi-5-places/"
+    ]
+  },
+  "sameDayUniqueVerifiedTopics": [
+    "villahermosa",
+    "onomichi"
+  ]
 }

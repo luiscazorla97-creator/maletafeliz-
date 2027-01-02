@@ -376,3 +376,8 @@ Chihuahua y Kochi: dos originales y cuatro versiones completas, con 16 fuentes o
 ## Dos guías nuevas verificadas: 2027-01-01 — tanda diaria
 
 Prato y Milwaukee: dos originales y cuatro versiones completas, con 17 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 317 originales y 634 versiones. Ambos proyectos Cloudflare completaron `c2c9533c9ee08466a785587c046d1e77cb929cda`. Sitemap: 1354 URLs. Guías completas en HTML: 634. CI: 1463 pruebas (1328 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2027-01-01-publication.json`.
+
+
+## Dos guías nuevas verificadas: 2027-01-02 — tanda diaria
+
+Villahermosa y Onomichi: dos originales y cuatro versiones completas, con 16 fuentes oficiales y 10 fotos documentales/50 archivos optimizados. Catálogo: 319 originales y 638 versiones. Ambos proyectos Cloudflare completaron `975b72b83ceeb7328ff9ef9ce00d7cfc28a86f9b`. Sitemap: 1362 URLs. Guías completas en HTML: 638. CI: 1471 pruebas (1336 de publicación); navegación pública: 8 recorridos y 14 capturas revisadas. Contenido, fechas, diseño, anuncios, Analytics/consentimiento y programación diaria de dos conservados. No se afirma indexación, demanda, posiciones, ingresos ni autonomía desatendida. Evidencia: `editorial/verification/2027-01-02-publication.json`.

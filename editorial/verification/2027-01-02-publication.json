@@ -1,0 +1,1584 @@
+{
+  "schemaVersion": 1,
+  "status": "publicly-verified",
+  "verifiedAt": "2027-01-02T17:52:08.817Z",
+  "commit": "975b72b83ceeb7328ff9ef9ce00d7cfc28a86f9b",
+  "sourceCommit": "975b72b83ceeb7328ff9ef9ce00d7cfc28a86f9b",
+  "batch": "2027-01-02",
+  "publicationDay": "2027-01-02",
+  "reservationDay": "2027-01-02",
+  "firstPublicationNewYorkDate": "2027-01-02",
+  "timeZone": "America/New_York",
+  "executionId": "e2a0faf9-291f-4cd6-a54e-f2afebda9b13",
+  "originals": 2,
+  "newOriginals": 2,
+  "localizations": 4,
+  "publishedTopicIds": [
+    "villahermosa",
+    "onomichi"
+  ],
+  "priorSameDayUniqueVerifiedOriginals": 0,
+  "sameDayUniqueVerifiedOriginalsAfter": 2,
+  "sameDayUniqueVerifiedTopicIds": [
+    "villahermosa",
+    "onomichi"
+  ],
+  "urls": {
+    "es": [
+      "https://maletafeliz.com/es/guias/que-ver-en-villahermosa-5-lugares/",
+      "https://maletafeliz.com/es/guias/que-ver-en-onomichi-5-lugares/"
+    ],
+    "en": [
+      "https://maletafeliz.com/en/guides/things-to-do-villahermosa-5-places/",
+      "https://maletafeliz.com/en/guides/things-to-do-onomichi-5-places/"
+    ]
+  },
+  "globalOriginals": 319,
+  "globalLocalizations": 638,
+  "globalPhotos": 1412,
+  "globalCitedSourceRecords": 1907,
+  "photos": 10,
+  "optimizedPhotoFiles": 50,
+  "citedSourceDocuments": 16,
+  "coverage": {
+    "countries": [
+      {
+        "countryId": "it",
+        "publishedOriginals": 49,
+        "localizedVersions": 98,
+        "targetOriginals": 30,
+        "missingOriginals": 0,
+        "excessOriginals": 19,
+        "articleIds": [
+          "amalfi-coast",
+          "arezzo",
+          "assisi",
+          "bergamo",
+          "bologna",
+          "brescia",
+          "cagliari",
+          "christmas-florence",
+          "christmas-milan",
+          "christmas-naples",
+          "christmas-rome",
+          "christmas-turin",
+          "christmas-venice",
+          "christmas-verona",
+          "cremona",
+          "ferrara",
+          "florence",
+          "florence-uffizi",
+          "genoa",
+          "gubbio",
+          "lecce",
+          "lucca",
+          "mantua",
+          "milan",
+          "modena",
+          "orvieto",
+          "padua",
+          "palermo",
+          "parma",
+          "pavia",
+          "perugia",
+          "pisa",
+          "prato",
+          "ravenna",
+          "rimini",
+          "rome",
+          "rome-colosseum-visit",
+          "salerno",
+          "siena",
+          "siracusa",
+          "spoleto",
+          "trento",
+          "treviso",
+          "trieste",
+          "venice",
+          "venice-vaporetto",
+          "verona",
+          "vicenza",
+          "viterbo"
+        ]
+      },
+      {
+        "countryId": "jp",
+        "publishedOriginals": 45,
+        "localizedVersions": 90,
+        "targetOriginals": 25,
+        "missingOriginals": 0,
+        "excessOriginals": 20,
+        "articleIds": [
+          "christmas-fukuoka",
+          "christmas-osaka",
+          "christmas-sapporo",
+          "christmas-tokyo",
+          "christmas-yokohama",
+          "fukui",
+          "hagi",
+          "halloween-japan",
+          "himeji",
+          "hiroshima",
+          "ise",
+          "kagoshima",
+          "kamakura",
+          "kanazawa",
+          "kobe",
+          "kochi-japan",
+          "kumamoto",
+          "kurashiki",
+          "kyoto",
+          "kyoto-higashiyama-walk",
+          "matsue",
+          "matsumoto",
+          "matsuyama",
+          "morioka",
+          "mount-fuji",
+          "nagano",
+          "nagasaki",
+          "nagoya",
+          "nara",
+          "nara-day-trip-transport",
+          "niigata",
+          "nikko",
+          "okayama",
+          "onomichi",
+          "osaka",
+          "otsu",
+          "sapporo",
+          "sendai",
+          "takamatsu",
+          "takayama",
+          "tokyo",
+          "tokyo-new-year-2027",
+          "toyama",
+          "uji",
+          "yokosuka"
+        ]
+      },
+      {
+        "countryId": "mx",
+        "publishedOriginals": 43,
+        "localizedVersions": 86,
+        "targetOriginals": 25,
+        "missingOriginals": 0,
+        "excessOriginals": 18,
+        "articleIds": [
+          "aguascalientes",
+          "campeche",
+          "cancun",
+          "chapultepec-museums-day",
+          "chihuahua",
+          "cholula",
+          "colima",
+          "cuernavaca",
+          "durango",
+          "guadalajara",
+          "guanajuato",
+          "izamal",
+          "leon-guanajuato",
+          "los-cabos",
+          "mazatlan",
+          "mexico-city",
+          "monterrey",
+          "morelia",
+          "muertos-merida",
+          "muertos-mexico-city",
+          "muertos-mixquic",
+          "muertos-oaxaca",
+          "muertos-puebla",
+          "oaxaca",
+          "orizaba",
+          "pachuca",
+          "patzcuaro",
+          "puebla",
+          "queretaro",
+          "riviera-maya",
+          "saltillo",
+          "san-cristobal-de-las-casas",
+          "san-luis-potosi",
+          "san-miguel-de-allende",
+          "taxco",
+          "tepic",
+          "tlaxcala",
+          "toluca",
+          "valladolid-yucatan",
+          "veracruz",
+          "villahermosa",
+          "xalapa",
+          "zacatecas"
+        ]
+      },
+      {
+        "countryId": "us",
+        "publishedOriginals": 41,
+        "localizedVersions": 82,
+        "targetOriginals": 20,
+        "missingOriginals": 0,
+        "excessOriginals": 21,
+        "articleIds": [
+          "annapolis",
+          "baltimore",
+          "buffalo",
+          "charleston",
+          "christmas-boston",
+          "christmas-chicago",
+          "christmas-los-angeles",
+          "christmas-miami",
+          "christmas-new-york",
+          "christmas-philadelphia",
+          "christmas-san-francisco",
+          "cincinnati",
+          "columbus",
+          "greenville-sc",
+          "halloween-usa",
+          "hawaii",
+          "hilo",
+          "las-vegas",
+          "las-vegas-new-year-2027",
+          "los-angeles",
+          "miami",
+          "milwaukee",
+          "new-orleans",
+          "new-york",
+          "new-york-new-year-2027",
+          "orlando",
+          "pittsburgh",
+          "portland-maine",
+          "providence",
+          "raleigh",
+          "richmond-virginia",
+          "sacramento",
+          "san-antonio",
+          "san-diego",
+          "santa-fe-new-mexico",
+          "savannah",
+          "st-augustine",
+          "st-louis",
+          "tacoma",
+          "tucson",
+          "washington-dc"
+        ]
+      }
+    ],
+    "priorityOriginals": 178,
+    "targetCappedOriginals": 100,
+    "missingToInitial100": 0,
+    "excessOriginals": 78
+  },
+  "authorization": {
+    "kind": "daily-two",
+    "priorVerifiedOriginalsToday": 0,
+    "authorizedTotalUniqueOriginalsToday": 2,
+    "dailyScheduleTargetUnchanged": 2,
+    "scheduleChanged": false
+  },
+  "tests": {
+    "local": [
+      {
+        "command": [
+          "npm",
+          "run",
+          "check"
+        ],
+        "startedAt": "2027-01-02T17:23:23.587Z",
+        "finishedAt": "2027-01-02T17:23:34.328Z",
+        "exitCode": 0,
+        "logFile": "local-check.log",
+        "logSha256": "29c23c45dfa81b5b122491d78151d89d931d596d43975fa2ef49422a6e4d1c9d"
+      },
+      {
+        "command": [
+          "npm",
+          "test"
+        ],
+        "startedAt": "2027-01-02T17:23:34.332Z",
+        "finishedAt": "2027-01-02T17:23:47.032Z",
+        "exitCode": 0,
+        "logFile": "local-unit.log",
+        "logSha256": "83b6c47c8fb58a9d8cfc8e3f8d46d7bd3153ca8304edff4f2393fcbd05848503"
+      }
+    ],
+    "github": {
+      "runId": 53331560590,
+      "runUrl": "https://github.com/luiscazorla97-creator/maletafeliz-/actions/runs/53331560590",
+      "counts": {
+        "unit": 107,
+        "navigation": 28,
+        "production": 1336,
+        "total": 1471
+      },
+      "decodedLogSha256": "31a12640338058207e69d5f3208e803a21c0994fb49c0083acd1838f6f08df23"
+    }
+  },
+  "cloudflare": {
+    "checkedAt": "2027-01-02T17:39:45.240Z",
+    "sourceCommit": "975b72b83ceeb7328ff9ef9ce00d7cfc28a86f9b",
+    "success": true,
+    "projects": [
+      {
+        "name": "maletafeliz-web",
+        "deploymentId": "031bb317-e2ae-42a6-aa97-77ec35eb3085",
+        "sourceCommit": "975b72b83ceeb7328ff9ef9ce00d7cfc28a86f9b",
+        "canonicalCommit": "975b72b83ceeb7328ff9ef9ce00d7cfc28a86f9b",
+        "latestStage": {
+          "name": "deploy",
+          "started_on": "2027-01-02T17:38:55.997114Z",
+          "ended_on": "2027-01-02T17:39:07.291084Z",
+          "status": "success"
+        },
+        "stages": [
+          {
+            "name": "queued",
+            "started_on": "2027-01-02T17:24:37.828536Z",
+            "ended_on": "2027-01-02T17:24:37.832309Z",
+            "status": "success"
+          },
+          {
+            "name": "initialize",
+            "started_on": "2027-01-02T17:24:37.832309Z",
+            "ended_on": "2027-01-02T17:24:40.729384Z",
+            "status": "success"
+          },
+          {
+            "name": "clone_repo",
+            "started_on": "2027-01-02T17:24:40.729384Z",
+            "ended_on": "2027-01-02T17:25:27.978602Z",
+            "status": "success"
+          },
+          {
+            "name": "build",
+            "started_on": "2027-01-02T17:25:27.978602Z",
+            "ended_on": "2027-01-02T17:38:55.997114Z",
+            "status": "success"
+          },
+          {
+            "name": "deploy",
+            "started_on": "2027-01-02T17:38:55.997114Z",
+            "ended_on": "2027-01-02T17:39:07.291084Z",
+            "status": "success"
+          }
+        ],
+        "projectResponseSha256": "0a8133b13a99272db7313007ac546589eb6c276d1b1e70d7319ac71525719c30"
+      },
+      {
+        "name": "maletafeliz-www",
+        "deploymentId": "eda2fdad-ba6c-4892-a6fd-e41f6c18d204",
+        "sourceCommit": "975b72b83ceeb7328ff9ef9ce00d7cfc28a86f9b",
+        "canonicalCommit": "975b72b83ceeb7328ff9ef9ce00d7cfc28a86f9b",
+        "latestStage": {
+          "name": "deploy",
+          "started_on": "2027-01-02T17:25:32.307547Z",
+          "ended_on": "2027-01-02T17:25:39.288636Z",
+          "status": "success"
+        },
+        "stages": [
+          {
+            "name": "queued",
+            "started_on": "2027-01-02T17:24:39.18248Z",
+            "ended_on": "2027-01-02T17:24:39.187128Z",
+            "status": "success"
+          },
+          {
+            "name": "initialize",
+            "started_on": "2027-01-02T17:24:39.187128Z",
+            "ended_on": "2027-01-02T17:24:41.911296Z",
+            "status": "success"
+          },
+          {
+            "name": "clone_repo",
+            "started_on": "2027-01-02T17:24:41.911296Z",
+            "ended_on": "2027-01-02T17:25:29.35688Z",
+            "status": "success"
+          },
+          {
+            "name": "build",
+            "started_on": "2027-01-02T17:25:29.35688Z",
+            "ended_on": "2027-01-02T17:25:32.307547Z",
+            "status": "success"
+          },
+          {
+            "name": "deploy",
+            "started_on": "2027-01-02T17:25:32.307547Z",
+            "ended_on": "2027-01-02T17:25:39.288636Z",
+            "status": "success"
+          }
+        ],
+        "projectResponseSha256": "fcd244cf27239cb41994812e3fd76eb8e0d4359be3b29142a51d313f0cfa7e10"
+      }
+    ],
+    "logs": [
+      {
+        "project": "maletafeliz-web",
+        "sourceCommit": "975b72b83ceeb7328ff9ef9ce00d7cfc28a86f9b",
+        "checkoutMarkerPresent": true,
+        "builtPages": 1368,
+        "logFile": "cloudflare-maletafeliz-web.full.log",
+        "logSha256": "a41fc7757bb1a74157a869ba760912b008d2b74c841171fdc24d4e9aa42fa260",
+        "providerResponseSha256": "2a3756906bbef1184da6d307ae41ac67e7947a4344177d61cd814b81e904f754"
+      },
+      {
+        "project": "maletafeliz-www",
+        "sourceCommit": "975b72b83ceeb7328ff9ef9ce00d7cfc28a86f9b",
+        "checkoutMarkerPresent": true,
+        "builtPages": null,
+        "logFile": "cloudflare-maletafeliz-www.full.log",
+        "logSha256": "22bef375a9bb463751a21699ea1badea42d936b4fe3861b84921b8964cdc0374",
+        "providerResponseSha256": "6028a08ed3937b2f22104862d754900e98703485f21fc928fc78c2de1ec385a9"
+      }
+    ]
+  },
+  "https": {
+    "proofSha256": "e033a694ec282db69a403d3c32f4bd7a731215c7be1df536886aede4707b4a63",
+    "localizedVersions": 4,
+    "photoFiles": 50
+  },
+  "wholeSiteVerification": {
+    "sitemapUrls": 1362,
+    "guideVersions": 638,
+    "errors": 0,
+    "sha256": "02c3ca073a69389e2633001a02de1c110e92393350d776e304ed47f30e3db5f4"
+  },
+  "browser": {
+    "flows": 8,
+    "screenshots": 14,
+    "visualReview": {
+      "reviewedAt": "2027-01-02T17:43:06.989Z",
+      "reviewer": "Codex /root — all five contact sheets actually viewed after production browser navigation",
+      "success": true,
+      "sourceCommit": "975b72b83ceeb7328ff9ef9ce00d7cfc28a86f9b",
+      "contacts": [
+        {
+          "file": "public-contact-guides-es-390.jpg",
+          "sha256": "5e084c34c348fece4adb75608195fc1a4c6a24b48a5a9102a9c3931062fa6be5",
+          "screenshots": [
+            "public-guide-villahermosa-es-390.png",
+            "public-guide-onomichi-es-390.png"
+          ],
+          "actuallyViewed": true
+        },
+        {
+          "file": "public-contact-guides-es-1440.jpg",
+          "sha256": "753b2d24ca4186af57ef5322672d4c6ec660778c7926d25b13514f741a127a75",
+          "screenshots": [
+            "public-guide-villahermosa-es-1440.png",
+            "public-guide-onomichi-es-1440.png"
+          ],
+          "actuallyViewed": true
+        },
+        {
+          "file": "public-contact-guides-en-390.jpg",
+          "sha256": "10bec6e9fda991bab896e8c137f7a08e06bb854a7f19fa9e19f7a7f7bd0c3640",
+          "screenshots": [
+            "public-guide-villahermosa-en-390.png",
+            "public-guide-onomichi-en-390.png"
+          ],
+          "actuallyViewed": true
+        },
+        {
+          "file": "public-contact-guides-en-1440.jpg",
+          "sha256": "ba86271f87d39d663908e72d861009450fb0d491f8d6b9bec8ddd15732bd7976",
+          "screenshots": [
+            "public-guide-villahermosa-en-1440.png",
+            "public-guide-onomichi-en-1440.png"
+          ],
+          "actuallyViewed": true
+        },
+        {
+          "file": "public-contact-navigation.jpg",
+          "sha256": "a1fbdc490501fde2d6b9cd3cbdba052335587760293c390edcd24b2bda257796",
+          "screenshots": [
+            "public-search-es-390.png",
+            "public-menu-es.png",
+            "public-search-es-1440.png",
+            "public-search-en-390.png",
+            "public-menu-en.png",
+            "public-search-en-1440.png"
+          ],
+          "actuallyViewed": true
+        }
+      ],
+      "screenshots": [
+        {
+          "file": "public-search-es-390.png",
+          "sha256": "653c55c22f083bd8ca8f6cd6acc668140fea3f46f9be6a636787b6dc1e22171b",
+          "reviewedViaContactSheet": true
+        },
+        {
+          "file": "public-guide-villahermosa-es-390.png",
+          "sha256": "eaa1bdd902b7ed42c654c4ce9b186ce396ed6edc119b29b52ab56e12c1e488cb",
+          "reviewedViaContactSheet": true
+        },
+        {
+          "file": "public-guide-onomichi-es-390.png",
+          "sha256": "986b167f17b1a36ea95dabb10074dbe2afd4173d70645891b4e40efb5a48f902",
+          "reviewedViaContactSheet": true
+        },
+        {
+          "file": "public-menu-es.png",
+          "sha256": "9a0fe69ad3d5b6dc66ca43c3322fd4a250a2b3dfafad2518b1d0fa917d83aace",
+          "reviewedViaContactSheet": true
+        },
+        {
+          "file": "public-search-es-1440.png",
+          "sha256": "817a42bc706305e941aba7e1096c38a66c39b8777bf879e616887f4a272ecad4",
+          "reviewedViaContactSheet": true
+        },
+        {
+          "file": "public-guide-villahermosa-es-1440.png",
+          "sha256": "ea01fee293aa228a28130a4782e570244bd60075db80b20616bc694b1b6cb2c5",
+          "reviewedViaContactSheet": true
+        },
+        {
+          "file": "public-guide-onomichi-es-1440.png",
+          "sha256": "dcc0e54fbe82c7c18bda35b821ee5357cb08db442cdfc6a22575ce6049a6089e",
+          "reviewedViaContactSheet": true
+        },
+        {
+          "file": "public-search-en-390.png",
+          "sha256": "e145b4f9739a642032211aa565cb470f8f86c5b33409904612820e73806d1fa9",
+          "reviewedViaContactSheet": true
+        },
+        {
+          "file": "public-guide-villahermosa-en-390.png",
+          "sha256": "b017c22640b31a608ad4d56e56f111ba722adb7f2c8fc26719ce906a54a3b211",
+          "reviewedViaContactSheet": true
+        },
+        {
+          "file": "public-guide-onomichi-en-390.png",
+          "sha256": "ffbdac7a0c7c17649cc7aac98678d9b143cb5905c2a0afc080642a9b9527b214",
+          "reviewedViaContactSheet": true
+        },
+        {
+          "file": "public-menu-en.png",
+          "sha256": "209a229bc56b56b3e677d2c30d6fdca36f73f9d90584d3a80843ae8e6ce20e74",
+          "reviewedViaContactSheet": true
+        },
+        {
+          "file": "public-search-en-1440.png",
+          "sha256": "392c6a04786978e3d01a6f662132581795506907f55134fa01c6fbb0a89eee98",
+          "reviewedViaContactSheet": true
+        },
+        {
+          "file": "public-guide-villahermosa-en-1440.png",
+          "sha256": "376daf07bf4560422d94c9888ed025e650ae7df6fb12cd55bb42d637e23d1a10",
+          "reviewedViaContactSheet": true
+        },
+        {
+          "file": "public-guide-onomichi-en-1440.png",
+          "sha256": "8f8675ad5bf5f5967b72303bc9a72972afc9eee736c8c7f9d4fd9ebb27cb4ed6",
+          "reviewedViaContactSheet": true
+        }
+      ],
+      "observations": [
+        "Spanish and English Villahermosa and Onomichi guide headings, cover photographs, navy 3D header and logo inspected at mobile390 and desktop1440 widths.",
+        "Search result contacts show the new destinations and guides; mobile-menu contacts show both locales with usable navigation.",
+        "Public browser flows independently loaded each cover and all five body photographs per version, checked natural dimensions, ALT, reciprocal language navigation and no horizontal overflow.",
+        "Advertising code and slots, Analytics and consent, old content and application design preserved by source hashes; third-party providers isolated during QA. No ad-fill, PageSpeed, search-demand, Google-indexation or unsupervised scheduler result claimed."
+      ],
+      "limits": "Visual review uses all14 production screenshots through five contact sheets; body image byte integrity and loading verified separately. Not an independent peer review."
+    }
+  },
+  "preservation": {
+    "checkedAt": "2027-01-02T17:51:54.622Z",
+    "success": true,
+    "sourceCommit": "975b72b83ceeb7328ff9ef9ce00d7cfc28a86f9b",
+    "validationLocation": "Exact-source unmodified GitHub and Cloudflare builds plus entire public HTTPS sitemap and browser verification. No local dist comparison or local build execution claimed.",
+    "historicalSourceVersionsUnchanged": 634,
+    "historicalAssetsAndProtectedFilesUnchanged": true,
+    "oldManifestRecordsUnchanged": 1402,
+    "priorSitemapUrlsRetained": 1354,
+    "publicSitemapUrls": 1362,
+    "publicFullHtmlGuides": 638,
+    "newPhotoHashesVerified": 50,
+    "sourceInventorySha256": "d10cd5288ddb0a8bd3785245c22ac0eef3318fc589752b2ddf5d681e86158366",
+    "ciProofSha256": "a80831149edae22f3c909e7cc1c8c6afbf7fb43bc426dc8d32533759b3129d85",
+    "cloudflareProofSha256": "506a9ca0311b192ea7ac197f21d56eb65d68a6ca9a6c0692bfb45273d49f314e",
+    "liveProofSha256": "02c3ca073a69389e2633001a02de1c110e92393350d776e304ed47f30e3db5f4",
+    "preserved": [
+      "article texts and publication dates",
+      "URLs and SEO templates",
+      "ads and ad slots",
+      "Analytics and consent",
+      "3D design and logo",
+      "search, menus and languages",
+      "daily publication frequency"
+    ]
+  },
+  "evidence": {
+    "execution-preparation-history.json": "4b6fda546310e3a5fd86a4999d9680bfa451c8f13730209ddfacc9db33d9449b",
+    "photo-licence-resolution.json": "9874bd65246184d5ece4809470daf8fa62dea5bdfb33f8a9abb785208924a4d7",
+    "github-success.json": "ebc2ea5bea1b14fb4036fa147375e0bc5cb99c72340061b591d02a6cafb95270",
+    "github-ci-log-proof.json": "a80831149edae22f3c909e7cc1c8c6afbf7fb43bc426dc8d32533759b3129d85",
+    "cloudflare-success.json": "506a9ca0311b192ea7ac197f21d56eb65d68a6ca9a6c0692bfb45273d49f314e",
+    "public-completed.json": "8ce269d0bb8681aebc6f9e1aad28f8ae66cf6329299a2a3ef93621b66b3a98b5",
+    "public-browser.json": "1f2bb908788ebe2e8430ee15ad4502e9d5368170c5f61fc692b606476f52ecdd",
+    "public-https-audit.json": "e033a694ec282db69a403d3c32f4bd7a731215c7be1df536886aede4707b4a63",
+    "live-verification.json": "02c3ca073a69389e2633001a02de1c110e92393350d776e304ed47f30e3db5f4",
+    "root-public-visual-review.json": "c2d36261db8607575f40ebf58f232aa86e7dd6294ad863f290fddf3c85866764",
+    "post-build-preservation.json": "644e8eec1d8d933d708a34c2761a75b6bc5bc6a393082384f91a32750b939e78",
+    "local-completed.json": "d01072593077950dcad0325593afe7bade31115279ab912c92480f85aa6373b5",
+    "root-final-curation.json": "7faa12f519d79939d349a882d8f81f873c2d374042cd48c10ce8c3def2f30295",
+    "photo-review.json": "5e82d5b2aea3e16ec5fe35886808fc91483d29181192097eb23cf95f6cf18b65",
+    "initial-census.json": "49c2edb91dea7e3b71cd40a29a7bc4c2de3ef1c9412fdb565b2eec332b1ba6c1",
+    "native-reservation.json": "701b1472bacf20664c07713bc1080239f0766038c2745a7d97ab21739e40862c",
+    "source-capture-audit.json": "bcd8b79e17b305dd4c1649c7ca1569cabdaaf8c1b61e8fe78f25f3b4fd1063d1",
+    "image-download-completed.json": "b6e95d073f44590e2ca333a3eb74e34635b84c714c0191c7d1c120db962f3435",
+    "dependency-readiness.json": "dfef4962a259f2a8e55c46fce2e1f1cddba35cf75cd983eb2ce0486ce81c5294",
+    "source-preflight.json": "5bdedc6fe528f1a36264e0ef4b5beaa60a58355d665db2cf515baba0c9c21abb",
+    "remote-baseline-verification-method.json": "664434b47523e1cd916e0c72192a0a5aa557764b3b915152fccec18f274c8f2a",
+    "photo-rejections.json": "116838280a0c55e13c2f3951d9273833680585fc3b8b9a366925dda018300848",
+    "final-cited-source-summary.json": "9c00826ac7ee2ace4b806020f72fb666fbc2ff8f52c522d58df496c4b7a9a192",
+    "local-launch-result.json": "93451d5f3b083a2b7f0354bb1d49029807435b1ef541c04e493f92ba1c218385"
+  },
+  "reservation": {
+    "command": [
+      "npm",
+      "run",
+      "editorial:batch",
+      "--",
+      "2"
+    ],
+    "startedAt": "2027-01-02T17:06:36.773239+00:00",
+    "finishedAt": "2027-01-02T17:06:37.586774+00:00",
+    "exitCode": 0,
+    "batch": {
+      "id": "2027-01-02",
+      "timeZone": "America/New_York",
+      "createdAt": "2027-01-02T17:06:37.547Z",
+      "status": "reserved-not-generated",
+      "topicIds": [
+        "villahermosa",
+        "onomichi"
+      ],
+      "requestedCount": 2,
+      "publishedCount": 0,
+      "errors": []
+    },
+    "reused": false
+  },
+  "setupHistory": {
+    "preparationHistory": {
+      "recordedAt": "2027-01-02T17:22:03.582974+00:00",
+      "resolved": true,
+      "repositoryApplicationChanged": false,
+      "events": [
+        {
+          "event": "Selected cloud environment initially starting",
+          "resolution": "Waited exact selected environment to ready; shell,GitHub,Cloudflare andpublicsitemap verified."
+        },
+        {
+          "event": "Source failures and shells",
+          "resolution": "Three503 andtwo404 retained;Mexico candidate redirectsHTTP200soft404 andsearchshell nottreatedasfacts;no bypass."
+        },
+        {
+          "event": "Old directories versus current operators",
+          "resolution": "SpecificJodoji2027prices/closures prevail;2023Villahermosa feesnotpromotedascurrent;exhibitiononlymuseum andparkbuscalendar retained."
+        },
+        {
+          "event": "Photo creator metadata error",
+          "resolution": "Park author resolved toProtoplasmaKid by actual file grant; publicdomaingrant distinctfromCC0."
+        },
+        {
+          "event": "Context output overflow after reservation",
+          "resolution": "Recoveredactualnative reservation,pushproof and exitedcapture sessions; no duplicate reservation or push performed."
+        },
+        {
+          "event": "First approval helper lacked process Git permission",
+          "resolution": "Git show failed EPERM before repository integration. Preserved first task-local approvals, restored four drafts to exact reviewed SHA values, reran with configured additional network/process permission. No source files or old articles overwritten. Premature local preflight rejected expected-version mismatch before tests; dependency-readiness attempt archived."
+        }
+      ]
+    },
+    "photoLicenceResolution": {
+      "reviewedAt": "2027-01-02T17:22:03.582599+00:00",
+      "selectedPhotos": 10,
+      "allSelectedGrantsActuallyRead": true,
+      "applicableDeedsRead": 5,
+      "additionalComparisonDeedsRead": 1,
+      "resolutions": [
+        {
+          "finding": "Park Artist metadata says Own work",
+          "resolution": "Specific file grant identifies ProtoplasmaKid and required visible attribution; manifest and credit use actual creator."
+        },
+        {
+          "finding": "Azulejos public-domain grant",
+          "resolution": "Author worldwide public-domain dedication plus unconditional fallback retained; mark not falsely described as CC0."
+        },
+        {
+          "finding": "Multiple grants",
+          "resolution": "Selected explicit available CC licenses; retained suppliedtitles and ShareAlike; GFDL not additionally imposed."
+        },
+        {
+          "finding": "Archive photographs",
+          "resolution": "Dates retained; exteriors not used as proof of current opening, weather, interior display, illumination or personal experience."
+        }
+      ],
+      "noThirdPartyMessage": true
+    },
+    "publicVerificationMethod": {
+      "preparedAt": "2027-01-02T17:42:14.107Z",
+      "sourceCommit": "975b72b83ceeb7328ff9ef9ce00d7cfc28a86f9b",
+      "method": "Unmodified exported verifyLive with all1354 independent prior verified sitemap URLs plus four new guides and four destinations. Exact-source production build verified in Cloudflare. All native HTTP/SEO/HTML/robots/hreflang/reachability/404/www checks retained.",
+      "expectedSitemapUrls": 1362,
+      "independentExpectedUrlsSha256": "71b290a84766d47219fb8d5591fdb81e87d41c5f9f287267f93abbd439c4f715",
+      "noRepositoryValidatorChanged": true,
+      "noLocalProductionBuildClaimed": true
+    },
+    "photoRejections": {
+      "reviewedAt": "2027-01-02T17:22:03.582824+00:00",
+      "rejected": [
+        {
+          "file": "Regional anthropology and natural history museum candidates",
+          "reason": "Not selected for this five-place guide; no substitute photo or unverified closure/reopening claim used."
+        },
+        {
+          "file": "Wrong-city ambiguous Villahermosa encyclopedia page",
+          "reason": "Disambiguation was not used as documentary-photo evidence."
+        }
+      ],
+      "selectedPhotoScope": [
+        "Villahermosa original and processed contacts actually viewed: Olmec stonehead among tropicalplants; decoratedAzulejoscornerfacade;orangePellicerhouse; aerialparkandlagoon;cathedraltwotowerslitnight. Five distinct relevant images, historical dates retained. No currentillumination/event/weathercondition inferred.",
+        "Onomichi original and processed contacts actually viewed: redSenkojibuilding andstairs;Jodojihall/otherbuilding/pagoda acrossprecinct;Tenneijithreestoreypagodaonhillside;ArtMuseumglass/concreteexterior;U2warehousewithsign. No interiororcurrentexhibition claimed fromexteriors. Paths/crops retain relevantstructure.",
+        "Exactgrantchoices andauthorschecked;ProtoplasmaKid explicitlycredited despite wronggenericArtistmetadata. Publicdomaindedication forAzulejos treatedseparatelyfromCC0. AllCCattribution,source/suppliedtitle/licencelinks andchangedformats retained,ShareAlikewhereapplicable. No newphotography oradditionalinstitutionalpermission claimed."
+      ],
+      "licenceResolution": {
+        "reviewedAt": "2027-01-02T17:22:03.582599+00:00",
+        "selectedPhotos": 10,
+        "allSelectedGrantsActuallyRead": true,
+        "applicableDeedsRead": 5,
+        "additionalComparisonDeedsRead": 1,
+        "resolutions": [
+          {
+            "finding": "Park Artist metadata says Own work",
+            "resolution": "Specific file grant identifies ProtoplasmaKid and required visible attribution; manifest and credit use actual creator."
+          },
+          {
+            "finding": "Azulejos public-domain grant",
+            "resolution": "Author worldwide public-domain dedication plus unconditional fallback retained; mark not falsely described as CC0."
+          },
+          {
+            "finding": "Multiple grants",
+            "resolution": "Selected explicit available CC licenses; retained suppliedtitles and ShareAlike; GFDL not additionally imposed."
+          },
+          {
+            "finding": "Archive photographs",
+            "resolution": "Dates retained; exteriors not used as proof of current opening, weather, interior display, illumination or personal experience."
+          }
+        ],
+        "noThirdPartyMessage": true
+      }
+    },
+    "sourcePreflight": {
+      "checkedAt": "2027-01-02T17:23:49.570Z",
+      "success": true,
+      "historicalFilesUnchanged": true,
+      "protectedTrackedFiles": 13144,
+      "oldArticleVersionsUnchanged": 634,
+      "oldPhotosUnchanged": 1402,
+      "approvedNewVersions": 4,
+      "newPhotoFiles": 50,
+      "sourceFiles": 96,
+      "expectedSourceBuilds": {
+        "originals": 319,
+        "versions": 638,
+        "photos": 1412,
+        "plan": 320,
+        "sources": 1907,
+        "sitemap": 1362,
+        "productionHtml": 1368,
+        "unit": 107,
+        "navigation": 28,
+        "publication": 1336,
+        "previewHtml": 1370,
+        "ci": 1471
+      },
+      "validationLocation": "Local schema, type, unit and preservation preflight; mandatory unmodified production gates run remotely on source commit before public verification or publication closure."
+    },
+    "dependencyReadiness": {
+      "checkedAt": "2027-01-02T17:23:20.998Z",
+      "success": true,
+      "method": "Existing installed dependencies checked against unchanged package lock; no local npm ci claimed. Exact-source GitHub workflow performs npm ci.",
+      "packages": 19,
+      "lockSha256": "7c3622a1e328e5655659802b586efb24f4f10ff4884d877ebbd7ca9368330664"
+    },
+    "imageDownloads": {
+      "finishedAt": "2027-01-02T17:14:23.294Z",
+      "success": true,
+      "photos": 10,
+      "noAlternateHostSizeOrQuotaWorkaround": true,
+      "requestsSequential": true,
+      "actualWaitHistory": [],
+      "successfulDownloads": [
+        {
+          "id": "d33-vh-venta-photo",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Olmeca_head_in_Villahermosa.jpg/1280px-Olmeca_head_in_Villahermosa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "httpStatus": 200,
+          "fetchedAt": "2027-01-02T17:14:05.581Z",
+          "sha256": "c561063f58964cd7c9888dc6cabdf5d979d85cfcf2fedb62223d0deaf9878d53",
+          "headers": {
+            "content-type": "image/jpeg",
+            "date": "Sat, 02 Jan 2027 03:02:59 GMT",
+            "server": "envoy",
+            "x-cache": "cp4037 hit, cp4037 miss"
+          }
+        },
+        {
+          "id": "d33-vh-azulejos-photo",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Villahermosa_Centro_hist%C3%B3rico_2.jpg/1280px-Villahermosa_Centro_hist%C3%B3rico_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "httpStatus": 200,
+          "fetchedAt": "2027-01-02T17:14:07.462Z",
+          "sha256": "6e594f3f388b10be5337c5c7e855e7c8913297fc16e9c01f5a3a78b35375e15c",
+          "headers": {
+            "content-type": "image/jpeg",
+            "date": "Sat, 02 Jan 2027 17:14:07 GMT",
+            "server": "envoy",
+            "x-cache": "cp4037 miss, cp4037 miss"
+          }
+        },
+        {
+          "id": "d33-vh-casa-photo",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Villahermosa_Centro_hist%C3%B3rico_4.JPG/1280px-Villahermosa_Centro_hist%C3%B3rico_4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "httpStatus": 200,
+          "fetchedAt": "2027-01-02T17:14:09.118Z",
+          "sha256": "b32cd1b70ed1617a17d967a64b027fbfc74c0a0a5d82f45dea22b0138d865898",
+          "headers": {
+            "content-type": "image/jpeg",
+            "date": "Sat, 02 Jan 2027 17:14:09 GMT",
+            "server": "envoy",
+            "x-cache": "cp4037 miss, cp4037 miss"
+          }
+        },
+        {
+          "id": "d33-vh-park-photo",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tomas_a%C3%A9reas_de_Villahermosa%2C_Tabasco_7.jpg/1280px-Tomas_a%C3%A9reas_de_Villahermosa%2C_Tabasco_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "httpStatus": 200,
+          "fetchedAt": "2027-01-02T17:14:10.934Z",
+          "sha256": "d8e9a2f20bf2ef867d4e5b0a7928218b01aad4fb392d51696edd92d11f8d351f",
+          "headers": {
+            "content-type": "image/jpeg",
+            "date": "Sat, 02 Jan 2027 17:14:10 GMT",
+            "server": "envoy",
+            "x-cache": "cp4037 miss, cp4037 miss"
+          }
+        },
+        {
+          "id": "d33-vh-cathedral-photo",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Catedral_de_Villahermosa_2.JPG/1280px-Catedral_de_Villahermosa_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "httpStatus": 200,
+          "fetchedAt": "2027-01-02T17:14:12.712Z",
+          "sha256": "e6024d78c0f2d365910f2bb5096863129f2ebf7807ca733c6e07bea682a20210",
+          "headers": {
+            "content-type": "image/jpeg",
+            "date": "Sat, 02 Jan 2027 17:14:12 GMT",
+            "server": "envoy",
+            "x-cache": "cp4037 miss, cp4037 miss"
+          }
+        },
+        {
+          "id": "d33-on-senkoji-photo",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Senkoji_Onomichi16s3872.jpg/1280px-Senkoji_Onomichi16s3872.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "httpStatus": 200,
+          "fetchedAt": "2027-01-02T17:14:14.647Z",
+          "sha256": "67d611b1a0e443633dc7d167e7771a1cb5c54ade84502eac4f811c07f8034d0b",
+          "headers": {
+            "content-type": "image/jpeg",
+            "date": "Sat, 02 Jan 2027 17:14:14 GMT",
+            "server": "envoy",
+            "x-cache": "cp4037 miss, cp4037 miss"
+          }
+        },
+        {
+          "id": "d33-on-jodoji-photo",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Onomichi_Jodoji_05.JPG/1280px-Onomichi_Jodoji_05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "httpStatus": 200,
+          "fetchedAt": "2027-01-02T17:14:16.443Z",
+          "sha256": "aa7bc867e7b014d11ecfe7f78321abcdbc6668bb5f3ccef48a164c9cd96659ae",
+          "headers": {
+            "content-type": "image/jpeg",
+            "date": "Sat, 02 Jan 2027 17:14:16 GMT",
+            "server": "envoy",
+            "x-cache": "cp4037 hit, cp4037 miss"
+          }
+        },
+        {
+          "id": "d33-on-tenneiji-photo",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Sanjunoto_Tower_of_Tenneiji_Temple_3.jpg/1280px-Sanjunoto_Tower_of_Tenneiji_Temple_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "httpStatus": 200,
+          "fetchedAt": "2027-01-02T17:14:18.200Z",
+          "sha256": "a05a8d00d0f852d99cd3f603ca2f1dedfb918024efb195012ed72a81d5cb0e0b",
+          "headers": {
+            "content-type": "image/jpeg",
+            "date": "Sat, 02 Jan 2027 17:14:18 GMT",
+            "server": "envoy",
+            "x-cache": "cp4037 miss, cp4037 miss"
+          }
+        },
+        {
+          "id": "d33-on-museum-photo",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Onomichi_City_Museum_of_Art02s3200.jpg/1280px-Onomichi_City_Museum_of_Art02s3200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "httpStatus": 200,
+          "fetchedAt": "2027-01-02T17:14:20.004Z",
+          "sha256": "4763b026e82547e7c8ad6ea19805cbc3f3f95049223eb0f41ef77f426eecfd90",
+          "headers": {
+            "content-type": "image/jpeg",
+            "date": "Sat, 02 Jan 2027 17:14:19 GMT",
+            "server": "envoy",
+            "x-cache": "cp4037 miss, cp4037 miss"
+          }
+        },
+        {
+          "id": "d33-on-u2-photo",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/ONOMICHI_U2_%E2%80%94_1.jpg/1280px-ONOMICHI_U2_%E2%80%94_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "httpStatus": 200,
+          "fetchedAt": "2027-01-02T17:14:21.789Z",
+          "sha256": "ec5d4320a12f8fba51eba261bc876836522997958e9a93543f1f9b0ea50a7be4",
+          "headers": {
+            "content-type": "image/jpeg",
+            "date": "Sat, 02 Jan 2027 17:14:21 GMT",
+            "server": "envoy",
+            "x-cache": "cp4037 miss, cp4037 miss"
+          }
+        }
+      ]
+    },
+    "sourceAccessAudit": {
+      "checkedAt": "2027-01-02T17:15:29.552063+00:00",
+      "captures": [
+        {
+          "id": "d33-on-access",
+          "url": "https://www.ononavi.jp/access/",
+          "finalUrl": "https://www.ononavi.jp/access/",
+          "fetchedAt": "2027-01-02T17:10:50.415Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "b4ebdd5e89c257528b83dd82c9c3304bd116f5b09ac666225310c1eacf19e29e",
+          "textSha256": "a88f448c8ff2b0f19f04649b01551ba142a105e6ff628614495abb0e68c358e6",
+          "redactions": []
+        },
+        {
+          "id": "d33-on-home",
+          "url": "https://www.ononavi.jp/",
+          "finalUrl": "https://www.ononavi.jp/",
+          "fetchedAt": "2027-01-02T17:10:00.979Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "0771f4daaf2aa4ae1e2612b642f67c177784b42e37939fdf2c71cee4e0c507b2",
+          "textSha256": "10485e8799856984c5ad2483265048bedf6a0e7fae1855f49c7b36f5a693e64b",
+          "redactions": []
+        },
+        {
+          "id": "d33-on-jodoji-access",
+          "url": "https://jyodoji-onomichi.jp/access.html",
+          "finalUrl": "https://jyodoji-onomichi.jp/access.html",
+          "fetchedAt": "2027-01-02T17:13:21.796Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html",
+          "contentSha256": "120ff4047d8660fcd7f6449f41167da9b245eec3aeee5e0b1d7a53de7640b4cd",
+          "textSha256": "67980e206ded85bed76d86528d5d153592761102e87d056d45370c741f045185",
+          "redactions": []
+        },
+        {
+          "id": "d33-on-jodoji-fees",
+          "url": "https://jyodoji-onomichi.jp/news/2027-fee-revision.html",
+          "finalUrl": "https://jyodoji-onomichi.jp/news/2027-fee-revision.html",
+          "fetchedAt": "2027-01-02T17:13:22.202Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html",
+          "contentSha256": "17f386698e00f734b44c182da3ee7cab8ff06c5ae1d6fba64915f794703ad345",
+          "textSha256": "a0840373a45a57a7858f2ed20da73b30e48736ad1c8e1cb3be5c3b881e584ab4",
+          "redactions": []
+        },
+        {
+          "id": "d33-on-jodoji-newyear",
+          "url": "https://jyodoji-onomichi.jp/news/2027-newyear-parking.html",
+          "finalUrl": "https://jyodoji-onomichi.jp/news/2027-newyear-parking.html",
+          "fetchedAt": "2027-01-02T17:13:22.599Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html",
+          "contentSha256": "c99d4a2064d0c5d3b3cb23fde1a86db315b2e9fbd1c05f46098bcde85cea1f1c",
+          "textSha256": "61a374f5bde8d2e26236d7f39ea1e57944225af97a83d9ee6e6920630e5df68f",
+          "redactions": []
+        },
+        {
+          "id": "d33-on-jodoji-operator",
+          "url": "https://jyodoji-onomichi.jp/",
+          "finalUrl": "https://jyodoji-onomichi.jp/",
+          "fetchedAt": "2027-01-02T17:12:14.236Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html",
+          "contentSha256": "4ea34cf9c41ec388d1c1ef00b5fb581b76bd26e84de00b7f97931e2eabe64c04",
+          "textSha256": "251ee710236dfca1ab29e884ac773f7710b40b8da6180f00841ade1df3ff6fd5",
+          "redactions": []
+        },
+        {
+          "id": "d33-on-jodoji",
+          "url": "https://www.ononavi.jp/spots/detail.html?detail_id=25",
+          "finalUrl": "https://www.ononavi.jp/spots/detail.html?detail_id=25",
+          "fetchedAt": "2027-01-02T17:11:29.874Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "82096bb8866b9530df75e6b3af04c0f7aad216e6d04230fbe74c61a2e23101e8",
+          "textSha256": "ff89eaad9122a3fb4511d4833d8d26cb08a0364fd9742f92f2bdfefa81bdb2d7",
+          "redactions": []
+        },
+        {
+          "id": "d33-on-museum-about",
+          "url": "https://www.onomichi-museum.jp/about/",
+          "finalUrl": "https://www.onomichi-museum.jp/about/",
+          "fetchedAt": "2027-01-02T17:10:51.564Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html",
+          "contentSha256": "2d921dc06b927d32d22ee5d3036a843d9db149fbf393b2592587efd3b9b4d73b",
+          "textSha256": "02cba5b2f0a0e1dfee9372031fe1abff94dbe08254bbcb402aeb52930b125226",
+          "redactions": []
+        },
+        {
+          "id": "d33-on-museum-access",
+          "url": "https://www.onomichi-museum.jp/info/post_98.html",
+          "finalUrl": "https://www.onomichi-museum.jp/info/post_98.html",
+          "fetchedAt": "2027-01-02T17:10:52.029Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html",
+          "contentSha256": "634d155b9137a6f70666af869082efef52413825c232bb3eabc42f89b7c8630e",
+          "textSha256": "4a55271e50e94618fd73472823bd2133dee1ece5f8ce2fb92802534869937a47",
+          "redactions": []
+        },
+        {
+          "id": "d33-on-museum-info",
+          "url": "https://www.onomichi-museum.jp/guide/info.html",
+          "finalUrl": "https://www.onomichi-museum.jp/guide/info.html",
+          "fetchedAt": "2027-01-02T17:10:51.150Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html",
+          "contentSha256": "726108d279708375a17862ae97623c38c798051a3efc23bcaf70f5fb1c4d5d31",
+          "textSha256": "c9756bcd04715949bfb37a6dcfda9fef394bd730962c078504728100096df6a7",
+          "redactions": []
+        },
+        {
+          "id": "d33-on-museum-wiki",
+          "url": "https://en.wikipedia.org/wiki/Onomichi_City_Museum_of_Art",
+          "finalUrl": "https://en.wikipedia.org/wiki/Onomichi_City_Museum_of_Art",
+          "fetchedAt": "2027-01-02T17:10:54.349Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "36e868471c628bed9b5f76eaf2d8163e71b858356c269eadac42197107e03d7f",
+          "textSha256": "f88b258145585be78a66642a96cf9060d9cdd6aeba4f635c913700fa213b7eb7",
+          "redactions": []
+        },
+        {
+          "id": "d33-on-museum",
+          "url": "https://www.onomichi-museum.jp/",
+          "finalUrl": "https://www.onomichi-museum.jp/",
+          "fetchedAt": "2027-01-02T17:10:04.060Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html",
+          "contentSha256": "23004695dfb67f99c6bb0439f28882782fddca190dc899d4bee60e5854f2ebc7",
+          "textSha256": "7284ea268cc13b100ed7561da13a114898696d18312f99a71b9888f6b767d621",
+          "redactions": []
+        },
+        {
+          "id": "d33-on-temple-access",
+          "url": "https://www.senkouji.jp/access/",
+          "finalUrl": "https://www.senkouji.jp/access/",
+          "fetchedAt": "2027-01-02T17:11:31.289Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "bd7abd3ef59cad5521270aaafd009464d2036242d39af9bcb1f477ff568447cd",
+          "textSha256": "1fe3c6f46305f6e6f343b69c693c4ed650a317084e9732ef76a8fe60c7b34672",
+          "redactions": []
+        },
+        {
+          "id": "d33-on-temple",
+          "url": "https://www.senkouji.jp/",
+          "finalUrl": "https://www.senkouji.jp/",
+          "fetchedAt": "2027-01-02T17:06:53.570Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "2f78629e4b759de716a51b158908cf5fb4c161cbb1d8c24129fe6503ab392a52",
+          "textSha256": "3d8b46cb9c5d725016c921cfb3b5c5e23fa7d6ea6c231605d0a98b0c36421c89",
+          "redactions": []
+        },
+        {
+          "id": "d33-on-temples",
+          "url": "https://www.ononavi.jp/spots/?category[]=1",
+          "finalUrl": "https://www.ononavi.jp/spots/?category[]=1",
+          "fetchedAt": "2027-01-02T17:10:49.968Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "463855f070881dafbdd473693cada876c7b7a9c5a77c3a322023238b0d396a16",
+          "textSha256": "9b976a0bcb4af17dacae724b84470827573ab1e0f03335af8111ab8123e414b2",
+          "redactions": []
+        },
+        {
+          "id": "d33-on-tenneiji-wiki-ja",
+          "url": "https://ja.wikipedia.org/wiki/天寧寺_(尾道市)",
+          "finalUrl": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E5%AF%A7%E5%AF%BA_(%E5%B0%BE%E9%81%93%E5%B8%82)",
+          "fetchedAt": "2027-01-02T17:11:35.151Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "4b5d2c459d449eb2f2a150d4fed85ca02f2caf7b2ce564af6ec3802ae305de82",
+          "textSha256": "548264d8f53d7ce205e369bc5dc6b68de6d2d25ebc6a066865007230759b8b3a",
+          "redactions": []
+        },
+        {
+          "id": "d33-on-tenneiji-wiki",
+          "url": "https://en.wikipedia.org/wiki/Tennei-ji_(Onomichi)",
+          "finalUrl": "https://en.wikipedia.org/wiki/Tennei-ji_(Onomichi)",
+          "fetchedAt": "2027-01-02T17:10:54.032Z",
+          "httpStatus": 404,
+          "success": false,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "38723f7dad83e17d75c4a749e4834275cb52ec6e0e94915bbdcce324eb01e07e",
+          "textSha256": "e36143c7d8a78e1c702f133451f5b27eaaa34bc0703a185771b1f26f71d175ec",
+          "redactions": []
+        },
+        {
+          "id": "d33-on-tenneiji",
+          "url": "https://www.ononavi.jp/spots/detail.html?detail_id=8",
+          "finalUrl": "https://www.ononavi.jp/spots/detail.html?detail_id=8",
+          "fetchedAt": "2027-01-02T17:11:30.338Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "a364bd0db93a7dfcc12d7cb110a4fbc40831f166f46bc27e345114a3a11c3471",
+          "textSha256": "2fb48d265046656f2a8de741456fda6fcd010d80f3c038aae1703be8f172185b",
+          "redactions": []
+        },
+        {
+          "id": "d33-on-tourism",
+          "url": "https://www.ononavi.jp/english/",
+          "finalUrl": "https://www.ononavi.jp/english/",
+          "fetchedAt": "2027-01-02T17:06:52.656Z",
+          "httpStatus": 404,
+          "success": false,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "b8040324c29f44069afbe6a79fd4e71faac78769d0b26b0bb26ae312863d26c6",
+          "textSha256": "d4d8da6cf283146de620cfe2a1f9927ef090d620ad1ddaa3c60d55e455923a89",
+          "redactions": []
+        },
+        {
+          "id": "d33-on-u2-about",
+          "url": "https://onomichi-u2.com/en/about/",
+          "finalUrl": "https://onomichi-u2.com/en/about/",
+          "fetchedAt": "2027-01-02T17:10:53.060Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "ca6cc269c9ee5ed8438af3fcb4d53e9e7713d41557256333bee739a670fa8164",
+          "textSha256": "38d297d7f710ca4bec7d33a9c7e3d4cbff8bfa5b673a8622cb202f50ae773c1f",
+          "redactions": []
+        },
+        {
+          "id": "d33-on-u2-wiki",
+          "url": "https://ja.wikipedia.org/wiki/ONOMICHI_U2",
+          "finalUrl": "https://ja.wikipedia.org/wiki/ONOMICHI_U2",
+          "fetchedAt": "2027-01-02T17:11:34.990Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "36423165e7a252b65ad9ac8ed71990bd27b4458453185edfe4be1869f3ce1e11",
+          "textSha256": "9caa2ded48c67a7ba4b1701b862dd35c987045860e4440f0278979d99c92a304",
+          "redactions": []
+        },
+        {
+          "id": "d33-on-u2",
+          "url": "https://www.onomichi-u2.com/",
+          "finalUrl": "https://onomichi-u2.com/",
+          "fetchedAt": "2027-01-02T17:10:03.049Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "c272378db6f8b6aebb01adfb2fd9950f861752b0e6c6356d28823823ef209123",
+          "textSha256": "9411aa285be7cda7e6c8b1fba663775e19da896a1a0412dbeb2ca2cfa3e2f8c6",
+          "redactions": []
+        },
+        {
+          "id": "d33-on-wiki",
+          "url": "https://en.wikipedia.org/wiki/Onomichi",
+          "finalUrl": "https://en.wikipedia.org/wiki/Onomichi",
+          "fetchedAt": "2027-01-02T17:10:04.811Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "0d6177d198259b6916356213ae46efa49ab2fa83e79cd8af80167ea50e1e1165",
+          "textSha256": "40c1337691cc260e2e050408cdbf7c63ea7c68d72d25c041dbf058dbc78e942e",
+          "redactions": []
+        },
+        {
+          "id": "d33-photos-casa",
+          "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Casa+Museo+Carlos+Pellicer%22&gsrnamespace=6&gsrlimit=10&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1280",
+          "finalUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Casa+Museo+Carlos+Pellicer%22&gsrnamespace=6&gsrlimit=10&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1280",
+          "fetchedAt": "2027-01-02T17:12:15.960Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "application/json; charset=utf-8",
+          "contentSha256": "7a6ab6beeebcfb5ed4187493dba3e80df5d196b7acfc9c0114daf74633947e6e",
+          "textSha256": "2c0cbaae85c3ac31d63f159d06c422a6adbca9f9cb02d0665674fec4b9475c76",
+          "redactions": []
+        },
+        {
+          "id": "d33-photos-natural",
+          "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Museo+de+Historia+Natural%22+Villahermosa&gsrnamespace=6&gsrlimit=10&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1280",
+          "finalUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=%22Museo+de+Historia+Natural%22+Villahermosa&gsrnamespace=6&gsrlimit=10&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1280",
+          "fetchedAt": "2027-01-02T17:12:16.195Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "application/json; charset=utf-8",
+          "contentSha256": "09ae5e7ee7ef2ebe3da1a376d611061f5f5bbfa359c02d6734f62b997e1b959a",
+          "textSha256": "3d1086d9c36949475c3af945e50b497174ec95dde14e2f2b3cf4c40e67a7e537",
+          "redactions": []
+        },
+        {
+          "id": "d33-vh-azulejos-wiki",
+          "url": "https://es.wikipedia.org/wiki/Museo_de_Historia_de_Tabasco",
+          "finalUrl": "https://es.wikipedia.org/wiki/Museo_de_Historia_de_Tabasco",
+          "fetchedAt": "2027-01-02T17:11:34.354Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "33d7424c381db2a7d479cf12679423478ae7b2c8cf8fed29b5b25414d334eea5",
+          "textSha256": "a5916895ea3250b3c90318e86ca19525cf5c0ced40af3a53a74340d136174405",
+          "redactions": []
+        },
+        {
+          "id": "d33-vh-azulejos",
+          "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=744",
+          "finalUrl": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=744",
+          "fetchedAt": "2027-01-02T17:09:59.158Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "46768c0ca611a6bde53c70fac504d69a57e36aff65a32ed5fba9eb15f6ec3d5e",
+          "textSha256": "3d7ab36035e957bf04511007b9b928ce9e1d33c0f7f0affc949224bc2e38bdfc",
+          "redactions": []
+        },
+        {
+          "id": "d33-vh-casa-photo-meta",
+          "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AVillahermosa_Centro_hist%C3%B3rico_4.JPG%7CFile%3ACatedral_de_Villahermosa_2.JPG&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1280",
+          "finalUrl": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AVillahermosa_Centro_hist%C3%B3rico_4.JPG%7CFile%3ACatedral_de_Villahermosa_2.JPG&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1280",
+          "fetchedAt": "2027-01-02T17:12:44.735Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "application/json; charset=utf-8",
+          "contentSha256": "3547ae6ea0f6b4ee704e835d80af26f342809fce4833fdf936ee294ecf8d2535",
+          "textSha256": "94911dab7a8acb2ba46683275f9b1709d4ae71dbe006cf837a113e6b2124ac68",
+          "redactions": []
+        },
+        {
+          "id": "d33-vh-casa-wiki",
+          "url": "https://es.wikipedia.org/wiki/Casa_Museo_Carlos_Pellicer_Cámara",
+          "finalUrl": "https://es.wikipedia.org/wiki/Casa_Museo_Carlos_Pellicer_C%C3%A1mara",
+          "fetchedAt": "2027-01-02T17:12:15.434Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "bc5ef235744c3d5d054d0b434893d9a7229c3525960e9cfa163cbbd94f90ef6a",
+          "textSha256": "6e8d66dade9bcfc5b01e07371a2a5e727628bf1ce16401429360ccaed591c586",
+          "redactions": []
+        },
+        {
+          "id": "d33-vh-casa",
+          "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=608",
+          "finalUrl": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=608",
+          "fetchedAt": "2027-01-02T17:11:32.515Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "2fbb32b9e2c0a4ee3d914f069505bc80e8322e98d8ef82392870a481fc87db9c",
+          "textSha256": "bd3ef0fb1b9b73f2f1c992ff21ec331c581c61bce814e25d8bf3ca770bbab6de",
+          "redactions": []
+        },
+        {
+          "id": "d33-vh-cathedrals",
+          "url": "https://sic.cultura.gob.mx/lista.php?table=catedral&estado_id=27",
+          "finalUrl": "https://sic.cultura.gob.mx/ficha.php?table=catedral&table_id=66",
+          "fetchedAt": "2027-01-02T17:12:44.455Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "30e29bbf6cad6fad983dd699fce91e75c51ff898a6bcaaaf87ebfbe19c1469e0",
+          "textSha256": "9912e261b4f859475e3ee26f8bfb7f97e85e69cac8d1283327b678a2e2997e36",
+          "redactions": []
+        },
+        {
+          "id": "d33-vh-museums",
+          "url": "https://sic.cultura.gob.mx/lista.php?table=museo&estado_id=27&municipio_id=4",
+          "finalUrl": "https://sic.cultura.gob.mx/lista.php?table=museo&estado_id=27&municipio_id=4",
+          "fetchedAt": "2027-01-02T17:06:51.709Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "8981f33c883df2be20f0a48a3adb54b96e5aa07808a08625bd81fcee325eeb1c",
+          "textSha256": "552aa3304feaceb511a10c6053ce5ab958d4698d93931b18908e43e95bf955d0",
+          "redactions": []
+        },
+        {
+          "id": "d33-vh-natural-wiki",
+          "url": "https://es.wikipedia.org/wiki/Museo_de_Historia_Natural_José_Narciso_Rovirosa",
+          "finalUrl": "https://es.wikipedia.org/wiki/Museo_de_Historia_Natural_Jos%C3%A9_Narciso_Rovirosa",
+          "fetchedAt": "2027-01-02T17:12:15.688Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "ab52f2f1e485859b788009d2a69a6d6513e945f147549b33c75b0245350d5ce8",
+          "textSha256": "de92f599c059ffa8523272b112c5280114c63812f84ab5a92d88028152bebcd8",
+          "redactions": []
+        },
+        {
+          "id": "d33-vh-natural",
+          "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=762",
+          "finalUrl": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=762",
+          "fetchedAt": "2027-01-02T17:09:59.973Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "e8eae8fdcdd067f5ee48aa496ef01f42c6ba2b76cb69e4b52c298b28b76611c0",
+          "textSha256": "f889eb94882b16304947231cba64070839f513d99a60223efa03cb3d1f6787c0",
+          "redactions": []
+        },
+        {
+          "id": "d33-vh-park-architect",
+          "url": "https://jfranciscoserrano.mx/parque-tomas-garrido-canabal/",
+          "finalUrl": "https://jfranciscoserrano.mx/parque-tomas-garrido-canabal/",
+          "fetchedAt": "2027-01-02T17:12:07.862Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "219472492994c3449c762a2a417727c3a538928b29416858ce11adfd6cd6211d",
+          "textSha256": "d905565fcf611bcd3276dcb8d4c9b4f4e87cdd1a47f8213e3d171a62b4e27ab9",
+          "redactions": []
+        },
+        {
+          "id": "d33-vh-park-unam",
+          "url": "https://www.escenarios.muca.unam.mx/index.php/infraestructura/parque-tomas-garrido-canabal/",
+          "finalUrl": "https://www.escenarios.muca.unam.mx/index.php/infraestructura/parque-tomas-garrido-canabal/",
+          "fetchedAt": "2027-01-02T17:12:13.280Z",
+          "httpStatus": 503,
+          "success": false,
+          "error": null,
+          "contentType": "text/plain",
+          "contentSha256": "2f85832e31ca57711e6107af6b142363351ae516adb71c69afc643fac26be7f6",
+          "textSha256": "a88ce9eb604d1ad848886870ffa021bbcfbba1a5cfa1d7e56058099a765611bd",
+          "redactions": []
+        },
+        {
+          "id": "d33-vh-park-wiki",
+          "url": "https://es.wikipedia.org/wiki/Parque_Tomás_Garrido_Canabal",
+          "finalUrl": "https://es.wikipedia.org/wiki/Parque_Tom%C3%A1s_Garrido_Canabal",
+          "fetchedAt": "2027-01-02T17:11:33.979Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "3c4132be1119f3833c8e72cf62e795b62df4e923291d4df619ec05ccb34930ba",
+          "textSha256": "42e6dc6160f9f86d66f172837adecbdbac5fd1bf6c530187a7504e23e4d4be1f",
+          "redactions": []
+        },
+        {
+          "id": "d33-vh-pellicer",
+          "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=415",
+          "finalUrl": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=415",
+          "fetchedAt": "2027-01-02T17:09:59.593Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "22b0f8cb4b920b7a65d98d4c8b5f0a12bcacf1888ab223a614a1fbf91edd093f",
+          "textSha256": "60a0b7c735332f9d75fb80d54a0d583bfb8cd409d1ff79161d3a1ca4eeadba5b",
+          "redactions": []
+        },
+        {
+          "id": "d33-vh-search",
+          "url": "https://www.google.com/search?q=site%3Avisitmexico.com+Villahermosa+Garrido",
+          "finalUrl": "https://www.google.com/search?q=site%3Avisitmexico.com+Villahermosa+Garrido",
+          "fetchedAt": "2027-01-02T17:11:32.736Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=ISO-8859-1",
+          "contentSha256": "412ee48f47cb76f84f4f2faf0fdfcfe11abd2be363df572f5a2bb12db13e2fa8",
+          "textSha256": "291bf6168c5c026b282abaf164660692965614cea32e03d1263cf4f1aa670b0c",
+          "redactions": []
+        },
+        {
+          "id": "d33-vh-state-natural",
+          "url": "https://tabasco.gob.mx/museo-historia-natural-jose-narciso-rovirosa-andrade",
+          "finalUrl": "https://tabasco.gob.mx/museo-historia-natural-jose-narciso-rovirosa-andrade",
+          "fetchedAt": "2027-01-02T17:10:47.867Z",
+          "httpStatus": 503,
+          "success": false,
+          "error": null,
+          "contentType": "text/plain",
+          "contentSha256": "2f85832e31ca57711e6107af6b142363351ae516adb71c69afc643fac26be7f6",
+          "textSha256": "a88ce9eb604d1ad848886870ffa021bbcfbba1a5cfa1d7e56058099a765611bd",
+          "redactions": []
+        },
+        {
+          "id": "d33-vh-state-venta",
+          "url": "https://tabasco.gob.mx/parque-museo-venta",
+          "finalUrl": "https://tabasco.gob.mx/parque-museo-venta",
+          "fetchedAt": "2027-01-02T17:10:42.350Z",
+          "httpStatus": 503,
+          "success": false,
+          "error": null,
+          "contentType": "text/plain",
+          "contentSha256": "2f85832e31ca57711e6107af6b142363351ae516adb71c69afc643fac26be7f6",
+          "textSha256": "a88ce9eb604d1ad848886870ffa021bbcfbba1a5cfa1d7e56058099a765611bd",
+          "redactions": []
+        },
+        {
+          "id": "d33-vh-state",
+          "url": "https://turismo.tabasco.gob.mx/",
+          "finalUrl": "https://turismo.tabasco.gob.mx/",
+          "fetchedAt": "2027-01-02T17:06:50.965Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=utf-8",
+          "contentSha256": "6ca0ee63bf8f5b33df17a830395d67c41ff7e14568e1c1b7b98948051e57cc8b",
+          "textSha256": "71a996050795697b1b57bc884d4c6f1d598f2d5bdc4744d86d7e660381407d88",
+          "redactions": []
+        },
+        {
+          "id": "d33-vh-tabasco-wiki",
+          "url": "https://es.wikipedia.org/wiki/Villahermosa_(Tabasco)",
+          "finalUrl": "https://es.wikipedia.org/wiki/Villahermosa_(Tabasco)",
+          "fetchedAt": "2027-01-02T17:12:15.002Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "fd4d8e7a6c7ba51bc2bd2f2a763f3e31c2e9533cb28d74cf914ae478702cc24f",
+          "textSha256": "9b4416a646e50abecf42362072e18cac13c69fa3bafc0b3c3c6f3e06b60c1f1c",
+          "redactions": []
+        },
+        {
+          "id": "d33-vh-venta",
+          "url": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=127",
+          "finalUrl": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=127",
+          "fetchedAt": "2027-01-02T17:09:58.759Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "d826d920e4aac990725c06984749c622e952b716245108c280eb635279ed6951",
+          "textSha256": "90d71ba78a660ededdf79afd620e14ea3223e30638cf889a68425a222c6646bd",
+          "redactions": []
+        },
+        {
+          "id": "d33-vh-visit-home",
+          "url": "https://visitmexico.com/",
+          "finalUrl": "https://visitmexico.com/",
+          "fetchedAt": "2027-01-02T17:11:33.688Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "425c65a33d399a827263fcad6951d7ce2441c6b09539f29c1cb3491855a7e705",
+          "textSha256": "dc2dcb56f6ba08883c6df9fb25721024d89deac0f7d60db2eea76fa9dad0e45b",
+          "redactions": []
+        },
+        {
+          "id": "d33-vh-visit",
+          "url": "https://visitmexico.com/es/destino/186/villahermosa",
+          "finalUrl": "https://visitmexico.com/404",
+          "fetchedAt": "2027-01-02T17:10:48.958Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "7c0c477504eb15fd8bb98e32f9c27cc80c7a3e6e1a770f9b023a91fdd18b7932",
+          "textSha256": "851b2943144ca26122fb894eb9648955531f40ef9eac44a32a0c62e7c0669d8b",
+          "redactions": []
+        },
+        {
+          "id": "d33-vh-wiki-es",
+          "url": "https://es.wikipedia.org/wiki/Villahermosa",
+          "finalUrl": "https://es.wikipedia.org/wiki/Villahermosa",
+          "fetchedAt": "2027-01-02T17:10:53.526Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "eed9e2ea65c312233c07dd80ac5360e5381e5ee738160d4a83cdd3a36dbb6a99",
+          "textSha256": "dd687772ccef70eacf167c21d64598b94c01558b0ff133dff68d76814615a130",
+          "redactions": []
+        },
+        {
+          "id": "d33-vh-wiki",
+          "url": "https://en.wikipedia.org/wiki/Villahermosa",
+          "finalUrl": "https://en.wikipedia.org/wiki/Villahermosa",
+          "fetchedAt": "2027-01-02T17:10:04.421Z",
+          "httpStatus": 200,
+          "success": true,
+          "error": null,
+          "contentType": "text/html; charset=UTF-8",
+          "contentSha256": "1eefabbd7fc21d738ce1cabc2292966e7ad957b9711326123d5cd32c92d245fe",
+          "textSha256": "c0b0f276009018f280ee42d4080d7e2a430f342ac08f229f37ac5058c20f0b65",
+          "redactions": []
+        }
+      ],
+      "captureCount": 48,
+      "citedCount": 16,
+      "failedCount": 5,
+      "noFailedOrUnreadCaptureCited": true,
+      "limits": "Sixteen official cultural-directory, architect-operator, museum, temple and tourism documents actually read. Three503, two404, a soft404 and a search shell retained without bypass, and no failed or unread capture cited. Old2023Villahermosa tariffs not treated as current; currentJodoji operator2027 revision and specific1–4Januaryclosure override older tourism listing. Museum exhibition-only access and holiday/bus closures preserved. Ten exact photo grants and applicable deeds read; no paidservice or onsite shoot."
+    }
+  },
+  "sourceAccessLimits": "Sixteen official cultural-directory, architect/operator, temple, museum and tourism documents actually read. Three503,two404,soft404 and searchshell retained withoutbypass; unhelpfulstatehome notcited. Old2023Mexicanmuseumtariffs nottreatedascurrent. CurrentJodoji2027operatorrevision andspecificinteriorclosure overrideoldtourismprices. Museumexhibition-onlyaccess andholiday/busclosures retained. Tenexactphotogrants andapplicabledeedsread;publicdomain dedicationnotCC0;ParkcreatorProtoplasmaKid resolvedfromfilegrant. No paidAPI,newonsiteshoot,generateddocumentaryimage,thirdpartymessage orindexingclaim.",
+  "googleIndexationVerified": false,
+  "schedulerAttributionVerified": false,
+  "dailyScheduleTargetUnchanged": 2,
+  "notes": "Exactly two new originals after a complete same-day census of zero. Existing content, dates, assets, ads, Analytics/consent, design and daily schedule preserved. SEO preparation does not establish demand, Google indexing, rankings or advertising income."
+}

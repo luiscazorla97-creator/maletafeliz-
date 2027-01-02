@@ -1,0 +1,39 @@
+{
+  "id": "d33-on-temple-access",
+  "url": "https://www.senkouji.jp/access/",
+  "title": "Senkoji temple access",
+  "requestedAt": "2027-01-02T17:11:30.340Z",
+  "facts": [
+    {
+      "fact": "Temple instructsconventionallineOnomichiStationbus toNagaeguchi,ropeway to summitthenwalkLiteraturePathabout5minutes. ShinOnomichitaxito parkparking plusabout10minwalk separate.",
+      "location": "Train and ropeway directions"
+    },
+    {
+      "fact": "Ropeway doesnotdeliverpassengertotempledoor;upperpathsandstairsremain. No exact currentdepartureinterval,lastcablecar,universalwheelchairrouteortrainfareclaimed.",
+      "location": "Train and ropeway directions"
+    }
+  ],
+  "actuallyRead": true,
+  "fetchedAt": "2027-01-02T17:11:31.289Z",
+  "finalUrl": "https://www.senkouji.jp/access/",
+  "httpStatus": 200,
+  "contentType": "text/html; charset=UTF-8",
+  "retryAfter": null,
+  "responseContentSha256": "bd7abd3ef59cad5521270aaafd009464d2036242d39af9bcb1f477ff568447cd",
+  "contentSha256": "bd7abd3ef59cad5521270aaafd009464d2036242d39af9bcb1f477ff568447cd",
+  "textSha256": "1fe3c6f46305f6e6f343b69c693c4ed650a317084e9732ef76a8fe60c7b34672",
+  "rawFile": "/workspace/artifacts/maletafeliz-daily-two-d33/captures/d33-on-temple-access.raw",
+  "textFile": "/workspace/artifacts/maletafeliz-daily-two-d33/captures/d33-on-temple-access.txt",
+  "responseBytes": 17823,
+  "success": true,
+  "redactions": [],
+  "requestedUrl": "https://www.senkouji.jp/access/",
+  "readExcerpt": {
+    "text": "千光寺へお越し下さい。山頂駅から千光寺まで徒歩約５分。",
+    "location": "Train and ropeway directions"
+  },
+  "reviewer": "Codex /root — relevant official text actually read and localized",
+  "reviewedAt": "2027-01-02T17:15:29.542448+00:00",
+  "privateArchiveRetained": true,
+  "publicArchiveScope": "Facts and short excerpt; full sanitized response retained privately."
+}
